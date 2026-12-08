@@ -1,0 +1,547 @@
+{
+  "run_id": 48177212017,
+  "job_id": 147870312150,
+  "source_commit": "512a4afea78e98b4538bc5762c4692de892f0908",
+  "upstream_commit": "ed1f587d1ed0ef2c3a1d771ccd63027376dc9b2c",
+  "upstream_archive_sha256": "fb31aabbcdc74ea45518e38cff4091fe86c79c1a57f4011f31fd54460f67b295",
+  "environment": {
+    "python": "3.11.18",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "editdistance": "0.8.1"
+  },
+  "license": "MIT",
+  "report": {
+    "scope": "published handcrafted metric fixture only",
+    "upstream_module": "/home/runner/work/_temp/egg/egg/zoo/compo_vs_generalization/intervention.py",
+    "torch": "2.5.1+cpu",
+    "rows": [
+      {
+        "language": 1,
+        "inputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "messages": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            3
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "published": [
+          0.82,
+          1,
+          0.42
+        ],
+        "upstream": [
+          0.8171301036103102,
+          1,
+          0.41557541489601135
+        ],
+        "independent": [
+          0.8171301036103102,
+          1,
+          0.41557541312502355
+        ],
+        "published_match": true,
+        "reference_match": true
+      },
+      {
+        "language": 2,
+        "inputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "messages": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "published": [
+          0.75,
+          0.79,
+          0.13
+        ],
+        "upstream": [
+          0.7481932452097798,
+          0.7948893904685974,
+          0.1006954163312912
+        ],
+        "independent": [
+          0.7481932452097796,
+          0.7948893774013585,
+          0.10069541353748612
+        ],
+        "published_match": false,
+        "reference_match": true
+      },
+      {
+        "language": 3,
+        "inputs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "messages": [
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            7
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            6,
+            1
+          ],
+          [
+            1,
+            7,
+            1
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            2,
+            5,
+            2
+          ],
+          [
+            2,
+            6,
+            2
+          ],
+          [
+            2,
+            7,
+            2
+          ],
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            3,
+            7
+          ]
+        ],
+        "published": [
+          0.75,
+          0.43,
+          1
+        ],
+        "upstream": [
+          0.7453559924999299,
+          0.4291633069515228,
+          1
+        ],
+        "independent": [
+          0.7453559924999299,
+          0.4291632919807064,
+          1
+        ],
+        "published_match": true,
+        "reference_match": true
+      }
+    ],
+    "result": "MISMATCH"
+  },
+  "artifact": {
+    "id": 16224093445,
+    "name": "neura-m5-published-benchmark",
+    "size_in_bytes": 767786,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16224093445",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16224093445/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:31:46Z",
+    "expires_at": "2027-03-08T22:31:07Z",
+    "updated_at": "2026-12-08T22:31:46Z",
+    "digest": "sha256:c88ebec7839bb18dcf01b37c62791a3e838b151423910dfcb7a17a5a185bf91b",
+    "workflow_run": {
+      "id": 48177212017,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "512a4afea78e98b4538bc5762c4692de892f0908"
+    }
+  },
+  "interpretation": "Primary preregistered all-symbol test mismatch, preserved. All 9 upstream/reference comparisons agree. 8/9 published rounded metrics agree. Post-hoc zero exclusion sensitivity separately tested; do not overwrite primary."
+}
