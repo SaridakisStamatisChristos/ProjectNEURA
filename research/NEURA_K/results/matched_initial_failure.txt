@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/data/NEURA_K/k_matched.py", line 43, in <module>
+    rows.append(run(s));print(rows[-1],flush=True)
+                ~~~^^^
+  File "/mnt/data/NEURA_K/k_matched.py", line 33, in run
+    loc=tuple(r.integers(s) for s in p[i].shape);pp=p[:4] if i<4 else p[4:];j=i%4;orig=p[i][loc];e=1e-5;args=(x,a,.02) if i<4 else (y,b,.02/3);p[i][loc]=orig+e;plus=obj(args[0],pp,args[1],adv,args[2]);p[i][loc]=orig-e;minus=obj(args[0],pp,args[1],adv,args[2]);p[i][loc]=orig;err=abs((plus-minus)/(2*e)-g[i][loc]);maxfd=max(maxfd,err);assert err<1e-8;fdchecks+=1
+                                                                                                                                                                                                                                                                                                                                                     ^^^^^^^^
+AssertionError

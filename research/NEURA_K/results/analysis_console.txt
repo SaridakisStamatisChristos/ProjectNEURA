@@ -1,0 +1,512 @@
+{
+  "graph": {
+    "graph_cost0": {
+      "base": {
+        "base": 0.010522959183673467,
+        "cycle": 0.0,
+        "new_atom": 0.0,
+        "new_atom_cycle": 0.0,
+        "mean_wire_bits": 19.717592239379883,
+        "entropy": 5.753525329632824,
+        "base_permuted": 0.002551020408163265,
+        "base_constant": 0.002551020408163265,
+        "base_random": 0.0025510204081632655
+      },
+      "adapt": {
+        "base": 0.011798469387755101,
+        "cycle": 0.0,
+        "new_atom": 0.0,
+        "new_atom_cycle": 0.0,
+        "mean_wire_bits": 19.682580947875977,
+        "entropy": 5.858545997955011,
+        "base_permuted": 0.0015943877551020406,
+        "base_constant": 0.002551020408163265,
+        "base_random": 0.002551020408163265
+      }
+    },
+    "graph_cost3": {
+      "base": {
+        "base": 0.006696428571428571,
+        "cycle": 0.0,
+        "new_atom": 0.0,
+        "new_atom_cycle": 0.0,
+        "mean_wire_bits": 7.3026620745658875,
+        "entropy": 1.9131482647812863,
+        "base_permuted": 0.0031887755102040817,
+        "base_constant": 0.002551020408163265,
+        "base_random": 0.0009566326530612245
+      },
+      "adapt": {
+        "base": 0.006696428571428571,
+        "cycle": 0.0,
+        "new_atom": 0.0,
+        "new_atom_cycle": 0.0,
+        "mean_wire_bits": 6.770543992519379,
+        "entropy": 2.0606845868388826,
+        "base_permuted": 0.0035076530612244894,
+        "base_constant": 0.002551020408163265,
+        "base_random": 0.002232142857142857
+      }
+    },
+    "graph_ste": {
+      "base": {
+        "base": 1.0,
+        "cycle": 0.5104166666666666,
+        "new_atom": 0.0,
+        "new_atom_cycle": 0.0,
+        "mean_wire_bits": 18.0,
+        "entropy": 9.70105862575518,
+        "base_permuted": 0.002869897959183673,
+        "base_constant": 0.002551020408163265,
+        "base_random": 0.002232142857142857
+      },
+      "adapt": {
+        "base": 0.9977678571428572,
+        "cycle": 0.6041666666666666,
+        "new_atom": 0.2952039691289967,
+        "new_atom_cycle": 0.15745614035087718,
+        "mean_wire_bits": 18.0,
+        "entropy": 10.30971904552807,
+        "base_permuted": 0.0009566326530612245,
+        "base_constant": 0.002551020408163265,
+        "base_random": 0.0015943877551020409
+      }
+    }
+  },
+  "population": {
+    "population": {
+      "1": {
+        "learned": {
+          "self_held": 0.9598214285714286,
+          "parent_held": 0.9758928571428571,
+          "original_held": 0.9758928571428571,
+          "retention": 0.9860491071428571,
+          "parent_agreement": 0.9860491071428571,
+          "unique": 63.107142857142854
+        },
+        "shuffled": {
+          "self_held": 0.03392857142857143,
+          "parent_held": 0.0062499999999999995,
+          "original_held": 0.0062499999999999995,
+          "retention": 0.38113839285714285,
+          "parent_agreement": 0.38113839285714285,
+          "unique": 34.535714285714285
+        },
+        "clustered_self_difference": {
+          "source_clusters": 7,
+          "source_differences": [
+            0.9249999999999999,
+            0.9374999999999999,
+            0.925,
+            0.9312499999999999,
+            0.9249999999999999,
+            0.925,
+            0.9124999999999999
+          ],
+          "mean_difference": 0.9258928571428571,
+          "descriptive_bootstrap_95": [
+            0.9205357142857141,
+            0.9312499999999998
+          ]
+        },
+        "crossplay_same_source": 0.962202380952381,
+        "crossplay_different_source": 0.03988095238095238
+      },
+      "2": {
+        "learned": {
+          "self_held": 0.9285714285714286,
+          "parent_held": 0.9473214285714285,
+          "original_held": 0.9589285714285714,
+          "retention": 0.9709821428571429,
+          "parent_agreement": 0.9715401785714286,
+          "unique": 62.142857142857146
+        },
+        "shuffled": {
+          "self_held": 0.05625000000000001,
+          "parent_held": 0.04464285714285714,
+          "original_held": 0.01160714285714286,
+          "retention": 0.16573660714285715,
+          "parent_agreement": 0.5083705357142857,
+          "unique": 27.928571428571427
+        },
+        "clustered_self_difference": {
+          "source_clusters": 7,
+          "source_differences": [
+            0.85625,
+            0.8125,
+            0.825,
+            0.91875,
+            0.88125,
+            0.95,
+            0.8625
+          ],
+          "mean_difference": 0.8723214285714285,
+          "descriptive_bootstrap_95": [
+            0.8401785714285716,
+            0.9080357142857142
+          ]
+        },
+        "crossplay_same_source": 0.9303571428571431,
+        "crossplay_different_source": 0.03463541666666666
+      },
+      "3": {
+        "learned": {
+          "self_held": 0.8875,
+          "parent_held": 0.914285714285714,
+          "original_held": 0.9401785714285715,
+          "retention": 0.9458705357142857,
+          "parent_agreement": 0.9481026785714286,
+          "unique": 60.57142857142857
+        },
+        "shuffled": {
+          "self_held": 0.05267857142857143,
+          "parent_held": 0.04732142857142857,
+          "original_held": 0.01785714285714286,
+          "retention": 0.08705357142857142,
+          "parent_agreement": 0.58984375,
+          "unique": 24.928571428571427
+        },
+        "clustered_self_difference": {
+          "source_clusters": 7,
+          "source_differences": [
+            0.8875,
+            0.7625000000000001,
+            0.7937500000000001,
+            0.8687499999999999,
+            0.88125,
+            0.825,
+            0.825
+          ],
+          "mean_difference": 0.8348214285714286,
+          "descriptive_bootstrap_95": [
+            0.8017857142857144,
+            0.8660714285714286
+          ]
+        },
+        "crossplay_same_source": 0.8892857142857143,
+        "crossplay_different_source": 0.036309523809523805
+      },
+      "4": {
+        "learned": {
+          "self_held": 0.8437499999999999,
+          "parent_held": 0.8678571428571428,
+          "original_held": 0.9124999999999999,
+          "retention": 0.9196428571428571,
+          "parent_agreement": 0.9363839285714286,
+          "unique": 59.07142857142857
+        },
+        "shuffled": {
+          "self_held": 0.05357142857142857,
+          "parent_held": 0.05625,
+          "original_held": 0.017857142857142856,
+          "retention": 0.0625,
+          "parent_agreement": 0.6194196428571429,
+          "unique": 22.178571428571427
+        },
+        "clustered_self_difference": {
+          "source_clusters": 7,
+          "source_differences": [
+            0.88125,
+            0.7625,
+            0.78125,
+            0.79375,
+            0.83125,
+            0.725,
+            0.75625
+          ],
+          "mean_difference": 0.7901785714285713,
+          "descriptive_bootstrap_95": [
+            0.7571428571428571,
+            0.8276785714285714
+          ]
+        },
+        "crossplay_same_source": 0.8398809523809525,
+        "crossplay_different_source": 0.034412202380952384
+      }
+    },
+    "turnover": {
+      "1": {
+        "learned": {
+          "self_held": 0.9357142857142857,
+          "parent_held": 0.9642857142857143,
+          "original_held": 0.9642857142857143,
+          "retention": 0.9732142857142857,
+          "parent_agreement": 0.9732142857142857,
+          "unique": 62.285714285714285
+        },
+        "shuffled": {
+          "self_held": 0.03214285714285715,
+          "parent_held": 0.0,
+          "original_held": 0.0,
+          "retention": 0.08035714285714286,
+          "parent_agreement": 0.08035714285714286,
+          "unique": 22.714285714285715
+        },
+        "clustered_self_difference": {
+          "source_clusters": 7,
+          "source_differences": [
+            1.0,
+            0.875,
+            0.95,
+            0.9249999999999999,
+            0.875,
+            0.975,
+            0.725
+          ],
+          "mean_difference": 0.9035714285714285,
+          "descriptive_bootstrap_95": [
+            0.8357142857142856,
+            0.9607142857142855
+          ]
+        },
+        "crossplay_same_source": null,
+        "crossplay_different_source": 0.03511904761904762
+      },
+      "2": {
+        "learned": {
+          "self_held": 0.9142857142857144,
+          "parent_held": 0.9000000000000001,
+          "original_held": 0.925,
+          "retention": 0.9888392857142857,
+          "parent_agreement": 0.9620535714285714,
+          "unique": 63.285714285714285
+        },
+        "shuffled": {
+          "self_held": 0.010714285714285716,
+          "parent_held": 0.017857142857142856,
+          "original_held": 0.017857142857142856,
+          "retention": 0.024553571428571428,
+          "parent_agreement": 0.20982142857142858,
+          "unique": 21.428571428571427
+        },
+        "clustered_self_difference": {
+          "source_clusters": 7,
+          "source_differences": [
+            1.0,
+            0.875,
+            0.85,
+            0.975,
+            0.875,
+            0.85,
+            0.9
+          ],
+          "mean_difference": 0.9035714285714286,
+          "descriptive_bootstrap_95": [
+            0.8642857142857142,
+            0.946517857142856
+          ]
+        },
+        "crossplay_same_source": null,
+        "crossplay_different_source": 0.03571428571428571
+      },
+      "3": {
+        "learned": {
+          "self_held": 0.8321428571428571,
+          "parent_held": 0.8642857142857142,
+          "original_held": 0.8714285714285716,
+          "retention": 0.9486607142857143,
+          "parent_agreement": 0.9397321428571429,
+          "unique": 60.714285714285715
+        },
+        "shuffled": {
+          "self_held": 0.024999999999999998,
+          "parent_held": 0.010714285714285716,
+          "original_held": 0.0071428571428571435,
+          "retention": 0.026785714285714284,
+          "parent_agreement": 0.18526785714285715,
+          "unique": 25.142857142857142
+        },
+        "clustered_self_difference": {
+          "source_clusters": 7,
+          "source_differences": [
+            0.9249999999999999,
+            0.85,
+            0.9249999999999999,
+            0.525,
+            0.775,
+            0.7,
+            0.95
+          ],
+          "mean_difference": 0.807142857142857,
+          "descriptive_bootstrap_95": [
+            0.6964285714285715,
+            0.9035714285714286
+          ]
+        },
+        "crossplay_same_source": null,
+        "crossplay_different_source": 0.03273809523809524
+      }
+    }
+  },
+  "noise": {
+    "categorical_noise0": {
+      "mean_topographic_similarity": 0.7439856586442176,
+      "mean_entropy": 5.696538216112029,
+      "exact": {
+        "0.0": 0.4739583333333333,
+        "0.01": 0.44681974332960933,
+        "0.05": 0.350885801188151,
+        "0.1": 0.255784921875,
+        "0.2": 0.12890666666666672
+      },
+      "monte_carlo": {
+        "0.0": 0.4739583333333333,
+        "0.01": 0.447021484375,
+        "0.05": 0.3490804036458333,
+        "0.1": 0.2550455729166667,
+        "0.2": 0.12809244791666666
+      }
+    },
+    "categorical_noise5": {
+      "mean_topographic_similarity": 0.7720757374073558,
+      "mean_entropy": 5.451452848287572,
+      "exact": {
+        "0.0": 0.4114583333333333,
+        "0.01": 0.3882729224029218,
+        "0.05": 0.3061202735188801,
+        "0.1": 0.22431557812500003,
+        "0.2": 0.11432533333333338
+      },
+      "monte_carlo": {
+        "0.0": 0.4114583333333333,
+        "0.01": 0.3877360026041667,
+        "0.05": 0.3048095703125,
+        "0.1": 0.22733561197916666,
+        "0.2": 0.1143798828125
+      }
+    },
+    "latent_noise0": {
+      "mean_topographic_similarity": 0.9146233969490788,
+      "mean_entropy": 5.865859960926232,
+      "exact": {
+        "0.0": 0.828125,
+        "0.01": 0.7800139713820782,
+        "0.05": 0.6102439126790363,
+        "0.1": 0.44252957812500004,
+        "0.2": 0.22018133333333345
+      },
+      "monte_carlo": {
+        "0.0": 0.828125,
+        "0.01": 0.7799886067708334,
+        "0.05": 0.6057535807291666,
+        "0.1": 0.4444986979166667,
+        "0.2": 0.21944173177083334
+      }
+    },
+    "latent_noise5": {
+      "mean_topographic_similarity": 0.6172039607364389,
+      "mean_entropy": 4.595088472624744,
+      "exact": {
+        "0.0": 0.16666666666666666,
+        "0.01": 0.1573806793571823,
+        "0.05": 0.12478875154622392,
+        "0.1": 0.09284077604166667,
+        "0.2": 0.05065133333333335
+      },
+      "monte_carlo": {
+        "0.0": 0.16666666666666666,
+        "0.01": 0.15730794270833334,
+        "0.05": 0.12418619791666667,
+        "0.1": 0.09334309895833333,
+        "0.2": 0.051106770833333336
+      }
+    }
+  },
+  "verification": {
+    "checks": {
+      "historical_zip_crc": 2,
+      "historical_manifest": 665,
+      "historical_parent_hash": 1,
+      "graph_split": 12,
+      "graph_message_replay": 32,
+      "graph_prediction_replay": 32,
+      "graph_eos_cost": 32,
+      "graph_fewshot_disjoint": 32,
+      "graph_train_no_leakage": 32,
+      "graph_eos_padding": 32,
+      "graph_entropy": 32,
+      "graph_metric": 320,
+      "ste_graph_no_leakage": 16,
+      "channel_message_replay": 256,
+      "channel_alphabet": 256,
+      "channel_clean": 64,
+      "channel_prediction_replay": 256,
+      "channel_accuracy": 1088,
+      "channel_entropy": 256,
+      "training_clean_channel": 3,
+      "channel_train_no_leakage": 48,
+      "matched_source_capacity": 35,
+      "paired_teaching_split": 133,
+      "population_sender_replay": 266,
+      "population_receiver_replay": 798,
+      "population_metric": 798,
+      "population_teaching_channel": 224,
+      "turnover_train_no_leakage": 42,
+      "turnover_parent_channel": 42,
+      "turnover_frozen_receiver": 42
+    },
+    "total": 5847,
+    "failures": []
+  },
+  "matched": [
+    {
+      "seed": 1601,
+      "mode": "rebased_local_oracle",
+      "checks": 14400,
+      "finite_difference_checks": 96,
+      "max_gradient_error": 2.42861286636753e-17,
+      "max_parameter_error": 2.220446049250313e-16,
+      "max_finite_difference_error": 3.5831483179843415e-12,
+      "test": 0.1875
+    },
+    {
+      "seed": 1602,
+      "mode": "rebased_local_oracle",
+      "checks": 14400,
+      "finite_difference_checks": 96,
+      "max_gradient_error": 3.469446951953614e-17,
+      "max_parameter_error": 4.593547764386585e-15,
+      "max_finite_difference_error": 2.1016487161684694e-12,
+      "test": 0.5625
+    },
+    {
+      "seed": 1603,
+      "mode": "rebased_local_oracle",
+      "checks": 14400,
+      "finite_difference_checks": 96,
+      "max_gradient_error": 3.469446951953614e-17,
+      "max_parameter_error": 2.7755575615628914e-16,
+      "max_finite_difference_error": 1.861948095704946e-12,
+      "test": 0.625
+    }
+  ],
+  "free": [
+    {
+      "seed": 1601,
+      "first_parameter_tolerance_exceeded": 205,
+      "first_action_divergence": 263,
+      "final_parameter_max_error": 0.80670444113094,
+      "numpy_test": 0.1875,
+      "torch_test": 0.25,
+      "numpy_matches_rebased": true
+    },
+    {
+      "seed": 1602,
+      "first_parameter_tolerance_exceeded": 207,
+      "first_action_divergence": 317,
+      "final_parameter_max_error": 0.24541842109128492,
+      "numpy_test": 0.5625,
+      "torch_test": 0.5625,
+      "numpy_matches_rebased": true
+    },
+    {
+      "seed": 1603,
+      "first_parameter_tolerance_exceeded": 186,
+      "first_action_divergence": 298,
+      "final_parameter_max_error": 0.5009246969748279,
+      "numpy_test": 0.625,
+      "torch_test": 0.625,
+      "numpy_matches_rebased": true
+    }
+  ]
+}

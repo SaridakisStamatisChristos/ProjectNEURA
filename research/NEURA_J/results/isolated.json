@@ -1,0 +1,52 @@
+[
+  {
+    "seed": 401,
+    "train": 0.6875,
+    "test": 0.3125,
+    "full": 0.59375,
+    "ablation": 0.015625,
+    "alpha_pid": 1189,
+    "beta_pid": 1190,
+    "parent_pid": 1175
+  },
+  {
+    "seed": 402,
+    "train": 0.7083333333333334,
+    "test": 0.375,
+    "full": 0.625,
+    "ablation": 0.015625,
+    "alpha_pid": 1196,
+    "beta_pid": 1197,
+    "parent_pid": 1175
+  },
+  {
+    "seed": 403,
+    "train": 0.625,
+    "test": 0.1875,
+    "full": 0.515625,
+    "ablation": 0.015625,
+    "alpha_pid": 1198,
+    "beta_pid": 1199,
+    "parent_pid": 1175
+  },
+  {
+    "seed": 404,
+    "train": 0.7708333333333334,
+    "test": 0.5,
+    "full": 0.703125,
+    "ablation": 0.015625,
+    "alpha_pid": 1200,
+    "beta_pid": 1201,
+    "parent_pid": 1175
+  },
+  {
+    "seed": 405,
+    "train": 0.625,
+    "test": 0.1875,
+    "full": 0.515625,
+    "ablation": 0.015625,
+    "alpha_pid": 1202,
+    "beta_pid": 1203,
+    "parent_pid": 1175
+  }
+]

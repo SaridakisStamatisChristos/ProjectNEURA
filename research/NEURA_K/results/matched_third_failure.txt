@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/mnt/data/NEURA_K/k_matched.py", line 44, in <module>
+    rows.append(run(s));print(rows[-1],flush=True)
+                ~~~^^^
+  File "/mnt/data/NEURA_K/k_matched.py", line 30, in run
+    maxg=max(maxg,float(np.max(np.abs(g[i]-pt[i].grad.numpy()))));np.testing.assert_allclose(g[i],pt[i].grad.numpy(),rtol=1e-5,atol=1e-8);check+=1
+                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-05, atol=1e-08
+
+Mismatched elements: 1 / 12 (8.33%)
+Max absolute difference among violations: 1.71797331e-08
+Max relative difference among violations: 7.42552608e-05
+ ACTUAL: array([ 0.005588,  0.000218,  0.001261, -0.007067,  0.026544, -0.003024,
+       -0.028058,  0.004539, -0.002482, -0.000317,  0.000231,  0.002568])
+ DESIRED: array([ 0.005588,  0.000218,  0.001261, -0.007067,  0.026544, -0.003024,
+       -0.028058,  0.004539, -0.002482, -0.000317,  0.000231,  0.002568])

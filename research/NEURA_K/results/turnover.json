@@ -1,0 +1,674 @@
+[
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "learned",
+    "generation": 1,
+    "parent_held": 1.0,
+    "self_held": 1.0,
+    "original_held": 1.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "shuffled",
+    "generation": 1,
+    "parent_held": 0.0,
+    "self_held": 0.0,
+    "original_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.078125,
+    "unique": 17
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "learned",
+    "generation": 1,
+    "parent_held": 1.0,
+    "self_held": 0.95,
+    "original_held": 1.0,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "shuffled",
+    "generation": 1,
+    "parent_held": 0.0,
+    "self_held": 0.075,
+    "original_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.0625,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "learned",
+    "generation": 1,
+    "parent_held": 1.0,
+    "self_held": 0.975,
+    "original_held": 1.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "shuffled",
+    "generation": 1,
+    "parent_held": 0.0,
+    "self_held": 0.025,
+    "original_held": 0.0,
+    "retention": 0.109375,
+    "parent_agreement": 0.109375,
+    "unique": 18
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "learned",
+    "generation": 1,
+    "parent_held": 0.95,
+    "self_held": 0.95,
+    "original_held": 0.95,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "shuffled",
+    "generation": 1,
+    "parent_held": 0.0,
+    "self_held": 0.025,
+    "original_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.078125,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "learned",
+    "generation": 1,
+    "parent_held": 0.925,
+    "self_held": 0.875,
+    "original_held": 0.925,
+    "retention": 0.9375,
+    "parent_agreement": 0.9375,
+    "unique": 60
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "shuffled",
+    "generation": 1,
+    "parent_held": 0.0,
+    "self_held": 0.0,
+    "original_held": 0.0,
+    "retention": 0.046875,
+    "parent_agreement": 0.046875,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "learned",
+    "generation": 1,
+    "parent_held": 1.0,
+    "self_held": 0.975,
+    "original_held": 1.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "shuffled",
+    "generation": 1,
+    "parent_held": 0.0,
+    "self_held": 0.0,
+    "original_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.0625,
+    "unique": 17
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "learned",
+    "generation": 1,
+    "parent_held": 0.875,
+    "self_held": 0.825,
+    "original_held": 0.875,
+    "retention": 0.9375,
+    "parent_agreement": 0.9375,
+    "unique": 60
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "shuffled",
+    "generation": 1,
+    "parent_held": 0.0,
+    "self_held": 0.1,
+    "original_held": 0.0,
+    "retention": 0.125,
+    "parent_agreement": 0.125,
+    "unique": 31
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "learned",
+    "generation": 2,
+    "parent_held": 1.0,
+    "self_held": 1.0,
+    "original_held": 1.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "shuffled",
+    "generation": 2,
+    "parent_held": 0.0,
+    "self_held": 0.0,
+    "original_held": 0.025,
+    "retention": 0.0,
+    "parent_agreement": 0.125,
+    "unique": 22
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "learned",
+    "generation": 2,
+    "parent_held": 0.85,
+    "self_held": 0.875,
+    "original_held": 0.875,
+    "retention": 1.0,
+    "parent_agreement": 0.96875,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "shuffled",
+    "generation": 2,
+    "parent_held": 0.0,
+    "self_held": 0.0,
+    "original_held": 0.05,
+    "retention": 0.046875,
+    "parent_agreement": 0.328125,
+    "unique": 17
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "learned",
+    "generation": 2,
+    "parent_held": 0.85,
+    "self_held": 0.85,
+    "original_held": 0.85,
+    "retention": 1.0,
+    "parent_agreement": 0.984375,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "shuffled",
+    "generation": 2,
+    "parent_held": 0.05,
+    "self_held": 0.0,
+    "original_held": 0.0,
+    "retention": 0.03125,
+    "parent_agreement": 0.3125,
+    "unique": 18
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "learned",
+    "generation": 2,
+    "parent_held": 1.0,
+    "self_held": 0.975,
+    "original_held": 1.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "shuffled",
+    "generation": 2,
+    "parent_held": 0.0,
+    "self_held": 0.0,
+    "original_held": 0.0,
+    "retention": 0.015625,
+    "parent_agreement": 0.203125,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "learned",
+    "generation": 2,
+    "parent_held": 0.9,
+    "self_held": 0.925,
+    "original_held": 0.95,
+    "retention": 0.984375,
+    "parent_agreement": 0.921875,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "shuffled",
+    "generation": 2,
+    "parent_held": 0.0,
+    "self_held": 0.05,
+    "original_held": 0.0,
+    "retention": 0.015625,
+    "parent_agreement": 0.0625,
+    "unique": 29
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "learned",
+    "generation": 2,
+    "parent_held": 0.875,
+    "self_held": 0.875,
+    "original_held": 0.9,
+    "retention": 0.953125,
+    "parent_agreement": 0.9375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "shuffled",
+    "generation": 2,
+    "parent_held": 0.0,
+    "self_held": 0.025,
+    "original_held": 0.0,
+    "retention": 0.03125,
+    "parent_agreement": 0.28125,
+    "unique": 16
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "learned",
+    "generation": 2,
+    "parent_held": 0.825,
+    "self_held": 0.9,
+    "original_held": 0.9,
+    "retention": 1.0,
+    "parent_agreement": 0.9375,
+    "unique": 64
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "shuffled",
+    "generation": 2,
+    "parent_held": 0.075,
+    "self_held": 0.0,
+    "original_held": 0.05,
+    "retention": 0.03125,
+    "parent_agreement": 0.15625,
+    "unique": 22
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "learned",
+    "generation": 3,
+    "parent_held": 0.975,
+    "self_held": 0.975,
+    "original_held": 0.975,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "shuffled",
+    "generation": 3,
+    "parent_held": 0.0,
+    "self_held": 0.05,
+    "original_held": 0.025,
+    "retention": 0.046875,
+    "parent_agreement": 0.3125,
+    "unique": 30
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "learned",
+    "generation": 3,
+    "parent_held": 0.95,
+    "self_held": 0.875,
+    "original_held": 0.95,
+    "retention": 0.9375,
+    "parent_agreement": 0.9375,
+    "unique": 60
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "shuffled",
+    "generation": 3,
+    "parent_held": 0.0,
+    "self_held": 0.025,
+    "original_held": 0.0,
+    "retention": 0.03125,
+    "parent_agreement": 0.125,
+    "unique": 22
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "learned",
+    "generation": 3,
+    "parent_held": 0.95,
+    "self_held": 0.95,
+    "original_held": 0.95,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "shuffled",
+    "generation": 3,
+    "parent_held": 0.0,
+    "self_held": 0.025,
+    "original_held": 0.0,
+    "retention": 0.015625,
+    "parent_agreement": 0.265625,
+    "unique": 22
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "learned",
+    "generation": 3,
+    "parent_held": 0.65,
+    "self_held": 0.55,
+    "original_held": 0.65,
+    "retention": 0.859375,
+    "parent_agreement": 0.84375,
+    "unique": 55
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "shuffled",
+    "generation": 3,
+    "parent_held": 0.025,
+    "self_held": 0.025,
+    "original_held": 0.025,
+    "retention": 0.03125,
+    "parent_agreement": 0.140625,
+    "unique": 29
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "learned",
+    "generation": 3,
+    "parent_held": 0.8,
+    "self_held": 0.8,
+    "original_held": 0.8,
+    "retention": 0.96875,
+    "parent_agreement": 0.953125,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "shuffled",
+    "generation": 3,
+    "parent_held": 0.05,
+    "self_held": 0.025,
+    "original_held": 0.0,
+    "retention": 0.046875,
+    "parent_agreement": 0.203125,
+    "unique": 22
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "learned",
+    "generation": 3,
+    "parent_held": 0.725,
+    "self_held": 0.725,
+    "original_held": 0.775,
+    "retention": 0.953125,
+    "parent_agreement": 0.921875,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "shuffled",
+    "generation": 3,
+    "parent_held": 0.0,
+    "self_held": 0.025,
+    "original_held": 0.0,
+    "retention": 0.015625,
+    "parent_agreement": 0.15625,
+    "unique": 24
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "learned",
+    "generation": 3,
+    "parent_held": 1.0,
+    "self_held": 0.95,
+    "original_held": 1.0,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "unique": 62
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "shuffled",
+    "generation": 3,
+    "parent_held": 0.0,
+    "self_held": 0.0,
+    "original_held": 0.0,
+    "retention": 0.0,
+    "parent_agreement": 0.09375,
+    "unique": 27
+  }
+]

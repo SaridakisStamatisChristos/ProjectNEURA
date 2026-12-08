@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "source_state_identity": 70,
+    "source_perfect_receiver": 70,
+    "source_message_identity": 35,
+    "source_randomization_replay": 35,
+    "crossplay_prediction": 266,
+    "crossplay_metric": 266,
+    "specimen_observer_full": 1,
+    "specimen_receiver_full": 1,
+    "specimen_lineage_retention": 1,
+    "specimen_dictionary_bijection": 1,
+    "free_shared_tape": 3,
+    "free_numpy_exact_replay": 3,
+    "free_sender_replay": 6,
+    "free_receiver_replay": 6,
+    "free_action_agreement": 6
+  },
+  "total": 770,
+  "failures": []
+}

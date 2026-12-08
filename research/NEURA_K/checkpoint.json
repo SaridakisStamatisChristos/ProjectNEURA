@@ -1,0 +1,20 @@
+{
+  "version": "1.2",
+  "parent_archive": "history/NEURA_Research_Package_v1.1.zip",
+  "parent_sha256": "b7a6b93e3919080bf7e23569dfb78155197f6fdf7f81c608250bb8eeea85e86b",
+  "campaign": "K bounded experiments executed; partial scientific qualification",
+  "new_training_event_rows": 10444800,
+  "passing_check_invocations": 51069,
+  "evidence": ["docs/REPORT.md", "docs/PROTOCOL.md", "docs/QUALIFICATION.md", "docs/LITERATURE.md", "results/summary.json", "results/specimen.json"],
+  "preserved_negative_results": ["free-running NumPy/PyTorch action divergence 3/3", "zero exact heldout reward-only larger graph reconstruction", "bidirectional query protocol below one-way heldout oracle", "quantized latent noisy-training underperformance", "cross-lineage incompatibility"],
+  "next_campaign": "L — Mechanism-level learning, grounded abstraction, and interactive communication",
+  "next_actions": [
+    "L0: verify nested archive hashes; read all K reports; freeze historical results. Prospectively record hypotheses, split definitions, seeds, compute budgets and promotion criteria before executing new training. Keep negative outcomes.",
+    "L1: diagnose dialogue credit assignment. Compare learned query vs fixed random bijective query control, frozen query vs jointly trained, single-question vs multiple exchanges, independent exact-reward learner vs gradient-assisted control. Retain one-way exact oracle and matched bit costs; test unseen task/query contexts without supplying token meanings to learned arms.",
+    "L2: diagnose graph reward-only failure with balanced curriculum and factorization controls. Compare sparse exact and dense field rewards, matched network, alphabet/length, training compute, noise and observation encodings; use true graph motif holdouts and node permutation symmetry, then hold out graph sizes (3→4 nodes). Distinguish withheld values in a known schema from novel ontology or new relation types. No grammar claim without productive generalization.",
+    "L3: extend causal transmission intervention with controlled partial shuffles, slot permutation and symbol relabeling, random bijections and genuinely learned nonperfect source codes. Cluster by source, balance semantic structure with entropy and task competence, evaluate partner cross-play and online alignment. Avoid selecting only successful codes for population-wide claims.",
+    "L4: match scalar/categorical channel parameter count, training budget, forward noise and gradient estimator. Compare exact-score policy gradients and noise-aware STE; evaluate rate-distortion, capacity and heldout tasks; preserve exact finite error enumeration when feasible.",
+    "L5: independent process sandbox on distinct runtime if available; independently reproduce published benchmark (e.g. Li & Bowling or Ren et al.) with pinned public code and comparable settings. If no external host with attested disjoint dependency roots, leave external qualification UNVERIFIED. Expand prior art before novelty claim."
+  ],
+  "unverified": ["external independent provenance and complete Aether Synthesis audit closure", "OS adversarial side channels and cross-platform execution", "productive grammar beyond finite labeled graph or dialogue", "matched broad alphabet/length/split factorial", "true novel ontology or tasks", "general population-level and latent-robustness claims", "novelty and published benchmark reproduction"]
+}

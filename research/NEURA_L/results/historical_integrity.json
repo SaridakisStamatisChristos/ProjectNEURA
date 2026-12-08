@@ -1,0 +1,20 @@
+[
+  {
+    "version": "1.2",
+    "files": 116,
+    "manifest": 114,
+    "archive_sha256": "90a85ee60eb7819742712f09226ae70f3079f419fa9782fbb0c0b02b9391b897"
+  },
+  {
+    "version": "1.1",
+    "files": 110,
+    "manifest": 108,
+    "archive_sha256": "b7a6b93e3919080bf7e23569dfb78155197f6fdf7f81c608250bb8eeea85e86b"
+  },
+  {
+    "version": "1.0",
+    "files": 558,
+    "manifest": 557,
+    "archive_sha256": "1472f0c54ba24bfd1589ada67beaeeda37ae5fd9ebe380d3780f609adacd08a7"
+  }
+]

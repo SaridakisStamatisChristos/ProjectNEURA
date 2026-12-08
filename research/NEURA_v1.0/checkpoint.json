@@ -1,0 +1,53 @@
+{
+  "project": "NEURA",
+  "version": "1.0",
+  "state": "A-I bounded campaigns executed; partial scientific qualification; J next",
+  "main_segments": 85,
+  "dependent_warm_start_segments": 15,
+  "pilot_segments": 50,
+  "main_training_messages": 2448000,
+  "main_verification": {
+    "run_count": 85,
+    "checks": 8430,
+    "failures": [],
+    "method": "Pure-Python Counter/accuracy and NumPy sender and receiver forward passes from saved weights; same host, model serialization and underlying artifact provenance; external independence not established."
+  },
+  "extended_verification": {
+    "checks": 320,
+    "failures": [],
+    "independence": "Independent implementation of evaluation on same host and checkpoint, not an external laboratory."
+  },
+  "perfect_factorization_seeds": [
+    {
+      "condition": "C_reward",
+      "seed": 71
+    },
+    {
+      "condition": "C_reward_rep",
+      "seed": 113
+    },
+    {
+      "condition": "C_reward_rep",
+      "seed": 127
+    }
+  ],
+  "next_campaign": "J \u2014 causal and external qualification",
+  "next_action": "J1 pre-register split/seed protocol, then matched reward-only opaque/factorized comparison and independent implementation",
+  "preserve": [
+    "pilot_v0",
+    "results",
+    "logs",
+    "models",
+    "figures",
+    "docs"
+  ],
+  "unverified": [
+    "external independent training",
+    "grounded relationships",
+    "recursive/variable-length grammar",
+    "OS-isolated agents",
+    "prospective statistics",
+    "cross-platform reproducibility",
+    "novelty"
+  ]
+}

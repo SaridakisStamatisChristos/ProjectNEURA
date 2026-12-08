@@ -1,0 +1,6 @@
+{
+  "run_count": 85,
+  "checks": 8430,
+  "failures": [],
+  "method": "Pure-Python Counter/accuracy and NumPy sender and receiver forward passes from saved weights; same host, model serialization and underlying artifact provenance; external independence not established."
+}

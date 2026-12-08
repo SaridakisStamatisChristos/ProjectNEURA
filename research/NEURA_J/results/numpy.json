@@ -1,0 +1,482 @@
+[
+  {
+    "seed": 301,
+    "step": 450,
+    "train": 0.9375,
+    "test": 0.9375,
+    "full": 0.9375,
+    "perfect": false
+  },
+  {
+    "seed": 302,
+    "step": 450,
+    "train": 0.4791666666666667,
+    "test": 0.3125,
+    "full": 0.4375,
+    "perfect": false
+  },
+  {
+    "seed": 303,
+    "step": 450,
+    "train": 0.6041666666666666,
+    "test": 0.375,
+    "full": 0.546875,
+    "perfect": false
+  },
+  {
+    "seed": 304,
+    "step": 450,
+    "train": 0.5208333333333334,
+    "test": 0.1875,
+    "full": 0.4375,
+    "perfect": false
+  },
+  {
+    "seed": 305,
+    "step": 450,
+    "train": 0.5833333333333334,
+    "test": 0.3125,
+    "full": 0.515625,
+    "perfect": false
+  },
+  {
+    "seed": 306,
+    "step": 450,
+    "train": 0.5208333333333334,
+    "test": 0.125,
+    "full": 0.421875,
+    "perfect": false
+  },
+  {
+    "seed": 307,
+    "step": 450,
+    "train": 0.6041666666666666,
+    "test": 0.375,
+    "full": 0.546875,
+    "perfect": false
+  },
+  {
+    "seed": 308,
+    "step": 450,
+    "train": 0.5208333333333334,
+    "test": 0.4375,
+    "full": 0.5,
+    "perfect": false
+  },
+  {
+    "seed": 309,
+    "step": 450,
+    "train": 0.625,
+    "test": 0.25,
+    "full": 0.53125,
+    "perfect": false
+  },
+  {
+    "seed": 310,
+    "step": 450,
+    "train": 0.5625,
+    "test": 0.375,
+    "full": 0.515625,
+    "perfect": false
+  },
+  {
+    "seed": 311,
+    "step": 450,
+    "train": 0.4375,
+    "test": 0.125,
+    "full": 0.359375,
+    "perfect": false
+  },
+  {
+    "seed": 312,
+    "step": 450,
+    "train": 0.4583333333333333,
+    "test": 0.3125,
+    "full": 0.421875,
+    "perfect": false
+  },
+  {
+    "seed": 313,
+    "step": 450,
+    "train": 0.6666666666666666,
+    "test": 0.5,
+    "full": 0.625,
+    "perfect": false
+  },
+  {
+    "seed": 314,
+    "step": 450,
+    "train": 0.7291666666666666,
+    "test": 0.5625,
+    "full": 0.6875,
+    "perfect": false
+  },
+  {
+    "seed": 315,
+    "step": 450,
+    "train": 0.5208333333333334,
+    "test": 0.25,
+    "full": 0.453125,
+    "perfect": false
+  },
+  {
+    "seed": 316,
+    "step": 450,
+    "train": 0.5833333333333334,
+    "test": 0.375,
+    "full": 0.53125,
+    "perfect": false
+  },
+  {
+    "seed": 317,
+    "step": 450,
+    "train": 0.5625,
+    "test": 0.3125,
+    "full": 0.5,
+    "perfect": false
+  },
+  {
+    "seed": 318,
+    "step": 450,
+    "train": 0.9166666666666666,
+    "test": 0.9375,
+    "full": 0.921875,
+    "perfect": false
+  },
+  {
+    "seed": 319,
+    "step": 450,
+    "train": 0.7083333333333334,
+    "test": 0.625,
+    "full": 0.6875,
+    "perfect": false
+  },
+  {
+    "seed": 320,
+    "step": 450,
+    "train": 0.5416666666666666,
+    "test": 0.3125,
+    "full": 0.484375,
+    "perfect": false
+  },
+  {
+    "seed": 321,
+    "step": 450,
+    "train": 0.4375,
+    "test": 0.375,
+    "full": 0.421875,
+    "perfect": false
+  },
+  {
+    "seed": 322,
+    "step": 450,
+    "train": 0.4791666666666667,
+    "test": 0.125,
+    "full": 0.390625,
+    "perfect": false
+  },
+  {
+    "seed": 323,
+    "step": 450,
+    "train": 0.6875,
+    "test": 0.375,
+    "full": 0.609375,
+    "perfect": false
+  },
+  {
+    "seed": 324,
+    "step": 450,
+    "train": 0.4166666666666667,
+    "test": 0.25,
+    "full": 0.375,
+    "perfect": false
+  },
+  {
+    "seed": 325,
+    "step": 450,
+    "train": 0.5625,
+    "test": 0.375,
+    "full": 0.515625,
+    "perfect": false
+  },
+  {
+    "seed": 326,
+    "step": 450,
+    "train": 0.625,
+    "test": 0.625,
+    "full": 0.625,
+    "perfect": false
+  },
+  {
+    "seed": 327,
+    "step": 450,
+    "train": 0.7708333333333334,
+    "test": 0.6875,
+    "full": 0.75,
+    "perfect": false
+  },
+  {
+    "seed": 328,
+    "step": 450,
+    "train": 0.6041666666666666,
+    "test": 0.375,
+    "full": 0.546875,
+    "perfect": false
+  },
+  {
+    "seed": 329,
+    "step": 450,
+    "train": 0.5208333333333334,
+    "test": 0.375,
+    "full": 0.484375,
+    "perfect": false
+  },
+  {
+    "seed": 330,
+    "step": 450,
+    "train": 0.6458333333333334,
+    "test": 0.5625,
+    "full": 0.625,
+    "perfect": false
+  },
+  {
+    "seed": 301,
+    "step": 900,
+    "train": 0.9375,
+    "test": 0.9375,
+    "full": 0.9375,
+    "perfect": false
+  },
+  {
+    "seed": 302,
+    "step": 900,
+    "train": 0.5833333333333334,
+    "test": 0.4375,
+    "full": 0.546875,
+    "perfect": false
+  },
+  {
+    "seed": 303,
+    "step": 900,
+    "train": 0.6458333333333334,
+    "test": 0.4375,
+    "full": 0.59375,
+    "perfect": false
+  },
+  {
+    "seed": 304,
+    "step": 900,
+    "train": 0.6041666666666666,
+    "test": 0.25,
+    "full": 0.515625,
+    "perfect": false
+  },
+  {
+    "seed": 305,
+    "step": 900,
+    "train": 0.625,
+    "test": 0.25,
+    "full": 0.53125,
+    "perfect": false
+  },
+  {
+    "seed": 306,
+    "step": 900,
+    "train": 0.5416666666666666,
+    "test": 0.1875,
+    "full": 0.453125,
+    "perfect": false
+  },
+  {
+    "seed": 307,
+    "step": 900,
+    "train": 0.6666666666666666,
+    "test": 0.4375,
+    "full": 0.609375,
+    "perfect": false
+  },
+  {
+    "seed": 308,
+    "step": 900,
+    "train": 0.6875,
+    "test": 0.375,
+    "full": 0.609375,
+    "perfect": false
+  },
+  {
+    "seed": 309,
+    "step": 900,
+    "train": 0.7291666666666666,
+    "test": 0.4375,
+    "full": 0.65625,
+    "perfect": false
+  },
+  {
+    "seed": 310,
+    "step": 900,
+    "train": 0.6666666666666666,
+    "test": 0.3125,
+    "full": 0.578125,
+    "perfect": false
+  },
+  {
+    "seed": 311,
+    "step": 900,
+    "train": 0.5416666666666666,
+    "test": 0.0625,
+    "full": 0.421875,
+    "perfect": false
+  },
+  {
+    "seed": 312,
+    "step": 900,
+    "train": 0.5,
+    "test": 0.4375,
+    "full": 0.484375,
+    "perfect": false
+  },
+  {
+    "seed": 313,
+    "step": 900,
+    "train": 0.7083333333333334,
+    "test": 0.625,
+    "full": 0.6875,
+    "perfect": false
+  },
+  {
+    "seed": 314,
+    "step": 900,
+    "train": 0.7291666666666666,
+    "test": 0.5,
+    "full": 0.671875,
+    "perfect": false
+  },
+  {
+    "seed": 315,
+    "step": 900,
+    "train": 0.5833333333333334,
+    "test": 0.25,
+    "full": 0.5,
+    "perfect": false
+  },
+  {
+    "seed": 316,
+    "step": 900,
+    "train": 0.625,
+    "test": 0.625,
+    "full": 0.625,
+    "perfect": false
+  },
+  {
+    "seed": 317,
+    "step": 900,
+    "train": 0.6458333333333334,
+    "test": 0.3125,
+    "full": 0.5625,
+    "perfect": false
+  },
+  {
+    "seed": 318,
+    "step": 900,
+    "train": 0.9375,
+    "test": 0.9375,
+    "full": 0.9375,
+    "perfect": false
+  },
+  {
+    "seed": 319,
+    "step": 900,
+    "train": 0.7083333333333334,
+    "test": 0.5625,
+    "full": 0.671875,
+    "perfect": false
+  },
+  {
+    "seed": 320,
+    "step": 900,
+    "train": 0.625,
+    "test": 0.3125,
+    "full": 0.546875,
+    "perfect": false
+  },
+  {
+    "seed": 321,
+    "step": 900,
+    "train": 0.5625,
+    "test": 0.375,
+    "full": 0.515625,
+    "perfect": false
+  },
+  {
+    "seed": 322,
+    "step": 900,
+    "train": 0.5833333333333334,
+    "test": 0.1875,
+    "full": 0.484375,
+    "perfect": false
+  },
+  {
+    "seed": 323,
+    "step": 900,
+    "train": 0.7083333333333334,
+    "test": 0.3125,
+    "full": 0.609375,
+    "perfect": false
+  },
+  {
+    "seed": 324,
+    "step": 900,
+    "train": 0.4375,
+    "test": 0.25,
+    "full": 0.390625,
+    "perfect": false
+  },
+  {
+    "seed": 325,
+    "step": 900,
+    "train": 0.6041666666666666,
+    "test": 0.3125,
+    "full": 0.53125,
+    "perfect": false
+  },
+  {
+    "seed": 326,
+    "step": 900,
+    "train": 0.625,
+    "test": 0.625,
+    "full": 0.625,
+    "perfect": false
+  },
+  {
+    "seed": 327,
+    "step": 900,
+    "train": 0.7708333333333334,
+    "test": 0.6875,
+    "full": 0.75,
+    "perfect": false
+  },
+  {
+    "seed": 328,
+    "step": 900,
+    "train": 0.7083333333333334,
+    "test": 0.375,
+    "full": 0.625,
+    "perfect": false
+  },
+  {
+    "seed": 329,
+    "step": 900,
+    "train": 0.6666666666666666,
+    "test": 0.25,
+    "full": 0.5625,
+    "perfect": false
+  },
+  {
+    "seed": 330,
+    "step": 900,
+    "train": 0.6666666666666666,
+    "test": 0.5625,
+    "full": 0.640625,
+    "perfect": false
+  }
+]

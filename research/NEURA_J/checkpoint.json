@@ -1,0 +1,25 @@
+{
+  "version": "1.1",
+  "parent_sha256": "1472f0c54ba24bfd1589ada67beaeeda37ae5fd9ebe380d3780f609adacd08a7",
+  "campaign": "J bounded experiments executed; partial qualification",
+  "new_trajectories": 595,
+  "new_events": 26208000,
+  "new_verification_checks": 5878,
+  "failures": 0,
+  "next_campaign": "K \u2014 Robust, productive and population-level communication",
+  "next_actions": [
+    "K1: finish J3 exact replication with matched initialization and gradient finite-difference checks, external independent host if available; prospectively vary observation encodings, balanced split families, alphabet and channel lengths.",
+    "K2: larger graph tasks, held-out graph structures and new atoms; variable-length and bidirectional codes; match length including EOS costs.",
+    "K3: randomize source structure interventions, population turnover, cross-play and fresh learners; cluster by source code.",
+    "K4: matched noisy finite-bit continuous vs discrete comparison; robust task transfer.",
+    "K5: independent process sandbox and external laboratory replication; further prior art and reproduce published benchmarks."
+  ],
+  "unverified": [
+    "external independent provenance",
+    "OS adversarial side channels",
+    "productive grammar beyond finite graph",
+    "novelty",
+    "cross-platform runtime",
+    "matched noise and expanded alphabet sweep"
+  ]
+}

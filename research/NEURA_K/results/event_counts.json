@@ -1,0 +1,27 @@
+{
+  "stored_event_rows": 10444800,
+  "individual_trajectory_event_records_including_both_free_arms": 10617600,
+  "supervised_distinct_teaching_exposures": 5376,
+  "scope": "Replay rows are repeated computations, not independent samples. Free paired rows contain two trajectories. No evaluation events counted here.",
+  "by_array": {
+    "categorical_noise0.npz:events": 614400,
+    "categorical_noise5.npz:events": 614400,
+    "dialogue_q1.npz:events": 1152000,
+    "dialogue_q2.npz:events": 1152000,
+    "dialogue_q4.npz:events": 1152000,
+    "free_1601.npz:events": 57600,
+    "free_1602.npz:events": 57600,
+    "free_1603.npz:events": 57600,
+    "graph_cost0_train.npz:events": 537600,
+    "graph_cost3_train.npz:events": 537600,
+    "graph_ste.npz:events": 691200,
+    "latent_noise0.npz:events": 614400,
+    "latent_noise5.npz:events": 614400,
+    "matched_1601.npz:events": 57600,
+    "matched_1602.npz:events": 57600,
+    "matched_1603.npz:events": 57600,
+    "turnover.npz:g1_events": 806400,
+    "turnover.npz:g2_events": 806400,
+    "turnover.npz:g3_events": 806400
+  }
+}

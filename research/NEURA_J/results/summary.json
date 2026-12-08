@@ -1,0 +1,231 @@
+{
+  "conditions": {
+    "control_constant": {
+      "n": 30,
+      "mean_test": 0.016666666666666666,
+      "bootstrap95": [
+        0.008333333333333333,
+        0.027083333333333334
+      ],
+      "mean_train": 0.015277777777777776
+    },
+    "control_fixed": {
+      "n": 30,
+      "mean_test": 1.0,
+      "bootstrap95": [
+        1.0,
+        1.0
+      ],
+      "mean_train": 1.0
+    },
+    "control_random": {
+      "n": 30,
+      "mean_test": 0.01494140625,
+      "bootstrap95": [
+        0.012272135416666666,
+        0.017513020833333334
+      ],
+      "mean_train": 0.015852864583333334
+    },
+    "isolated": {
+      "n": 5,
+      "mean_test": 0.3125,
+      "bootstrap95": [
+        0.2125,
+        0.4125
+      ],
+      "mean_train": 0.6833333333333333
+    },
+    "modular_factor_exact": {
+      "n": 30,
+      "mean_test": 0.26666666666666666,
+      "bootstrap95": [
+        0.16875,
+        0.375
+      ],
+      "mean_train": 0.6645833333333333,
+      "perfect": 2,
+      "wilson95": [
+        0.018477023791270378,
+        0.2132345836261692
+      ]
+    },
+    "modular_factor_shaped": {
+      "n": 30,
+      "mean_test": 0.5270833333333333,
+      "bootstrap95": [
+        0.43333333333333335,
+        0.6229166666666667
+      ],
+      "mean_train": 0.7229166666666668,
+      "perfect": 4,
+      "wilson95": [
+        0.053096554840547455,
+        0.2968132668203629
+      ]
+    },
+    "modular_opaque_exact": {
+      "n": 30,
+      "mean_test": 0.0020833333333333333,
+      "bootstrap95": [
+        0.0,
+        0.00625
+      ],
+      "mean_train": 0.37500000000000006,
+      "perfect": 0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ]
+    },
+    "modular_opaque_shaped": {
+      "n": 30,
+      "mean_test": 0.0125,
+      "bootstrap95": [
+        0.004166666666666667,
+        0.022916666666666665
+      ],
+      "mean_train": 0.3388888888888889,
+      "perfect": 0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ]
+    },
+    "numpy": {
+      "n": 30,
+      "mean_test": 0.42083333333333334,
+      "bootstrap95": [
+        0.35208333333333336,
+        0.49583333333333335
+      ],
+      "mean_train": 0.6541666666666667,
+      "perfect": 0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ]
+    },
+    "pair_factor_shaped": {
+      "n": 30,
+      "mean_test": 0.07291666666666667,
+      "bootstrap95": [
+        0.035416666666666666,
+        0.11666666666666667
+      ],
+      "mean_train": 0.7416666666666667,
+      "perfect": 0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ]
+    },
+    "pair_opaque_shaped": {
+      "n": 30,
+      "mean_test": 0.00625,
+      "bootstrap95": [
+        0.0,
+        0.014583333333333334
+      ],
+      "mean_train": 0.39722222222222225,
+      "perfect": 0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ]
+    },
+    "random_factor_shaped": {
+      "n": 30,
+      "mean_test": 0.2,
+      "bootstrap95": [
+        0.1375,
+        0.27708333333333335
+      ],
+      "mean_train": 0.6604166666666667,
+      "perfect": 1,
+      "wilson95": [
+        0.005908590381612441,
+        0.16670390991409173
+      ]
+    },
+    "random_opaque_shaped": {
+      "n": 30,
+      "mean_test": 0.004166666666666667,
+      "bootstrap95": [
+        0.0,
+        0.010416666666666666
+      ],
+      "mean_train": 0.27569444444444446,
+      "perfect": 0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ]
+    },
+    "relational_0": {
+      "n": 10,
+      "mean_test": 0.23125,
+      "bootstrap95": [
+        0.1375,
+        0.35
+      ],
+      "mean_train": 0.4083333333333334
+    },
+    "relational_3": {
+      "n": 10,
+      "mean_test": 0.06875,
+      "bootstrap95": [
+        0.03125,
+        0.10625
+      ],
+      "mean_train": 0.14166666666666666
+    }
+  },
+  "paired_factor_minus_opaque": {
+    "modular": {
+      "difference": 0.5145833333333333,
+      "bootstrap95": [
+        0.42291666666666666,
+        0.6125
+      ]
+    },
+    "random": {
+      "difference": 0.19583333333333333,
+      "bootstrap95": [
+        0.13333333333333333,
+        0.27291666666666664
+      ]
+    },
+    "pair": {
+      "difference": 0.06666666666666667,
+      "bootstrap95": [
+        0.029166666666666667,
+        0.11041666666666666
+      ]
+    }
+  },
+  "gamma": {
+    "12": {
+      "True": 0.7428571428571429,
+      "False": 0.4392857142857143
+    },
+    "24": {
+      "True": 0.9964285714285714,
+      "False": 0.6857142857142857
+    },
+    "48": {
+      "True": 1.0,
+      "False": 0.75
+    }
+  },
+  "primary_trajectories": 180,
+  "additional_reward_trajectories": 60,
+  "numpy": 30,
+  "isolated": 5,
+  "controls": 90,
+  "relational": 20,
+  "gamma_trajectories": 210,
+  "new_training_events": 26208000,
+  "new_verification_checks": 5878,
+  "perfect_intervention_cases": 86016
+}

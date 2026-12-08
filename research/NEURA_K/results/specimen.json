@@ -1,0 +1,1188 @@
+{
+  "source": [
+    "modular_factor_exact",
+    218
+  ],
+  "seed": 1202,
+  "generation": 4,
+  "method": "supervised transmission, selected post hoc; not a new emergence",
+  "slot_to_attribute": [
+    1,
+    0,
+    2
+  ],
+  "dictionary": [
+    {
+      "0": 3,
+      "1": 1,
+      "2": 0,
+      "3": 2
+    },
+    {
+      "0": 2,
+      "1": 3,
+      "2": 0,
+      "3": 1
+    },
+    {
+      "0": 3,
+      "1": 2,
+      "2": 0,
+      "3": 1
+    }
+  ],
+  "examples": [
+    {
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "message": [
+        2,
+        2,
+        2
+      ],
+      "prediction": [
+        0,
+        0,
+        0
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "message": [
+        2,
+        2,
+        3
+      ],
+      "prediction": [
+        0,
+        0,
+        1
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        0,
+        0,
+        2
+      ],
+      "message": [
+        2,
+        2,
+        1
+      ],
+      "prediction": [
+        0,
+        0,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        0,
+        3
+      ],
+      "message": [
+        2,
+        2,
+        0
+      ],
+      "prediction": [
+        0,
+        0,
+        3
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        1,
+        0
+      ],
+      "message": [
+        1,
+        2,
+        2
+      ],
+      "prediction": [
+        0,
+        1,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        1,
+        1
+      ],
+      "message": [
+        1,
+        2,
+        3
+      ],
+      "prediction": [
+        0,
+        1,
+        1
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        0,
+        1,
+        2
+      ],
+      "message": [
+        1,
+        2,
+        1
+      ],
+      "prediction": [
+        0,
+        1,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        1,
+        3
+      ],
+      "message": [
+        1,
+        2,
+        0
+      ],
+      "prediction": [
+        0,
+        1,
+        3
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        2,
+        0
+      ],
+      "message": [
+        3,
+        2,
+        2
+      ],
+      "prediction": [
+        0,
+        2,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        2,
+        1
+      ],
+      "message": [
+        3,
+        2,
+        3
+      ],
+      "prediction": [
+        0,
+        2,
+        1
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        0,
+        2,
+        2
+      ],
+      "message": [
+        3,
+        2,
+        1
+      ],
+      "prediction": [
+        0,
+        2,
+        2
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        0,
+        2,
+        3
+      ],
+      "message": [
+        3,
+        2,
+        0
+      ],
+      "prediction": [
+        0,
+        2,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        0,
+        3,
+        0
+      ],
+      "message": [
+        0,
+        2,
+        2
+      ],
+      "prediction": [
+        0,
+        3,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        3,
+        1
+      ],
+      "message": [
+        0,
+        2,
+        3
+      ],
+      "prediction": [
+        0,
+        3,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        3,
+        2
+      ],
+      "message": [
+        0,
+        2,
+        1
+      ],
+      "prediction": [
+        0,
+        3,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        0,
+        3,
+        3
+      ],
+      "message": [
+        0,
+        2,
+        0
+      ],
+      "prediction": [
+        0,
+        3,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "message": [
+        2,
+        3,
+        2
+      ],
+      "prediction": [
+        1,
+        0,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        0,
+        1
+      ],
+      "message": [
+        2,
+        3,
+        3
+      ],
+      "prediction": [
+        1,
+        0,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        0,
+        2
+      ],
+      "message": [
+        2,
+        3,
+        1
+      ],
+      "prediction": [
+        1,
+        0,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        0,
+        3
+      ],
+      "message": [
+        2,
+        3,
+        0
+      ],
+      "prediction": [
+        1,
+        0,
+        3
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        1,
+        0
+      ],
+      "message": [
+        1,
+        3,
+        2
+      ],
+      "prediction": [
+        1,
+        1,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        1,
+        1
+      ],
+      "message": [
+        1,
+        3,
+        3
+      ],
+      "prediction": [
+        1,
+        1,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        1,
+        2
+      ],
+      "message": [
+        1,
+        3,
+        1
+      ],
+      "prediction": [
+        1,
+        1,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        1,
+        3
+      ],
+      "message": [
+        1,
+        3,
+        0
+      ],
+      "prediction": [
+        1,
+        1,
+        3
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        2,
+        0
+      ],
+      "message": [
+        3,
+        3,
+        2
+      ],
+      "prediction": [
+        1,
+        2,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        2,
+        1
+      ],
+      "message": [
+        3,
+        3,
+        3
+      ],
+      "prediction": [
+        1,
+        2,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        2,
+        2
+      ],
+      "message": [
+        3,
+        3,
+        1
+      ],
+      "prediction": [
+        1,
+        2,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        2,
+        3
+      ],
+      "message": [
+        3,
+        3,
+        0
+      ],
+      "prediction": [
+        1,
+        2,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        1,
+        3,
+        0
+      ],
+      "message": [
+        0,
+        3,
+        2
+      ],
+      "prediction": [
+        1,
+        3,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        3,
+        1
+      ],
+      "message": [
+        0,
+        3,
+        3
+      ],
+      "prediction": [
+        1,
+        3,
+        1
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        1,
+        3,
+        2
+      ],
+      "message": [
+        0,
+        3,
+        1
+      ],
+      "prediction": [
+        1,
+        3,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        1,
+        3,
+        3
+      ],
+      "message": [
+        0,
+        3,
+        0
+      ],
+      "prediction": [
+        1,
+        3,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        2,
+        0,
+        0
+      ],
+      "message": [
+        2,
+        0,
+        2
+      ],
+      "prediction": [
+        2,
+        0,
+        0
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        2,
+        0,
+        1
+      ],
+      "message": [
+        2,
+        0,
+        3
+      ],
+      "prediction": [
+        2,
+        0,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        0,
+        2
+      ],
+      "message": [
+        2,
+        0,
+        1
+      ],
+      "prediction": [
+        2,
+        0,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        0,
+        3
+      ],
+      "message": [
+        2,
+        0,
+        0
+      ],
+      "prediction": [
+        2,
+        0,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        2,
+        1,
+        0
+      ],
+      "message": [
+        1,
+        0,
+        2
+      ],
+      "prediction": [
+        2,
+        1,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        1,
+        1
+      ],
+      "message": [
+        1,
+        0,
+        3
+      ],
+      "prediction": [
+        2,
+        1,
+        1
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        2,
+        1,
+        2
+      ],
+      "message": [
+        1,
+        0,
+        1
+      ],
+      "prediction": [
+        2,
+        1,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        1,
+        3
+      ],
+      "message": [
+        1,
+        0,
+        0
+      ],
+      "prediction": [
+        2,
+        1,
+        3
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        2,
+        0
+      ],
+      "message": [
+        3,
+        0,
+        2
+      ],
+      "prediction": [
+        2,
+        2,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        2,
+        1
+      ],
+      "message": [
+        3,
+        0,
+        3
+      ],
+      "prediction": [
+        2,
+        2,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        2,
+        2
+      ],
+      "message": [
+        3,
+        0,
+        1
+      ],
+      "prediction": [
+        2,
+        2,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        2,
+        3
+      ],
+      "message": [
+        3,
+        0,
+        0
+      ],
+      "prediction": [
+        2,
+        2,
+        3
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        3,
+        0
+      ],
+      "message": [
+        0,
+        0,
+        2
+      ],
+      "prediction": [
+        2,
+        3,
+        0
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        2,
+        3,
+        1
+      ],
+      "message": [
+        0,
+        0,
+        3
+      ],
+      "prediction": [
+        2,
+        3,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        2,
+        3,
+        2
+      ],
+      "message": [
+        0,
+        0,
+        1
+      ],
+      "prediction": [
+        2,
+        3,
+        2
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        2,
+        3,
+        3
+      ],
+      "message": [
+        0,
+        0,
+        0
+      ],
+      "prediction": [
+        2,
+        3,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        3,
+        0,
+        0
+      ],
+      "message": [
+        2,
+        1,
+        2
+      ],
+      "prediction": [
+        3,
+        0,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        3,
+        0,
+        1
+      ],
+      "message": [
+        2,
+        1,
+        3
+      ],
+      "prediction": [
+        3,
+        0,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        3,
+        0,
+        2
+      ],
+      "message": [
+        2,
+        1,
+        1
+      ],
+      "prediction": [
+        3,
+        0,
+        2
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        3,
+        0,
+        3
+      ],
+      "message": [
+        2,
+        1,
+        0
+      ],
+      "prediction": [
+        3,
+        0,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        3,
+        1,
+        0
+      ],
+      "message": [
+        1,
+        1,
+        2
+      ],
+      "prediction": [
+        3,
+        1,
+        0
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        3,
+        1,
+        1
+      ],
+      "message": [
+        1,
+        1,
+        3
+      ],
+      "prediction": [
+        3,
+        1,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        3,
+        1,
+        2
+      ],
+      "message": [
+        1,
+        1,
+        1
+      ],
+      "prediction": [
+        3,
+        1,
+        2
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        3,
+        1,
+        3
+      ],
+      "message": [
+        1,
+        1,
+        0
+      ],
+      "prediction": [
+        3,
+        1,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        3,
+        2,
+        0
+      ],
+      "message": [
+        3,
+        1,
+        2
+      ],
+      "prediction": [
+        3,
+        2,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        3,
+        2,
+        1
+      ],
+      "message": [
+        3,
+        1,
+        3
+      ],
+      "prediction": [
+        3,
+        2,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        3,
+        2,
+        2
+      ],
+      "message": [
+        3,
+        1,
+        1
+      ],
+      "prediction": [
+        3,
+        2,
+        2
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        3,
+        2,
+        3
+      ],
+      "message": [
+        3,
+        1,
+        0
+      ],
+      "prediction": [
+        3,
+        2,
+        3
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        3,
+        3,
+        0
+      ],
+      "message": [
+        0,
+        1,
+        2
+      ],
+      "prediction": [
+        3,
+        3,
+        0
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        3,
+        3,
+        1
+      ],
+      "message": [
+        0,
+        1,
+        3
+      ],
+      "prediction": [
+        3,
+        3,
+        1
+      ],
+      "heldout": true
+    },
+    {
+      "state": [
+        3,
+        3,
+        2
+      ],
+      "message": [
+        0,
+        1,
+        1
+      ],
+      "prediction": [
+        3,
+        3,
+        2
+      ],
+      "heldout": false
+    },
+    {
+      "state": [
+        3,
+        3,
+        3
+      ],
+      "message": [
+        0,
+        1,
+        0
+      ],
+      "prediction": [
+        3,
+        3,
+        3
+      ],
+      "heldout": false
+    }
+  ]
+}

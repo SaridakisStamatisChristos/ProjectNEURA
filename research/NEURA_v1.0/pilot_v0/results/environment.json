@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "torch": "2.10.0+cpu",
+  "steps": 450,
+  "batch": 64,
+  "seeds": [
+    17,
+    29,
+    43,
+    59,
+    71
+  ],
+  "wall_seconds": 26.331806898117065,
+  "cpu_threads": 1
+}

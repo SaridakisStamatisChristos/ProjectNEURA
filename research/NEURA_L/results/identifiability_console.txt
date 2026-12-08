@@ -1,0 +1,2 @@
+[(1, 'exhaustive', 0.0), (2, 'exhaustive', 0.0), (3, 'exhaustive', 0.0), (4, 'exhaustive', 0.19037546271813854), (5, 'Monte Carlo', 0.56145), (6, 'Monte Carlo', 0.79005), (8, 'Monte Carlo', 0.95725), (12, 'Monte Carlo', 0.9989), (16, 'Monte Carlo', 1.0), (24, 'Monte Carlo', 1.0)]
+direct enumeration checks 31

@@ -1,0 +1,6 @@
+graph_ste base {'base': 1.0, 'cycle': 0.5104, 'new_atom': 0.0, 'new_atom_cycle': 0.0}
+graph_ste adapt {'base': 0.9978, 'cycle': 0.6042, 'new_atom': 0.2952, 'new_atom_cycle': 0.1575}
+categorical_noise0 base {'train': 0.9219, 'test': 0.474, 'entropy': 5.6965}
+categorical_noise5 base {'train': 0.8056, 'test': 0.4115, 'entropy': 5.4515}
+latent_noise0 base {'train': 0.941, 'test': 0.8281, 'entropy': 5.8659}
+latent_noise5 base {'train': 0.4653, 'test': 0.1667, 'entropy': 4.5951}
