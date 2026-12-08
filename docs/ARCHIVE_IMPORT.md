@@ -19,3 +19,9 @@ Full workspaces are ignored by Git. Run each historical campaign from its own ex
 After examining the public-safe curated files, commit them with Git. Do not commit full ZIPs, raw logs or model binaries. Attach the unchanged cumulative ZIP and checksum as GitHub release assets manually or from a network-enabled authenticated CLI; no release upload is claimed by this bootstrap.
 
 Linux CPU was the historical execution environment. Windows/macOS qualification and external independent replication remain open.
+
+## GitHub-assisted migration (no local Git required)
+
+Create a GitHub release with tag `research-v1.3` on main and attach the unchanged file `NEURA_Research_Package_v1.3.zip`. Publishing that release triggers the bounded import workflow. It verifies all four archive hashes and all manifests, imports the curated research tree, syntax-checks Python, and pushes a separate `archive-import/v1.3` review branch. It does not merge into main, run model training or publish a release itself. The workflow can also be started manually after the asset is present. If a review branch already exists, examine it before rerunning; the workflow never force-pushes.
+
+The historical archive is public only if you choose to attach it to the public release. The connector used to bootstrap the repository cannot upload release assets. The workflow is installed but not yet run against a release asset.
