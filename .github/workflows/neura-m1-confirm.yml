@@ -1,0 +1,43 @@
+name: NEURA M1 confirmatory grounding
+on:
+  push:
+    branches: [research/campaign-m-t]
+    paths:
+      - '.github/workflows/neura-m1-confirm.yml'
+      - 'research/NEURA_M/m1_confirm.py'
+      - 'research/NEURA_M/m1_confirm_config.json'
+      - 'research/NEURA_M/verify_m1_confirm.py'
+      - 'research/NEURA_M/m1_inference.py'
+      - 'research/NEURA_M/greedy_certificate.py'
+permissions:
+  contents: read
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Fetch verified historical asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download research-v1.3 --repo "$GITHUB_REPOSITORY" --pattern 'NEURA_Research_Package_v1.3.zip' --dir "$RUNNER_TEMP"
+      - name: Execute confirmation, independent replay and finite certificate
+        run: |
+          python3 research/NEURA_M/m1_confirm.py research/NEURA_M/m1_confirm_config.json "$RUNNER_TEMP/NEURA_Research_Package_v1.3.zip" "$RUNNER_TEMP/neura-m1-confirm"
+          python3 research/NEURA_M/verify_m1_confirm.py "$RUNNER_TEMP/neura-m1-confirm" research/NEURA_M/m1_confirm_config.json
+          python3 research/NEURA_M/m1_inference.py "$RUNNER_TEMP/neura-m1-confirm" research/NEURA_M/m1_confirm_config.json
+          python3 research/NEURA_M/greedy_certificate.py "$RUNNER_TEMP/neura-m1-confirm"
+          cd "$RUNNER_TEMP/neura-m1-confirm"
+          sha256sum *.json *.bin.gz > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - name: Preserve confirmatory raw evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: neura-m1-confirm-evidence
+          path: ${{ runner.temp }}/neura-m1-confirm
+          retention-days: 90
+          if-no-files-found: warn
