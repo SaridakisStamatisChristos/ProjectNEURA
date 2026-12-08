@@ -104,13 +104,13 @@
       "gate_id": "M3",
       "predecessor_gate": "M2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
-      "scientific_outcome": "INCONCLUSIVE",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Curriculum improves seed-paired exact four-predicate accuracy over uniform training across held-out splits by at least 5 pp, corrected across two domains."
       ],
       "preregistration_ref": "research/NEURA_M/m3_pilot_config.json; research/NEURA_M/m3_confirm_config.json",
-      "source_commit": "1ba42f5692405417967d21c268f074c599c8bd10",
+      "source_commit": "8289f4a8479a4500d3cac87fa8bb38e812d13921",
       "run_ids": [
         48174157939,
         48174505232
@@ -118,18 +118,25 @@
       "evidence": [
         "research/NEURA_M/m3_pilot_evidence.json",
         "research/NEURA_M/m3_pilot_graph_cases.json",
-        "research/NEURA_M/m3_pilot_set_cases.json"
+        "research/NEURA_M/m3_pilot_set_cases.json",
+        "research/NEURA_M/m3_confirm_evidence.json",
+        "research/NEURA_M/m3_confirm_graph_invariant_cases.json",
+        "research/NEURA_M/m3_confirm_graph_flattened_cases.json",
+        "research/NEURA_M/m3_confirm_set_invariant_cases.json",
+        "research/NEURA_M/m3_confirm_set_flattened_cases.json"
       ],
       "verification": [
-        "80 cases; 1434 canonical independently verified graph/set records; 1,843,200 training feature events, 114,720 frozen replay events, 1400 metric groups, 1200 numerical gradient checks."
+        "80 cases; 1434 canonical independently verified graph/set records; 1,843,200 training feature events, 114,720 frozen replay events, 1400 metric groups, 1200 numerical gradient checks.",
+        "Confirmation 320 cases; 7,372,800 train feature events; 458,880 frozen evaluation replays; 5,600 metric groups; 4,800 finite difference checks. Identical dataset digest across phases."
       ],
       "failures": [
-        "Pilot curriculum generally degraded graph size/relation transfer; confirmatory inference pending."
+        "Pilot curriculum generally degraded graph size/relation transfer; confirmatory inference pending.",
+        "Curriculum primary graph -6.737 pp, Holm p=.0000076294; set +.774 pp, Holm p=.347351. No positive primary supported; graph degradation supported within fixed dataset. Invariant set and sparse set positive secondary descriptive only."
       ],
       "limitations": [
         "Fixed graph/set predicate semantics and engineered features; centralized exact expectation; no graph reconstruction or concept invention. Directed relation-family shift, not novel predicate meanings. Same-host reference, fixed data distribution."
       ],
-      "next_action": "Inspect confirmation workflow and retain all cases; independent verification and Holm-corrected primary inference before M3 closure."
+      "next_action": "M4 rate-distortion pilot from already committed prospective config."
     },
     {
       "gate_id": "M4",
