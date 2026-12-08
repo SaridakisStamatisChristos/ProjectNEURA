@@ -5,21 +5,30 @@
       "gate_id": "M0",
       "predecessor_gate": null,
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
       "preregistration_ref": "research/NEURA_M/protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [
-        "Baseline main identical via GitHub compare; historical index and L checkpoint recovered; release bytes not yet re-fetched"
+      "source_commit": "000fbf5c229bcca7f82a895b50be5fdda60bb34f",
+      "run_ids": [
+        48168192842
       ],
-      "verification": [],
+      "evidence": [
+        "research/NEURA_M/m0_verification.json",
+        "research/ARCHIVE_INDEX.json",
+        "research/NEURA_M/protocol.json"
+      ],
+      "verification": [
+        "Fresh release fetch; four nested SHA-256 and CRC checks; 869 manifest entries; 200 original curated byte matches; baseline ancestry and historical diff; compileall; job 147838693706 success."
+      ],
       "failures": [
         "Local git ls-remote: DNS resolution failed"
       ],
-      "limitations": [],
-      "next_action": "Fetch canonical release on GitHub runner, check every archive and curated file, verify source tree and record run."
+      "limitations": [
+        "Historical raw bytes verified on authorized GitHub runner, not mounted locally. External identity-safe scientific replication not established.",
+        "Gate-specific M1 split manifests must be frozen before M1 tests."
+      ],
+      "next_action": "M1: preregister and execute active-anchor experiment."
     },
     {
       "gate_id": "M1",
