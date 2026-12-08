@@ -1,0 +1,37 @@
+name: Import verified research archive
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+permissions:
+  contents: write
+concurrency:
+  group: neura-archive-import-v1-3
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.event.release.tag_name == 'research-v1.3'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Fetch canonical release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download research-v1.3 --repo "$GITHUB_REPOSITORY" --pattern 'NEURA_Research_Package_v1.3.zip' --dir "$RUNNER_TEMP"
+      - name: Verify and import original source
+        run: |
+          python3 tools/import_archive.py "$RUNNER_TEMP/NEURA_Research_Package_v1.3.zip"
+          python3 -m compileall -q research
+      - name: Publish review branch (never merge automatically)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c archive-import/v1.3
+          git add research/
+          git diff --cached --quiet && { echo "No import changes"; exit 0; }
+          git commit -m "Import verified NEURA research history A–L from v1.3"
+          git push origin HEAD:refs/heads/archive-import/v1.3
