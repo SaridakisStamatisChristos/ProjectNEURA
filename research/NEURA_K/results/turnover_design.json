@@ -1,0 +1,128 @@
+[
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "learned"
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "shuffled"
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "learned"
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "shuffled"
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "learned"
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "shuffled"
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "learned"
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "shuffled"
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "learned"
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "shuffled"
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "learned"
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "shuffled"
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "learned"
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "shuffled"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "checks": 320,
+  "failures": [],
+  "independence": "Independent implementation of evaluation on same host and checkpoint, not an external laboratory."
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "seed": 2201,
+    "split": "train",
+    "balanced": 0.6678626543209877,
+    "ablation": 0.5,
+    "accuracy": 0.6578014184397163
+  },
+  {
+    "seed": 2202,
+    "split": "train",
+    "balanced": 0.6853395061728396,
+    "ablation": 0.5,
+    "accuracy": 0.6719858156028369
+  },
+  {
+    "seed": 2203,
+    "split": "train",
+    "balanced": 0.6527777777777778,
+    "ablation": 0.5,
+    "accuracy": 0.6382978723404256
+  },
+  {
+    "seed": 2204,
+    "split": "train",
+    "balanced": 0.6589506172839507,
+    "ablation": 0.5,
+    "accuracy": 0.651595744680851
+  },
+  {
+    "seed": 2205,
+    "split": "train",
+    "balanced": 0.6527777777777778,
+    "ablation": 0.5,
+    "accuracy": 0.6382978723404256
+  },
+  {
+    "seed": 2206,
+    "split": "train",
+    "balanced": 0.6712962962962963,
+    "ablation": 0.5,
+    "accuracy": 0.6595744680851063
+  },
+  {
+    "seed": 2207,
+    "split": "train",
+    "balanced": 0.6851466049382716,
+    "ablation": 0.5,
+    "accuracy": 0.6764184397163121
+  },
+  {
+    "seed": 2208,
+    "split": "train",
+    "balanced": 0.6883873456790124,
+    "ablation": 0.5,
+    "accuracy": 0.6764184397163121
+  },
+  {
+    "seed": 2201,
+    "split": "motif",
+    "balanced": 0.5402462121212122,
+    "ablation": 0.5,
+    "accuracy": 0.7388888888888889
+  },
+  {
+    "seed": 2202,
+    "split": "motif",
+    "balanced": 0.5634469696969697,
+    "ablation": 0.5,
+    "accuracy": 0.7583333333333333
+  },
+  {
+    "seed": 2203,
+    "split": "motif",
+    "balanced": 0.5,
+    "ablation": 0.5,
+    "accuracy": 0.7333333333333333
+  },
+  {
+    "seed": 2204,
+    "split": "motif",
+    "balanced": 0.5052083333333334,
+    "ablation": 0.5,
+    "accuracy": 0.7361111111111112
+  },
+  {
+    "seed": 2205,
+    "split": "motif",
+    "balanced": 0.5,
+    "ablation": 0.5,
+    "accuracy": 0.7333333333333333
+  },
+  {
+    "seed": 2206,
+    "split": "motif",
+    "balanced": 0.5416666666666666,
+    "ablation": 0.5,
+    "accuracy": 0.7555555555555555
+  },
+  {
+    "seed": 2207,
+    "split": "motif",
+    "balanced": 0.5577651515151515,
+    "ablation": 0.5,
+    "accuracy": 0.75
+  },
+  {
+    "seed": 2208,
+    "split": "motif",
+    "balanced": 0.5596590909090909,
+    "ablation": 0.5,
+    "accuracy": 0.7527777777777778
+  },
+  {
+    "seed": 2201,
+    "split": "four",
+    "balanced": 0.5130823766364552,
+    "ablation": 0.5,
+    "accuracy": 0.5269360269360269
+  },
+  {
+    "seed": 2202,
+    "split": "four",
+    "balanced": 0.5351899966431688,
+    "ablation": 0.5,
+    "accuracy": 0.5481740481740481
+  },
+  {
+    "seed": 2203,
+    "split": "four",
+    "balanced": 0.5022742531050688,
+    "ablation": 0.5,
+    "accuracy": 0.5165544332210998
+  },
+  {
+    "seed": 2204,
+    "split": "four",
+    "balanced": 0.505988116817724,
+    "ablation": 0.5,
+    "accuracy": 0.5201156867823534
+  },
+  {
+    "seed": 2205,
+    "split": "four",
+    "balanced": 0.5021631419939577,
+    "ablation": 0.5,
+    "accuracy": 0.5164465164465164
+  },
+  {
+    "seed": 2206,
+    "split": "four",
+    "balanced": 0.5380478348439074,
+    "ablation": 0.5,
+    "accuracy": 0.5509798843132176
+  },
+  {
+    "seed": 2207,
+    "split": "four",
+    "balanced": 0.5448619671030547,
+    "ablation": 0.5,
+    "accuracy": 0.5571095571095571
+  },
+  {
+    "seed": 2208,
+    "split": "four",
+    "balanced": 0.5302057401812689,
+    "ablation": 0.5,
+    "accuracy": 0.5433825433825434
+  }
+]

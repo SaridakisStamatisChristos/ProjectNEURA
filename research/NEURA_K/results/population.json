@@ -1,0 +1,4258 @@
+[
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.791277399432949,
+    "compositional_consistency": 0.5364583333333334,
+    "unique": 33
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 1,
+    "seed": 1201,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.925,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.953125,
+    "parent_agreement": 0.953125,
+    "entropy": 5.90625,
+    "compositional_consistency": 0.984375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 1,
+    "seed": 1201,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.390625,
+    "parent_agreement": 0.390625,
+    "entropy": 4.788909765557392,
+    "compositional_consistency": 0.5989583333333334,
+    "unique": 32
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 2,
+    "seed": 1202,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 2,
+    "seed": 1202,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.075,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.908214015923012,
+    "compositional_consistency": 0.53125,
+    "unique": 37
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 3,
+    "seed": 1203,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.975,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 3,
+    "seed": 1203,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.05,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.952819531114783,
+    "compositional_consistency": 0.5677083333333334,
+    "unique": 35
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.578223149067329,
+    "compositional_consistency": 0.5625,
+    "unique": 29
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 1,
+    "seed": 1205,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.9,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.025,
+    "retention": 0.953125,
+    "parent_agreement": 0.953125,
+    "entropy": 5.90625,
+    "compositional_consistency": 0.984375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 1,
+    "seed": 1205,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.0,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.642283547037795,
+    "compositional_consistency": 0.5364583333333334,
+    "unique": 29
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 2,
+    "seed": 1206,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.95,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.05,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 2,
+    "seed": 1206,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.40625,
+    "parent_agreement": 0.40625,
+    "entropy": 4.939464015923011,
+    "compositional_consistency": 0.53125,
+    "unique": 36
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 3,
+    "seed": 1207,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 3,
+    "seed": 1207,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.075,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.075,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 5.046569531114783,
+    "compositional_consistency": 0.5625,
+    "unique": 38
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.95,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.984375,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.1,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.390625,
+    "parent_agreement": 0.390625,
+    "entropy": 4.954783547037795,
+    "compositional_consistency": 0.5729166666666666,
+    "unique": 36
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 1,
+    "seed": 1209,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 1,
+    "seed": 1209,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.7893133835099375,
+    "compositional_consistency": 0.546875,
+    "unique": 33
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 2,
+    "seed": 1210,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.95,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 2,
+    "seed": 1210,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.915873781480403,
+    "compositional_consistency": 0.515625,
+    "unique": 35
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 3,
+    "seed": 1211,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.925,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.125,
+    "retention": 0.953125,
+    "parent_agreement": 0.953125,
+    "entropy": 5.90625,
+    "compositional_consistency": 0.984375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 3,
+    "seed": 1211,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.8492384298164914,
+    "compositional_consistency": 0.5104166666666666,
+    "unique": 33
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.975,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.05,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.390625,
+    "parent_agreement": 0.390625,
+    "entropy": 4.816428031846025,
+    "compositional_consistency": 0.5572916666666666,
+    "unique": 33
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 1,
+    "seed": 1213,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.95,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 1,
+    "seed": 1213,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.05,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.970714015923012,
+    "compositional_consistency": 0.515625,
+    "unique": 36
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 2,
+    "seed": 1214,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.925,
+    "parent_held": 0.925,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 2,
+    "seed": 1214,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.05,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.390625,
+    "parent_agreement": 0.390625,
+    "entropy": 4.714364454101657,
+    "compositional_consistency": 0.515625,
+    "unique": 32
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 3,
+    "seed": 1215,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 3,
+    "seed": 1215,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.0,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.05,
+    "retention": 0.390625,
+    "parent_agreement": 0.390625,
+    "entropy": 4.784774413893479,
+    "compositional_consistency": 0.5729166666666666,
+    "unique": 35
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.975,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.05,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.05,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 5.132659765557392,
+    "compositional_consistency": 0.546875,
+    "unique": 39
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 1,
+    "seed": 1217,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.95,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 1,
+    "seed": 1217,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.05,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.972274413893479,
+    "compositional_consistency": 0.5625,
+    "unique": 37
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 2,
+    "seed": 1218,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 2,
+    "seed": 1218,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.627913476123045,
+    "compositional_consistency": 0.5520833333333334,
+    "unique": 32
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 3,
+    "seed": 1219,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.925,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.075,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 3,
+    "seed": 1219,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.390625,
+    "parent_agreement": 0.390625,
+    "entropy": 4.800454688544265,
+    "compositional_consistency": 0.5104166666666666,
+    "unique": 34
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.925,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.075,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 5.003524413893478,
+    "compositional_consistency": 0.53125,
+    "unique": 38
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 1,
+    "seed": 1221,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 1,
+    "seed": 1221,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.075,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.960479296672174,
+    "compositional_consistency": 0.5625,
+    "unique": 36
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 2,
+    "seed": 1222,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.95,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.05,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 2,
+    "seed": 1222,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.884623781480403,
+    "compositional_consistency": 0.5572916666666666,
+    "unique": 36
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 3,
+    "seed": 1223,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 3,
+    "seed": 1223,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.765723149067329,
+    "compositional_consistency": 0.5208333333333334,
+    "unique": 33
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.925,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.970714015923012,
+    "compositional_consistency": 0.515625,
+    "unique": 36
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 1,
+    "seed": 1225,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.975,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 1,
+    "seed": 1225,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.025,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.40625,
+    "parent_agreement": 0.40625,
+    "entropy": 4.822123781480403,
+    "compositional_consistency": 0.5572916666666666,
+    "unique": 33
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 2,
+    "seed": 1226,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.95,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.075,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.925704882778696,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 2,
+    "seed": 1226,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.05,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.390625,
+    "parent_agreement": 0.390625,
+    "entropy": 4.952819531114783,
+    "compositional_consistency": 0.53125,
+    "unique": 36
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 3,
+    "seed": 1227,
+    "arm": "learned",
+    "generation": 1,
+    "self_held": 0.875,
+    "parent_held": 0.875,
+    "original_held": 0.875,
+    "opposite_arm_held": 0.075,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 3,
+    "seed": 1227,
+    "arm": "shuffled",
+    "generation": 1,
+    "self_held": 0.0,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.375,
+    "parent_agreement": 0.375,
+    "entropy": 4.921569531114784,
+    "compositional_consistency": 0.5833333333333334,
+    "unique": 35
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.95,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.1,
+    "parent_held": 0.125,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.1875,
+    "parent_agreement": 0.578125,
+    "entropy": 4.554229296672174,
+    "compositional_consistency": 0.5833333333333334,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 1,
+    "seed": 1201,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.95,
+    "parent_held": 0.925,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.96875,
+    "parent_agreement": 0.921875,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 1,
+    "seed": 1201,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.025,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.15625,
+    "parent_agreement": 0.578125,
+    "entropy": 4.509623781480403,
+    "compositional_consistency": 0.625,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 2,
+    "seed": 1202,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 2,
+    "seed": 1202,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.15,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.15625,
+    "parent_agreement": 0.46875,
+    "entropy": 4.546973149067329,
+    "compositional_consistency": 0.6145833333333334,
+    "unique": 29
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 3,
+    "seed": 1203,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.9,
+    "parent_held": 0.9,
+    "original_held": 0.9,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 1.0,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 3,
+    "seed": 1203,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.1,
+    "parent_held": 0.1,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.125,
+    "parent_agreement": 0.5625,
+    "entropy": 4.814867633875558,
+    "compositional_consistency": 0.5989583333333334,
+    "unique": 34
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.025,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.203125,
+    "parent_agreement": 0.5625,
+    "entropy": 4.452819531114783,
+    "compositional_consistency": 0.6197916666666666,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 1,
+    "seed": 1205,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.625,
+    "parent_held": 0.65,
+    "original_held": 0.675,
+    "opposite_arm_held": 0.0,
+    "retention": 0.921875,
+    "parent_agreement": 0.9375,
+    "entropy": 5.831954882778696,
+    "compositional_consistency": 0.9739583333333334,
+    "unique": 59
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 1,
+    "seed": 1205,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.075,
+    "parent_held": 0.075,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.109375,
+    "parent_agreement": 0.4375,
+    "entropy": 4.501713821688583,
+    "compositional_consistency": 0.578125,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 2,
+    "seed": 1206,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.875,
+    "parent_held": 0.875,
+    "original_held": 0.9,
+    "opposite_arm_held": 0.0,
+    "retention": 0.953125,
+    "parent_agreement": 0.953125,
+    "entropy": 5.894454882778696,
+    "compositional_consistency": 0.984375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 2,
+    "seed": 1206,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.075,
+    "parent_held": 0.05,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.0,
+    "retention": 0.203125,
+    "parent_agreement": 0.5,
+    "entropy": 4.408617633875558,
+    "compositional_consistency": 0.5885416666666666,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 3,
+    "seed": 1207,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.075,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 3,
+    "seed": 1207,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.075,
+    "parent_held": 0.1,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.15625,
+    "parent_agreement": 0.4375,
+    "entropy": 4.4720242196590485,
+    "compositional_consistency": 0.6354166666666666,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.8,
+    "parent_held": 0.825,
+    "original_held": 0.85,
+    "opposite_arm_held": 0.0,
+    "retention": 0.9375,
+    "parent_agreement": 0.9375,
+    "entropy": 5.84375,
+    "compositional_consistency": 0.96875,
+    "unique": 60
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.025,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.140625,
+    "parent_agreement": 0.453125,
+    "entropy": 4.207108306496812,
+    "compositional_consistency": 0.6041666666666666,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 1,
+    "seed": 1209,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.95,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 1,
+    "seed": 1209,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.075,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.1875,
+    "parent_agreement": 0.5625,
+    "entropy": 4.64162973485082,
+    "compositional_consistency": 0.59375,
+    "unique": 29
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 2,
+    "seed": 1210,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.975,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 2,
+    "seed": 1210,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.203125,
+    "parent_agreement": 0.53125,
+    "entropy": 4.378274219659049,
+    "compositional_consistency": 0.6458333333333334,
+    "unique": 25
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 3,
+    "seed": 1211,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.825,
+    "parent_held": 0.875,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.025,
+    "retention": 0.921875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.84375,
+    "compositional_consistency": 0.9739583333333334,
+    "unique": 59
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 3,
+    "seed": 1211,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.1,
+    "parent_held": 0.1,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.15625,
+    "parent_agreement": 0.5,
+    "entropy": 4.673533547037795,
+    "compositional_consistency": 0.5677083333333334,
+    "unique": 31
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.85,
+    "parent_held": 0.925,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.0,
+    "retention": 0.9375,
+    "parent_agreement": 0.953125,
+    "entropy": 5.875,
+    "compositional_consistency": 0.9791666666666666,
+    "unique": 60
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.0,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.05,
+    "retention": 0.140625,
+    "parent_agreement": 0.46875,
+    "entropy": 4.272979296672174,
+    "compositional_consistency": 0.640625,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 1,
+    "seed": 1213,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.975,
+    "parent_held": 0.95,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.96875,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 1,
+    "seed": 1213,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.0,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.171875,
+    "parent_agreement": 0.515625,
+    "entropy": 4.491479102437745,
+    "compositional_consistency": 0.578125,
+    "unique": 27
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 2,
+    "seed": 1214,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.975,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.075,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 2,
+    "seed": 1214,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.1,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.05,
+    "retention": 0.21875,
+    "parent_agreement": 0.4375,
+    "entropy": 4.570967001462483,
+    "compositional_consistency": 0.6145833333333334,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 3,
+    "seed": 1215,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 3,
+    "seed": 1215,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.203125,
+    "parent_agreement": 0.46875,
+    "entropy": 4.609473149067329,
+    "compositional_consistency": 0.5989583333333334,
+    "unique": 31
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.975,
+    "parent_held": 0.95,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 0.984375,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.171875,
+    "parent_agreement": 0.421875,
+    "entropy": 4.667837797403416,
+    "compositional_consistency": 0.6041666666666666,
+    "unique": 29
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 1,
+    "seed": 1217,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.975,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 1,
+    "seed": 1217,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.05,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.171875,
+    "parent_agreement": 0.546875,
+    "entropy": 4.521168704467279,
+    "compositional_consistency": 0.640625,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 2,
+    "seed": 1218,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.975,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 2,
+    "seed": 1218,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.075,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.140625,
+    "parent_agreement": 0.5625,
+    "entropy": 4.387919323691031,
+    "compositional_consistency": 0.578125,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 3,
+    "seed": 1219,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.825,
+    "parent_held": 0.875,
+    "original_held": 0.9,
+    "opposite_arm_held": 0.075,
+    "retention": 0.890625,
+    "parent_agreement": 0.890625,
+    "entropy": 5.78125,
+    "compositional_consistency": 0.9635416666666666,
+    "unique": 57
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 3,
+    "seed": 1219,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.05,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.140625,
+    "parent_agreement": 0.546875,
+    "entropy": 4.362593945008262,
+    "compositional_consistency": 0.59375,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.95,
+    "parent_held": 0.975,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.96875,
+    "parent_agreement": 0.953125,
+    "entropy": 5.925704882778696,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.140625,
+    "parent_agreement": 0.546875,
+    "entropy": 4.419398195373883,
+    "compositional_consistency": 0.5520833333333334,
+    "unique": 27
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 1,
+    "seed": 1221,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 1,
+    "seed": 1221,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.0,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.05,
+    "retention": 0.171875,
+    "parent_agreement": 0.46875,
+    "entropy": 4.560328664259099,
+    "compositional_consistency": 0.5989583333333334,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 2,
+    "seed": 1222,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.975,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.05,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 2,
+    "seed": 1222,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.075,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.1875,
+    "parent_agreement": 0.515625,
+    "entropy": 4.540219969293429,
+    "compositional_consistency": 0.5885416666666666,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 3,
+    "seed": 1223,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.975,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 3,
+    "seed": 1223,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.171875,
+    "parent_agreement": 0.5,
+    "entropy": 4.400346930547732,
+    "compositional_consistency": 0.5989583333333334,
+    "unique": 27
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.925,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.9375,
+    "parent_agreement": 0.953125,
+    "entropy": 5.875,
+    "compositional_consistency": 0.9791666666666666,
+    "unique": 60
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.171875,
+    "parent_agreement": 0.46875,
+    "entropy": 4.595103078152579,
+    "compositional_consistency": 0.5833333333333334,
+    "unique": 30
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 1,
+    "seed": 1225,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.9,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.921875,
+    "parent_agreement": 0.9375,
+    "entropy": 5.84375,
+    "compositional_consistency": 0.9739583333333334,
+    "unique": 59
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 1,
+    "seed": 1225,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.1,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.171875,
+    "parent_agreement": 0.515625,
+    "entropy": 4.685328664259099,
+    "compositional_consistency": 0.578125,
+    "unique": 32
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 2,
+    "seed": 1226,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 0.875,
+    "parent_held": 0.9,
+    "original_held": 0.9,
+    "opposite_arm_held": 0.05,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 2,
+    "seed": 1226,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.025,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.125,
+    "parent_agreement": 0.5625,
+    "entropy": 4.417837797403417,
+    "compositional_consistency": 0.59375,
+    "unique": 25
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 3,
+    "seed": 1227,
+    "arm": "learned",
+    "generation": 2,
+    "self_held": 1.0,
+    "parent_held": 0.975,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 0.984375,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 3,
+    "seed": 1227,
+    "arm": "shuffled",
+    "generation": 2,
+    "self_held": 0.075,
+    "parent_held": 0.075,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.15625,
+    "parent_agreement": 0.515625,
+    "entropy": 4.533214015923012,
+    "compositional_consistency": 0.5989583333333334,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.975,
+    "parent_held": 0.95,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 0.984375,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.1,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.109375,
+    "parent_agreement": 0.578125,
+    "entropy": 4.2708079609312755,
+    "compositional_consistency": 0.6197916666666666,
+    "unique": 23
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 1,
+    "seed": 1201,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.925,
+    "parent_held": 0.875,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.953125,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 1,
+    "seed": 1201,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.109375,
+    "parent_agreement": 0.65625,
+    "entropy": 4.402268072054203,
+    "compositional_consistency": 0.6302083333333334,
+    "unique": 25
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 2,
+    "seed": 1202,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.95,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.025,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 2,
+    "seed": 1202,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.59375,
+    "entropy": 4.511184179450871,
+    "compositional_consistency": 0.6927083333333334,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 3,
+    "seed": 1203,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.975,
+    "parent_held": 0.95,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 0.984375,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 3,
+    "seed": 1203,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.075,
+    "parent_held": 0.125,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.025,
+    "retention": 0.078125,
+    "parent_agreement": 0.515625,
+    "entropy": 4.728373781480403,
+    "compositional_consistency": 0.5989583333333334,
+    "unique": 32
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.925,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.05,
+    "retention": 0.953125,
+    "parent_agreement": 0.953125,
+    "entropy": 5.90625,
+    "compositional_consistency": 0.984375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.025,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.109375,
+    "parent_agreement": 0.59375,
+    "entropy": 3.713524644648372,
+    "compositional_consistency": 0.6666666666666666,
+    "unique": 17
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 1,
+    "seed": 1205,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.65,
+    "parent_held": 0.7,
+    "original_held": 0.75,
+    "opposite_arm_held": 0.025,
+    "retention": 0.890625,
+    "parent_agreement": 0.90625,
+    "entropy": 5.78125,
+    "compositional_consistency": 0.9635416666666666,
+    "unique": 57
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 1,
+    "seed": 1205,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.6875,
+    "entropy": 4.509623781480404,
+    "compositional_consistency": 0.609375,
+    "unique": 27
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 2,
+    "seed": 1206,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.7,
+    "parent_held": 0.775,
+    "original_held": 0.8,
+    "opposite_arm_held": 0.0,
+    "retention": 0.90625,
+    "parent_agreement": 0.921875,
+    "entropy": 5.788909765557392,
+    "compositional_consistency": 0.96875,
+    "unique": 58
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 2,
+    "seed": 1206,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.075,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.578125,
+    "entropy": 4.253317094075591,
+    "compositional_consistency": 0.6197916666666666,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 3,
+    "seed": 1207,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.05,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 3,
+    "seed": 1207,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.075,
+    "parent_held": 0.125,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.0,
+    "retention": 0.125,
+    "parent_agreement": 0.609375,
+    "entropy": 4.495253710565653,
+    "compositional_consistency": 0.6041666666666666,
+    "unique": 29
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.8,
+    "parent_held": 0.825,
+    "original_held": 0.9,
+    "opposite_arm_held": 0.0,
+    "retention": 0.890625,
+    "parent_agreement": 0.90625,
+    "entropy": 5.769454882778696,
+    "compositional_consistency": 0.9635416666666666,
+    "unique": 57
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.05,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.546875,
+    "entropy": 3.9498083859205972,
+    "compositional_consistency": 0.59375,
+    "unique": 23
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 1,
+    "seed": 1209,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.8,
+    "parent_held": 0.825,
+    "original_held": 0.85,
+    "opposite_arm_held": 0.0,
+    "retention": 0.9375,
+    "parent_agreement": 0.9375,
+    "entropy": 5.84375,
+    "compositional_consistency": 0.9791666666666666,
+    "unique": 60
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 1,
+    "seed": 1209,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.05,
+    "parent_held": 0.075,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.578125,
+    "entropy": 4.278174657837694,
+    "compositional_consistency": 0.625,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 2,
+    "seed": 1210,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 1.0,
+    "parent_held": 0.975,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 0.984375,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 2,
+    "seed": 1210,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.140625,
+    "parent_agreement": 0.640625,
+    "entropy": 4.3763530781525795,
+    "compositional_consistency": 0.671875,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 3,
+    "seed": 1211,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.75,
+    "parent_held": 0.85,
+    "original_held": 0.85,
+    "opposite_arm_held": 0.05,
+    "retention": 0.859375,
+    "parent_agreement": 0.90625,
+    "entropy": 5.695159765557392,
+    "compositional_consistency": 0.953125,
+    "unique": 55
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 3,
+    "seed": 1211,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.05,
+    "parent_held": 0.075,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.625,
+    "entropy": 4.49213291462472,
+    "compositional_consistency": 0.59375,
+    "unique": 27
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.775,
+    "parent_held": 0.8,
+    "original_held": 0.85,
+    "opposite_arm_held": 0.0,
+    "retention": 0.90625,
+    "parent_agreement": 0.9375,
+    "entropy": 5.800704882778696,
+    "compositional_consistency": 0.96875,
+    "unique": 58
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.075,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.578125,
+    "entropy": 3.9556146848565508,
+    "compositional_consistency": 0.734375,
+    "unique": 21
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 1,
+    "seed": 1213,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.875,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.0,
+    "retention": 0.90625,
+    "parent_agreement": 0.921875,
+    "entropy": 5.8125,
+    "compositional_consistency": 0.96875,
+    "unique": 58
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 1,
+    "seed": 1213,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.015625,
+    "parent_agreement": 0.65625,
+    "entropy": 4.276907328518199,
+    "compositional_consistency": 0.578125,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 2,
+    "seed": 1214,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.05,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 2,
+    "seed": 1214,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.05,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.046875,
+    "parent_agreement": 0.5625,
+    "entropy": 4.3081573285182,
+    "compositional_consistency": 0.6510416666666666,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 3,
+    "seed": 1215,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.95,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.0,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 3,
+    "seed": 1215,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.0,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.484375,
+    "entropy": 4.190588222392739,
+    "compositional_consistency": 0.6510416666666666,
+    "unique": 25
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.9,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.025,
+    "retention": 0.953125,
+    "parent_agreement": 0.953125,
+    "entropy": 5.90625,
+    "compositional_consistency": 0.984375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.1,
+    "parent_held": 0.075,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.09375,
+    "parent_agreement": 0.59375,
+    "entropy": 4.170816369049407,
+    "compositional_consistency": 0.6302083333333334,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 1,
+    "seed": 1217,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.85,
+    "parent_held": 0.85,
+    "original_held": 0.85,
+    "opposite_arm_held": 0.0,
+    "retention": 0.921875,
+    "parent_agreement": 0.9375,
+    "entropy": 5.831954882778696,
+    "compositional_consistency": 0.9739583333333334,
+    "unique": 59
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 1,
+    "seed": 1217,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.075,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.109375,
+    "parent_agreement": 0.671875,
+    "entropy": 4.608819336880353,
+    "compositional_consistency": 0.6354166666666666,
+    "unique": 30
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 2,
+    "seed": 1218,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 2,
+    "seed": 1218,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.025,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.640625,
+    "entropy": 4.11019373758451,
+    "compositional_consistency": 0.609375,
+    "unique": 23
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 3,
+    "seed": 1219,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 1.0,
+    "parent_held": 0.825,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 0.890625,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 3,
+    "seed": 1219,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.025,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.03125,
+    "parent_agreement": 0.609375,
+    "entropy": 4.051764892280303,
+    "compositional_consistency": 0.640625,
+    "unique": 21
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.85,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.875,
+    "parent_agreement": 0.90625,
+    "entropy": 5.75,
+    "compositional_consistency": 0.9583333333333334,
+    "unique": 57
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.075,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.609375,
+    "entropy": 4.191428031846025,
+    "compositional_consistency": 0.59375,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 1,
+    "seed": 1221,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 1,
+    "seed": 1221,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.05,
+    "parent_held": 0.075,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.59375,
+    "entropy": 4.295816369049407,
+    "compositional_consistency": 0.6197916666666666,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 2,
+    "seed": 1222,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.7,
+    "parent_held": 0.925,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.0,
+    "retention": 0.828125,
+    "parent_agreement": 0.84375,
+    "entropy": 5.620864648336088,
+    "compositional_consistency": 0.9427083333333334,
+    "unique": 53
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 2,
+    "seed": 1222,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.1,
+    "parent_held": 0.075,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.09375,
+    "parent_agreement": 0.5,
+    "entropy": 4.365572516654254,
+    "compositional_consistency": 0.5885416666666666,
+    "unique": 25
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 3,
+    "seed": 1223,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.975,
+    "parent_held": 0.95,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 0.984375,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 3,
+    "seed": 1223,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.078125,
+    "parent_agreement": 0.484375,
+    "entropy": 3.792587603168987,
+    "compositional_consistency": 0.671875,
+    "unique": 19
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.775,
+    "parent_held": 0.9,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.025,
+    "retention": 0.84375,
+    "parent_agreement": 0.90625,
+    "entropy": 5.613204882778696,
+    "compositional_consistency": 0.9479166666666666,
+    "unique": 54
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.0,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.125,
+    "parent_agreement": 0.5625,
+    "entropy": 4.198684179450871,
+    "compositional_consistency": 0.5885416666666666,
+    "unique": 23
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 1,
+    "seed": 1225,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.9,
+    "parent_held": 0.875,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.0,
+    "retention": 0.9375,
+    "parent_agreement": 0.921875,
+    "entropy": 5.875,
+    "compositional_consistency": 0.9791666666666666,
+    "unique": 60
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 1,
+    "seed": 1225,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.125,
+    "parent_held": 0.125,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.640625,
+    "entropy": 4.690774219659049,
+    "compositional_consistency": 0.609375,
+    "unique": 31
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 2,
+    "seed": 1226,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 0.85,
+    "parent_held": 0.9,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.05,
+    "retention": 0.9375,
+    "parent_agreement": 0.953125,
+    "entropy": 5.875,
+    "compositional_consistency": 0.9791666666666666,
+    "unique": 60
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 2,
+    "seed": 1226,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.0,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.5625,
+    "entropy": 4.444406603492015,
+    "compositional_consistency": 0.6197916666666666,
+    "unique": 27
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 3,
+    "seed": 1227,
+    "arm": "learned",
+    "generation": 3,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.05,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 3,
+    "seed": 1227,
+    "arm": "shuffled",
+    "generation": 3,
+    "self_held": 0.1,
+    "parent_held": 0.1,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.5625,
+    "entropy": 4.339364454101658,
+    "compositional_consistency": 0.6041666666666666,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.975,
+    "parent_held": 0.975,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 0,
+    "seed": 1200,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.025,
+    "parent_held": 0.1,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.71875,
+    "entropy": 3.9050281244591325,
+    "compositional_consistency": 0.625,
+    "unique": 18
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 1,
+    "seed": 1201,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.95,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.953125,
+    "parent_agreement": 0.96875,
+    "entropy": 5.894454882778696,
+    "compositional_consistency": 0.984375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 1,
+    "seed": 1201,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.15,
+    "parent_held": 0.075,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.0625,
+    "parent_agreement": 0.578125,
+    "entropy": 4.433114454101657,
+    "compositional_consistency": 0.6875,
+    "unique": 26
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 2,
+    "seed": 1202,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 1.0,
+    "parent_held": 0.95,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 0.96875,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 2,
+    "seed": 1202,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.046875,
+    "parent_agreement": 0.546875,
+    "entropy": 3.9630542503656208,
+    "compositional_consistency": 0.703125,
+    "unique": 22
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 3,
+    "seed": 1203,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.9,
+    "parent_held": 0.925,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.0,
+    "retention": 0.96875,
+    "parent_agreement": 0.96875,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      218
+    ],
+    "rep": 3,
+    "seed": 1203,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.075,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.515625,
+    "entropy": 4.720714015923012,
+    "compositional_consistency": 0.5729166666666666,
+    "unique": 33
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.725,
+    "parent_held": 0.95,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.075,
+    "retention": 0.796875,
+    "parent_agreement": 0.828125,
+    "entropy": 5.570159765557392,
+    "compositional_consistency": 0.9322916666666666,
+    "unique": 54
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 0,
+    "seed": 1204,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.734375,
+    "entropy": 3.491791300613348,
+    "compositional_consistency": 0.703125,
+    "unique": 14
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 1,
+    "seed": 1205,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.775,
+    "parent_held": 0.8,
+    "original_held": 0.9,
+    "opposite_arm_held": 0.0,
+    "retention": 0.859375,
+    "parent_agreement": 0.921875,
+    "entropy": 5.706954882778696,
+    "compositional_consistency": 0.953125,
+    "unique": 55
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 1,
+    "seed": 1205,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.075,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.0,
+    "retention": 0.03125,
+    "parent_agreement": 0.5625,
+    "entropy": 4.1003197618696765,
+    "compositional_consistency": 0.6041666666666666,
+    "unique": 23
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 2,
+    "seed": 1206,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.775,
+    "parent_held": 0.8,
+    "original_held": 0.875,
+    "opposite_arm_held": 0.0,
+    "retention": 0.875,
+    "parent_agreement": 0.90625,
+    "entropy": 5.71875,
+    "compositional_consistency": 0.9583333333333334,
+    "unique": 56
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 2,
+    "seed": 1206,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.025,
+    "parent_held": 0.025,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.609375,
+    "entropy": 4.048283352803366,
+    "compositional_consistency": 0.65625,
+    "unique": 20
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 3,
+    "seed": 1207,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.9,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.025,
+    "retention": 0.953125,
+    "parent_agreement": 0.953125,
+    "entropy": 5.90625,
+    "compositional_consistency": 0.984375,
+    "unique": 61
+  },
+  {
+    "source": [
+      "modular_factor_exact",
+      229
+    ],
+    "rep": 3,
+    "seed": 1207,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.0,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.046875,
+    "parent_agreement": 0.515625,
+    "entropy": 4.0696593770885325,
+    "compositional_consistency": 0.5885416666666666,
+    "unique": 23
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.825,
+    "parent_held": 0.8,
+    "original_held": 0.9,
+    "opposite_arm_held": 0.025,
+    "retention": 0.90625,
+    "parent_agreement": 0.890625,
+    "entropy": 5.8125,
+    "compositional_consistency": 0.96875,
+    "unique": 58
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 0,
+    "seed": 1208,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.075,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.53125,
+    "entropy": 3.4735360722691153,
+    "compositional_consistency": 0.703125,
+    "unique": 17
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 1,
+    "seed": 1209,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.975,
+    "parent_held": 0.875,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 0.9375,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 1,
+    "seed": 1209,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.025,
+    "parent_held": 0.075,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.109375,
+    "parent_agreement": 0.65625,
+    "entropy": 3.962193118360757,
+    "compositional_consistency": 0.6302083333333334,
+    "unique": 18
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 2,
+    "seed": 1210,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 2,
+    "seed": 1210,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.125,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.025,
+    "retention": 0.109375,
+    "parent_agreement": 0.578125,
+    "entropy": 3.859381729290386,
+    "compositional_consistency": 0.703125,
+    "unique": 19
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 3,
+    "seed": 1211,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.575,
+    "parent_held": 0.6,
+    "original_held": 0.725,
+    "opposite_arm_held": 0.075,
+    "retention": 0.796875,
+    "parent_agreement": 0.875,
+    "entropy": 5.525554250365621,
+    "compositional_consistency": 0.9322916666666666,
+    "unique": 51
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      207
+    ],
+    "rep": 3,
+    "seed": 1211,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.1,
+    "parent_held": 0.1,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.078125,
+    "parent_agreement": 0.6875,
+    "entropy": 4.4818981953738835,
+    "compositional_consistency": 0.6302083333333334,
+    "unique": 28
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.675,
+    "parent_held": 0.8,
+    "original_held": 0.825,
+    "opposite_arm_held": 0.0,
+    "retention": 0.828125,
+    "parent_agreement": 0.859375,
+    "entropy": 5.581954882778696,
+    "compositional_consistency": 0.9427083333333334,
+    "unique": 53
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 0,
+    "seed": 1212,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.1,
+    "parent_held": 0.075,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.0,
+    "retention": 0.09375,
+    "parent_agreement": 0.6875,
+    "entropy": 3.746563914301691,
+    "compositional_consistency": 0.78125,
+    "unique": 17
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 1,
+    "seed": 1213,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.825,
+    "parent_held": 0.8,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.0,
+    "retention": 0.921875,
+    "parent_agreement": 0.90625,
+    "entropy": 5.84375,
+    "compositional_consistency": 0.9739583333333334,
+    "unique": 59
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 1,
+    "seed": 1213,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.03125,
+    "parent_agreement": 0.671875,
+    "entropy": 4.4936933125951875,
+    "compositional_consistency": 0.6354166666666666,
+    "unique": 27
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 2,
+    "seed": 1214,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 2,
+    "seed": 1214,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.075,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.0,
+    "parent_agreement": 0.546875,
+    "entropy": 3.9794979879501304,
+    "compositional_consistency": 0.625,
+    "unique": 22
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 3,
+    "seed": 1215,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.9,
+    "parent_held": 0.925,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.0,
+    "retention": 0.96875,
+    "parent_agreement": 0.953125,
+    "entropy": 5.9375,
+    "compositional_consistency": 0.9895833333333334,
+    "unique": 62
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      209
+    ],
+    "rep": 3,
+    "seed": 1215,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.0,
+    "parent_held": 0.075,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.65625,
+    "entropy": 4.065271251828103,
+    "compositional_consistency": 0.6614583333333334,
+    "unique": 21
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.85,
+    "parent_held": 0.95,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.05,
+    "retention": 0.875,
+    "parent_agreement": 0.921875,
+    "entropy": 5.75,
+    "compositional_consistency": 0.9583333333333334,
+    "unique": 56
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 0,
+    "seed": 1216,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.1,
+    "parent_held": 0.075,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.765625,
+    "entropy": 4.168241415355961,
+    "compositional_consistency": 0.640625,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 1,
+    "seed": 1217,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.925,
+    "parent_held": 0.875,
+    "original_held": 0.975,
+    "opposite_arm_held": 0.025,
+    "retention": 0.9375,
+    "parent_agreement": 0.890625,
+    "entropy": 5.863204882778696,
+    "compositional_consistency": 0.9791666666666666,
+    "unique": 60
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 1,
+    "seed": 1217,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.078125,
+    "parent_agreement": 0.625,
+    "entropy": 4.1811933125951875,
+    "compositional_consistency": 0.609375,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 2,
+    "seed": 1218,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.925,
+    "parent_held": 0.925,
+    "original_held": 0.925,
+    "opposite_arm_held": 0.025,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 2,
+    "seed": 1218,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.075,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.6875,
+    "entropy": 4.064213821688583,
+    "compositional_consistency": 0.609375,
+    "unique": 21
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 3,
+    "seed": 1219,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.95,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.05,
+    "retention": 0.984375,
+    "parent_agreement": 0.984375,
+    "entropy": 5.96875,
+    "compositional_consistency": 0.9947916666666666,
+    "unique": 63
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      217
+    ],
+    "rep": 3,
+    "seed": 1219,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.1,
+    "parent_held": 0.1,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.015625,
+    "parent_agreement": 0.640625,
+    "entropy": 3.9111951669310896,
+    "compositional_consistency": 0.7135416666666666,
+    "unique": 21
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.575,
+    "parent_held": 0.625,
+    "original_held": 0.65,
+    "opposite_arm_held": 0.0,
+    "retention": 0.765625,
+    "parent_agreement": 0.890625,
+    "entropy": 5.53125,
+    "compositional_consistency": 0.9270833333333334,
+    "unique": 51
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 0,
+    "seed": 1220,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.03125,
+    "parent_agreement": 0.578125,
+    "entropy": 4.30463291462472,
+    "compositional_consistency": 0.5833333333333334,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 1,
+    "seed": 1221,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.875,
+    "parent_held": 0.95,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.0,
+    "retention": 0.9375,
+    "parent_agreement": 0.9375,
+    "entropy": 5.875,
+    "compositional_consistency": 0.9791666666666666,
+    "unique": 60
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 1,
+    "seed": 1221,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.025,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.03125,
+    "parent_agreement": 0.515625,
+    "entropy": 4.246018072054203,
+    "compositional_consistency": 0.6510416666666666,
+    "unique": 24
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 2,
+    "seed": 1222,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.575,
+    "parent_held": 0.55,
+    "original_held": 0.65,
+    "opposite_arm_held": 0.025,
+    "retention": 0.8125,
+    "parent_agreement": 0.921875,
+    "entropy": 5.589614648336088,
+    "compositional_consistency": 0.9375,
+    "unique": 52
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 2,
+    "seed": 1222,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.0,
+    "parent_held": 0.075,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.59375,
+    "entropy": 4.132813189275508,
+    "compositional_consistency": 0.625,
+    "unique": 21
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 3,
+    "seed": 1223,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.025,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "modular_factor_shaped",
+      220
+    ],
+    "rep": 3,
+    "seed": 1223,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.025,
+    "parent_held": 0.05,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.0,
+    "retention": 0.0625,
+    "parent_agreement": 0.609375,
+    "entropy": 3.9318497041442484,
+    "compositional_consistency": 0.6979166666666666,
+    "unique": 21
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.525,
+    "parent_held": 0.625,
+    "original_held": 0.75,
+    "opposite_arm_held": 0.025,
+    "retention": 0.78125,
+    "parent_agreement": 0.84375,
+    "entropy": 5.558364648336088,
+    "compositional_consistency": 0.921875,
+    "unique": 51
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 0,
+    "seed": 1224,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.0,
+    "parent_held": 0.0,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.0,
+    "retention": 0.125,
+    "parent_agreement": 0.578125,
+    "entropy": 4.34223505580816,
+    "compositional_consistency": 0.625,
+    "unique": 26
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 1,
+    "seed": 1225,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.875,
+    "parent_held": 0.875,
+    "original_held": 0.95,
+    "opposite_arm_held": 0.0,
+    "retention": 0.9375,
+    "parent_agreement": 1.0,
+    "entropy": 5.875,
+    "compositional_consistency": 0.9791666666666666,
+    "unique": 60
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 1,
+    "seed": 1225,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.075,
+    "parent_held": 0.1,
+    "original_held": 0.05,
+    "opposite_arm_held": 0.025,
+    "retention": 0.046875,
+    "parent_agreement": 0.59375,
+    "entropy": 4.298283352803365,
+    "compositional_consistency": 0.671875,
+    "unique": 24
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 2,
+    "seed": 1226,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 0.775,
+    "parent_held": 0.825,
+    "original_held": 0.875,
+    "opposite_arm_held": 0.05,
+    "retention": 0.90625,
+    "parent_agreement": 0.90625,
+    "entropy": 5.8125,
+    "compositional_consistency": 0.96875,
+    "unique": 58
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 2,
+    "seed": 1226,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.05,
+    "parent_held": 0.05,
+    "original_held": 0.025,
+    "opposite_arm_held": 0.025,
+    "retention": 0.046875,
+    "parent_agreement": 0.65625,
+    "entropy": 4.309171884241179,
+    "compositional_consistency": 0.6302083333333334,
+    "unique": 23
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 3,
+    "seed": 1227,
+    "arm": "learned",
+    "generation": 4,
+    "self_held": 1.0,
+    "parent_held": 1.0,
+    "original_held": 1.0,
+    "opposite_arm_held": 0.0,
+    "retention": 1.0,
+    "parent_agreement": 1.0,
+    "entropy": 6.0,
+    "compositional_consistency": 1.0,
+    "unique": 64
+  },
+  {
+    "source": [
+      "random_factor_shaped",
+      225
+    ],
+    "rep": 3,
+    "seed": 1227,
+    "arm": "shuffled",
+    "generation": 4,
+    "self_held": 0.025,
+    "parent_held": 0.0,
+    "original_held": 0.0,
+    "opposite_arm_held": 0.025,
+    "retention": 0.0625,
+    "parent_agreement": 0.703125,
+    "entropy": 3.967595799344165,
+    "compositional_consistency": 0.625,
+    "unique": 20
+  }
+]

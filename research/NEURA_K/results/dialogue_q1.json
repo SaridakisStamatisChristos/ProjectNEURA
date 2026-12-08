@@ -1,0 +1,866 @@
+[
+  {
+    "seed": 1701,
+    "mode": "actual",
+    "train": 0.5,
+    "test": 0.4791666666666667,
+    "full": 0.4947916666666667,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.375,
+      0.4375,
+      0.625
+    ]
+  },
+  {
+    "seed": 1702,
+    "mode": "actual",
+    "train": 0.5625,
+    "test": 0.5208333333333334,
+    "full": 0.5520833333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1703,
+    "mode": "actual",
+    "train": 0.5208333333333334,
+    "test": 0.5,
+    "full": 0.515625,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.4375,
+      0.5,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1704,
+    "mode": "actual",
+    "train": 0.5416666666666666,
+    "test": 0.5208333333333334,
+    "full": 0.5364583333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1705,
+    "mode": "actual",
+    "train": 0.5,
+    "test": 0.3958333333333333,
+    "full": 0.4739583333333333,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.5,
+      0.375
+    ]
+  },
+  {
+    "seed": 1706,
+    "mode": "actual",
+    "train": 0.5625,
+    "test": 0.5208333333333334,
+    "full": 0.5520833333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.375,
+      0.625,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1707,
+    "mode": "actual",
+    "train": 0.5277777777777778,
+    "test": 0.4375,
+    "full": 0.5052083333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.5625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1708,
+    "mode": "actual",
+    "train": 0.5138888888888888,
+    "test": 0.5208333333333334,
+    "full": 0.515625,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5625,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "seed": 1709,
+    "mode": "actual",
+    "train": 0.5347222222222222,
+    "test": 0.5,
+    "full": 0.5260416666666666,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.375,
+      0.625
+    ]
+  },
+  {
+    "seed": 1710,
+    "mode": "actual",
+    "train": 0.5,
+    "test": 0.5,
+    "full": 0.5,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1711,
+    "mode": "actual",
+    "train": 0.5,
+    "test": 0.5,
+    "full": 0.5,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "seed": 1712,
+    "mode": "actual",
+    "train": 0.5208333333333334,
+    "test": 0.4583333333333333,
+    "full": 0.5052083333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5625,
+      0.4375,
+      0.375
+    ]
+  },
+  {
+    "seed": 1701,
+    "mode": "constant",
+    "train": 0.5,
+    "test": 0.4791666666666667,
+    "full": 0.4947916666666667,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.375,
+      0.4375,
+      0.625
+    ]
+  },
+  {
+    "seed": 1702,
+    "mode": "constant",
+    "train": 0.5625,
+    "test": 0.5208333333333334,
+    "full": 0.5520833333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1703,
+    "mode": "constant",
+    "train": 0.5208333333333334,
+    "test": 0.5,
+    "full": 0.515625,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.4375,
+      0.5,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1704,
+    "mode": "constant",
+    "train": 0.5416666666666666,
+    "test": 0.5208333333333334,
+    "full": 0.5364583333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1705,
+    "mode": "constant",
+    "train": 0.5,
+    "test": 0.3958333333333333,
+    "full": 0.4739583333333333,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.5,
+      0.375
+    ]
+  },
+  {
+    "seed": 1706,
+    "mode": "constant",
+    "train": 0.5625,
+    "test": 0.5208333333333334,
+    "full": 0.5520833333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.375,
+      0.625,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1707,
+    "mode": "constant",
+    "train": 0.5277777777777778,
+    "test": 0.4375,
+    "full": 0.5052083333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.5625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1708,
+    "mode": "constant",
+    "train": 0.5138888888888888,
+    "test": 0.5208333333333334,
+    "full": 0.515625,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5625,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "seed": 1709,
+    "mode": "constant",
+    "train": 0.5347222222222222,
+    "test": 0.5,
+    "full": 0.5260416666666666,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.375,
+      0.625
+    ]
+  },
+  {
+    "seed": 1710,
+    "mode": "constant",
+    "train": 0.5,
+    "test": 0.5,
+    "full": 0.5,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1711,
+    "mode": "constant",
+    "train": 0.5,
+    "test": 0.5,
+    "full": 0.5,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "seed": 1712,
+    "mode": "constant",
+    "train": 0.5208333333333334,
+    "test": 0.4583333333333333,
+    "full": 0.5052083333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5625,
+      0.4375,
+      0.375
+    ]
+  },
+  {
+    "seed": 1701,
+    "mode": "swapped",
+    "train": 0.5,
+    "test": 0.4791666666666667,
+    "full": 0.4947916666666667,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.375,
+      0.4375,
+      0.625
+    ]
+  },
+  {
+    "seed": 1702,
+    "mode": "swapped",
+    "train": 0.5625,
+    "test": 0.5208333333333334,
+    "full": 0.5520833333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1703,
+    "mode": "swapped",
+    "train": 0.5208333333333334,
+    "test": 0.5,
+    "full": 0.515625,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.4375,
+      0.5,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1704,
+    "mode": "swapped",
+    "train": 0.5416666666666666,
+    "test": 0.5208333333333334,
+    "full": 0.5364583333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1705,
+    "mode": "swapped",
+    "train": 0.5,
+    "test": 0.3958333333333333,
+    "full": 0.4739583333333333,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.5,
+      0.375
+    ]
+  },
+  {
+    "seed": 1706,
+    "mode": "swapped",
+    "train": 0.5625,
+    "test": 0.5208333333333334,
+    "full": 0.5520833333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.375,
+      0.625,
+      0.5625
+    ]
+  },
+  {
+    "seed": 1707,
+    "mode": "swapped",
+    "train": 0.5277777777777778,
+    "test": 0.4375,
+    "full": 0.5052083333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.5625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1708,
+    "mode": "swapped",
+    "train": 0.5138888888888888,
+    "test": 0.5208333333333334,
+    "full": 0.515625,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5625,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "seed": 1709,
+    "mode": "swapped",
+    "train": 0.5347222222222222,
+    "test": 0.5,
+    "full": 0.5260416666666666,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.375,
+      0.625
+    ]
+  },
+  {
+    "seed": 1710,
+    "mode": "swapped",
+    "train": 0.5,
+    "test": 0.5,
+    "full": 0.5,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5625,
+      0.4375
+    ]
+  },
+  {
+    "seed": 1711,
+    "mode": "swapped",
+    "train": 0.5,
+    "test": 0.5,
+    "full": 0.5,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "seed": 1712,
+    "mode": "swapped",
+    "train": 0.5208333333333334,
+    "test": 0.4583333333333333,
+    "full": 0.5052083333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5625,
+      0.4375,
+      0.375
+    ]
+  },
+  {
+    "seed": 1701,
+    "mode": "random_answer",
+    "train": 0.2569444444444444,
+    "test": 0.20833333333333334,
+    "full": 0.24479166666666666,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.1875,
+      0.3125,
+      0.125
+    ]
+  },
+  {
+    "seed": 1702,
+    "mode": "random_answer",
+    "train": 0.20833333333333334,
+    "test": 0.20833333333333334,
+    "full": 0.20833333333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.125,
+      0.1875
+    ]
+  },
+  {
+    "seed": 1703,
+    "mode": "random_answer",
+    "train": 0.22916666666666666,
+    "test": 0.2916666666666667,
+    "full": 0.24479166666666666,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.1875,
+      0.375,
+      0.3125
+    ]
+  },
+  {
+    "seed": 1704,
+    "mode": "random_answer",
+    "train": 0.2777777777777778,
+    "test": 0.22916666666666666,
+    "full": 0.265625,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.25,
+      0.25,
+      0.1875
+    ]
+  },
+  {
+    "seed": 1705,
+    "mode": "random_answer",
+    "train": 0.24305555555555555,
+    "test": 0.2708333333333333,
+    "full": 0.25,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.5,
+      0.1875,
+      0.125
+    ]
+  },
+  {
+    "seed": 1706,
+    "mode": "random_answer",
+    "train": 0.2222222222222222,
+    "test": 0.25,
+    "full": 0.22916666666666666,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.1875,
+      0.25
+    ]
+  },
+  {
+    "seed": 1707,
+    "mode": "random_answer",
+    "train": 0.2708333333333333,
+    "test": 0.2708333333333333,
+    "full": 0.2708333333333333,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.25,
+      0.375,
+      0.1875
+    ]
+  },
+  {
+    "seed": 1708,
+    "mode": "random_answer",
+    "train": 0.22916666666666666,
+    "test": 0.2708333333333333,
+    "full": 0.23958333333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.375,
+      0.1875,
+      0.25
+    ]
+  },
+  {
+    "seed": 1709,
+    "mode": "random_answer",
+    "train": 0.2222222222222222,
+    "test": 0.1875,
+    "full": 0.21354166666666666,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.125,
+      0.1875,
+      0.25
+    ]
+  },
+  {
+    "seed": 1710,
+    "mode": "random_answer",
+    "train": 0.19444444444444445,
+    "test": 0.25,
+    "full": 0.20833333333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.25,
+      0.1875,
+      0.3125
+    ]
+  },
+  {
+    "seed": 1711,
+    "mode": "random_answer",
+    "train": 0.25,
+    "test": 0.14583333333333334,
+    "full": 0.22395833333333334,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.0625,
+      0.25,
+      0.125
+    ]
+  },
+  {
+    "seed": 1712,
+    "mode": "random_answer",
+    "train": 0.24305555555555555,
+    "test": 0.25,
+    "full": 0.24479166666666666,
+    "question_vocabulary": 1,
+    "query_token": [
+      0,
+      0,
+      0
+    ],
+    "per_query_test": [
+      0.3125,
+      0.25,
+      0.1875
+    ]
+  }
+]

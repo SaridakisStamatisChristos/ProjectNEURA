@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 1601,
+    "mode": "rebased_local_oracle",
+    "checks": 14400,
+    "finite_difference_checks": 96,
+    "max_gradient_error": 2.42861286636753e-17,
+    "max_parameter_error": 2.220446049250313e-16,
+    "max_finite_difference_error": 3.5831483179843415e-12,
+    "test": 0.1875
+  },
+  {
+    "seed": 1602,
+    "mode": "rebased_local_oracle",
+    "checks": 14400,
+    "finite_difference_checks": 96,
+    "max_gradient_error": 3.469446951953614e-17,
+    "max_parameter_error": 4.593547764386585e-15,
+    "max_finite_difference_error": 2.1016487161684694e-12,
+    "test": 0.5625
+  },
+  {
+    "seed": 1603,
+    "mode": "rebased_local_oracle",
+    "checks": 14400,
+    "finite_difference_checks": 96,
+    "max_gradient_error": 3.469446951953614e-17,
+    "max_parameter_error": 2.7755575615628914e-16,
+    "max_finite_difference_error": 1.861948095704946e-12,
+    "test": 0.625
+  }
+]

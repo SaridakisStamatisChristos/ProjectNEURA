@@ -1,0 +1,6 @@
+noise_reward_0 [(0.0, np.float64(0.3672)), (0.05, np.float64(0.2754)), (0.2, np.float64(0.1078))]
+noise_reward_5 [(0.0, np.float64(0.1328)), (0.05, np.float64(0.1017)), (0.2, np.float64(0.0425))]
+noise_ste_0 [(0.0, np.float64(0.0391)), (0.05, np.float64(0.0325)), (0.2, np.float64(0.0179))]
+noise_ste_5 [(0.0, np.float64(0.2422)), (0.05, np.float64(0.1848)), (0.2, np.float64(0.0756))]
+noise_exact_0 [(0.0, np.float64(0.2891)), (0.05, np.float64(0.2203)), (0.2, np.float64(0.0909))]
+noise_exact_5 [(0.0, np.float64(0.0781)), (0.05, np.float64(0.0581)), (0.2, np.float64(0.0218))]

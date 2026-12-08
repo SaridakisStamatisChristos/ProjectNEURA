@@ -1,0 +1,265 @@
+{
+  "population": {
+    "1": {
+      "learned": {
+        "self_held": 0.9598214285714286,
+        "parent_held": 0.9758928571428571,
+        "original_held": 0.9758928571428571,
+        "retention": 0.9860491071428571,
+        "parent_agreement": 0.9860491071428571,
+        "unique": 63.107142857142854
+      },
+      "shuffled": {
+        "self_held": 0.03392857142857143,
+        "parent_held": 0.0062499999999999995,
+        "original_held": 0.0062499999999999995,
+        "retention": 0.38113839285714285,
+        "parent_agreement": 0.38113839285714285,
+        "unique": 34.535714285714285
+      },
+      "clustered_self_difference": {
+        "source_clusters": 7,
+        "source_differences": [
+          0.9249999999999999,
+          0.9374999999999999,
+          0.925,
+          0.9312499999999999,
+          0.9249999999999999,
+          0.925,
+          0.9124999999999999
+        ],
+        "mean_difference": 0.9258928571428571,
+        "descriptive_bootstrap_95": [
+          0.9205357142857141,
+          0.9312499999999998
+        ]
+      },
+      "crossplay_same_source": 0.962202380952381,
+      "crossplay_different_source": 0.03988095238095238
+    },
+    "2": {
+      "learned": {
+        "self_held": 0.9285714285714286,
+        "parent_held": 0.9473214285714285,
+        "original_held": 0.9589285714285714,
+        "retention": 0.9709821428571429,
+        "parent_agreement": 0.9715401785714286,
+        "unique": 62.142857142857146
+      },
+      "shuffled": {
+        "self_held": 0.05625000000000001,
+        "parent_held": 0.04464285714285714,
+        "original_held": 0.01160714285714286,
+        "retention": 0.16573660714285715,
+        "parent_agreement": 0.5083705357142857,
+        "unique": 27.928571428571427
+      },
+      "clustered_self_difference": {
+        "source_clusters": 7,
+        "source_differences": [
+          0.85625,
+          0.8125,
+          0.825,
+          0.91875,
+          0.88125,
+          0.95,
+          0.8625
+        ],
+        "mean_difference": 0.8723214285714285,
+        "descriptive_bootstrap_95": [
+          0.8401785714285716,
+          0.9080357142857142
+        ]
+      },
+      "crossplay_same_source": 0.9303571428571431,
+      "crossplay_different_source": 0.03463541666666666
+    },
+    "3": {
+      "learned": {
+        "self_held": 0.8875,
+        "parent_held": 0.914285714285714,
+        "original_held": 0.9401785714285715,
+        "retention": 0.9458705357142857,
+        "parent_agreement": 0.9481026785714286,
+        "unique": 60.57142857142857
+      },
+      "shuffled": {
+        "self_held": 0.05267857142857143,
+        "parent_held": 0.04732142857142857,
+        "original_held": 0.01785714285714286,
+        "retention": 0.08705357142857142,
+        "parent_agreement": 0.58984375,
+        "unique": 24.928571428571427
+      },
+      "clustered_self_difference": {
+        "source_clusters": 7,
+        "source_differences": [
+          0.8875,
+          0.7625000000000001,
+          0.7937500000000001,
+          0.8687499999999999,
+          0.88125,
+          0.825,
+          0.825
+        ],
+        "mean_difference": 0.8348214285714286,
+        "descriptive_bootstrap_95": [
+          0.8017857142857144,
+          0.8660714285714286
+        ]
+      },
+      "crossplay_same_source": 0.8892857142857143,
+      "crossplay_different_source": 0.036309523809523805
+    },
+    "4": {
+      "learned": {
+        "self_held": 0.8437499999999999,
+        "parent_held": 0.8678571428571428,
+        "original_held": 0.9124999999999999,
+        "retention": 0.9196428571428571,
+        "parent_agreement": 0.9363839285714286,
+        "unique": 59.07142857142857
+      },
+      "shuffled": {
+        "self_held": 0.05357142857142857,
+        "parent_held": 0.05625,
+        "original_held": 0.017857142857142856,
+        "retention": 0.0625,
+        "parent_agreement": 0.6194196428571429,
+        "unique": 22.178571428571427
+      },
+      "clustered_self_difference": {
+        "source_clusters": 7,
+        "source_differences": [
+          0.88125,
+          0.7625,
+          0.78125,
+          0.79375,
+          0.83125,
+          0.725,
+          0.75625
+        ],
+        "mean_difference": 0.7901785714285713,
+        "descriptive_bootstrap_95": [
+          0.7571428571428571,
+          0.8276785714285714
+        ]
+      },
+      "crossplay_same_source": 0.8398809523809525,
+      "crossplay_different_source": 0.034412202380952384
+    }
+  },
+  "turnover": {
+    "1": {
+      "learned": {
+        "self_held": 0.9357142857142857,
+        "parent_held": 0.9642857142857143,
+        "original_held": 0.9642857142857143,
+        "retention": 0.9732142857142857,
+        "parent_agreement": 0.9732142857142857,
+        "unique": 62.285714285714285
+      },
+      "shuffled": {
+        "self_held": 0.03214285714285715,
+        "parent_held": 0.0,
+        "original_held": 0.0,
+        "retention": 0.08035714285714286,
+        "parent_agreement": 0.08035714285714286,
+        "unique": 22.714285714285715
+      },
+      "clustered_self_difference": {
+        "source_clusters": 7,
+        "source_differences": [
+          1.0,
+          0.875,
+          0.95,
+          0.9249999999999999,
+          0.875,
+          0.975,
+          0.725
+        ],
+        "mean_difference": 0.9035714285714285,
+        "descriptive_bootstrap_95": [
+          0.8357142857142856,
+          0.9607142857142855
+        ]
+      },
+      "crossplay_same_source": null,
+      "crossplay_different_source": 0.03511904761904762
+    },
+    "2": {
+      "learned": {
+        "self_held": 0.9142857142857144,
+        "parent_held": 0.9000000000000001,
+        "original_held": 0.925,
+        "retention": 0.9888392857142857,
+        "parent_agreement": 0.9620535714285714,
+        "unique": 63.285714285714285
+      },
+      "shuffled": {
+        "self_held": 0.010714285714285716,
+        "parent_held": 0.017857142857142856,
+        "original_held": 0.017857142857142856,
+        "retention": 0.024553571428571428,
+        "parent_agreement": 0.20982142857142858,
+        "unique": 21.428571428571427
+      },
+      "clustered_self_difference": {
+        "source_clusters": 7,
+        "source_differences": [
+          1.0,
+          0.875,
+          0.85,
+          0.975,
+          0.875,
+          0.85,
+          0.9
+        ],
+        "mean_difference": 0.9035714285714286,
+        "descriptive_bootstrap_95": [
+          0.8642857142857142,
+          0.946517857142856
+        ]
+      },
+      "crossplay_same_source": null,
+      "crossplay_different_source": 0.03571428571428571
+    },
+    "3": {
+      "learned": {
+        "self_held": 0.8321428571428571,
+        "parent_held": 0.8642857142857142,
+        "original_held": 0.8714285714285716,
+        "retention": 0.9486607142857143,
+        "parent_agreement": 0.9397321428571429,
+        "unique": 60.714285714285715
+      },
+      "shuffled": {
+        "self_held": 0.024999999999999998,
+        "parent_held": 0.010714285714285716,
+        "original_held": 0.0071428571428571435,
+        "retention": 0.026785714285714284,
+        "parent_agreement": 0.18526785714285715,
+        "unique": 25.142857142857142
+      },
+      "clustered_self_difference": {
+        "source_clusters": 7,
+        "source_differences": [
+          0.9249999999999999,
+          0.85,
+          0.9249999999999999,
+          0.525,
+          0.775,
+          0.7,
+          0.95
+        ],
+        "mean_difference": 0.807142857142857,
+        "descriptive_bootstrap_95": [
+          0.6964285714285715,
+          0.9035714285714286
+        ]
+      },
+      "crossplay_same_source": null,
+      "crossplay_different_source": 0.03273809523809524
+    }
+  }
+}

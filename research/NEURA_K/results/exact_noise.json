@@ -1,0 +1,1442 @@
+[
+  {
+    "condition": "categorical_noise0",
+    "seed": 1401,
+    "noise": 0.0,
+    "exact_test": 0.25
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1401,
+    "noise": 0.01,
+    "exact_test": 0.23655877491262498
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1401,
+    "noise": 0.05,
+    "exact_test": 0.18860910351562496
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1401,
+    "noise": 0.1,
+    "exact_test": 0.140241375
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1401,
+    "noise": 0.2,
+    "exact_test": 0.07372800000000003
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1402,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1402,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1402,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1402,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1402,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1403,
+    "noise": 0.0,
+    "exact_test": 0.5625
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1403,
+    "noise": 0.01,
+    "exact_test": 0.5301829565443125
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1403,
+    "noise": 0.05,
+    "exact_test": 0.41603452050781237
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1403,
+    "noise": 0.1,
+    "exact_test": 0.3030361875
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1403,
+    "noise": 0.2,
+    "exact_test": 0.15257600000000004
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1404,
+    "noise": 0.0,
+    "exact_test": 0.0625
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1404,
+    "noise": 0.01,
+    "exact_test": 0.060037250625000003
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1404,
+    "noise": 0.05,
+    "exact_test": 0.050906640624999985
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1404,
+    "noise": 0.1,
+    "exact_test": 0.04100625000000001
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1404,
+    "noise": 0.2,
+    "exact_test": 0.02560000000000001
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1405,
+    "noise": 0.0,
+    "exact_test": 0.875
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1405,
+    "noise": 0.01,
+    "exact_test": 0.8249838682882499
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1405,
+    "noise": 0.05,
+    "exact_test": 0.6480415351562497
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1405,
+    "noise": 0.1,
+    "exact_test": 0.47239200000000003
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1405,
+    "noise": 0.2,
+    "exact_test": 0.23756800000000006
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1406,
+    "noise": 0.0,
+    "exact_test": 0.375
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1406,
+    "noise": 0.01,
+    "exact_test": 0.35364942480656253
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1406,
+    "noise": 0.05,
+    "exact_test": 0.2780775244140624
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1406,
+    "noise": 0.1,
+    "exact_test": 0.2029809375
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1406,
+    "noise": 0.2,
+    "exact_test": 0.10240000000000003
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1407,
+    "noise": 0.0,
+    "exact_test": 0.875
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1407,
+    "noise": 0.01,
+    "exact_test": 0.8238011344509375
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1407,
+    "noise": 0.05,
+    "exact_test": 0.6433326708984373
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1407,
+    "noise": 0.1,
+    "exact_test": 0.4654209375
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1407,
+    "noise": 0.2,
+    "exact_test": 0.23040000000000008
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1408,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1408,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1408,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1408,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1408,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1409,
+    "noise": 0.0,
+    "exact_test": 0.375
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1409,
+    "noise": 0.01,
+    "exact_test": 0.353055056025375
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1409,
+    "noise": 0.05,
+    "exact_test": 0.27565945898437494
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1409,
+    "noise": 0.1,
+    "exact_test": 0.19929037500000002
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1409,
+    "noise": 0.2,
+    "exact_test": 0.09830400000000003
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1410,
+    "noise": 0.0,
+    "exact_test": 0.1875
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1410,
+    "noise": 0.01,
+    "exact_test": 0.17771626557506248
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1410,
+    "noise": 0.05,
+    "exact_test": 0.14266586035156248
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1410,
+    "noise": 0.1,
+    "exact_test": 0.1070263125
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1410,
+    "noise": 0.2,
+    "exact_test": 0.05734400000000002
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1411,
+    "noise": 0.0,
+    "exact_test": 0.0
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1411,
+    "noise": 0.01,
+    "exact_test": 0.0012068099938125
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1411,
+    "noise": 0.05,
+    "exact_test": 0.0052249814453125
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1411,
+    "noise": 0.1,
+    "exact_test": 0.008661937500000001
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1411,
+    "noise": 0.2,
+    "exact_test": 0.011584000000000002
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1412,
+    "noise": 0.0,
+    "exact_test": 0.125
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1412,
+    "noise": 0.01,
+    "exact_test": 0.117685079931375
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1412,
+    "noise": 0.05,
+    "exact_test": 0.09189353710937498
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1412,
+    "noise": 0.1,
+    "exact_test": 0.06648075
+  },
+  {
+    "condition": "categorical_noise0",
+    "seed": 1412,
+    "noise": 0.2,
+    "exact_test": 0.03308800000000001
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1401,
+    "noise": 0.0,
+    "exact_test": 0.375
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1401,
+    "noise": 0.01,
+    "exact_test": 0.355432531150125
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1401,
+    "noise": 0.05,
+    "exact_test": 0.2853317207031249
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1401,
+    "noise": 0.1,
+    "exact_test": 0.214052625
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1401,
+    "noise": 0.2,
+    "exact_test": 0.11468800000000004
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1402,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1402,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1402,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1402,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1402,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1403,
+    "noise": 0.0,
+    "exact_test": 0.3125
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1403,
+    "noise": 0.01,
+    "exact_test": 0.294806915469
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1403,
+    "noise": 0.05,
+    "exact_test": 0.23213428124999994
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1403,
+    "noise": 0.1,
+    "exact_test": 0.169765875
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1403,
+    "noise": 0.2,
+    "exact_test": 0.08601600000000004
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1404,
+    "noise": 0.0,
+    "exact_test": 0.0625
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1404,
+    "noise": 0.01,
+    "exact_test": 0.0600312468999375
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1404,
+    "noise": 0.05,
+    "exact_test": 0.05077937402343748
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1404,
+    "noise": 0.1,
+    "exact_test": 0.040596187500000006
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1404,
+    "noise": 0.2,
+    "exact_test": 0.02457600000000001
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1405,
+    "noise": 0.0,
+    "exact_test": 0.4375
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1405,
+    "noise": 0.01,
+    "exact_test": 0.4124979378691875
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1405,
+    "noise": 0.05,
+    "exact_test": 0.32414803417968735
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1405,
+    "noise": 0.1,
+    "exact_test": 0.23660606250000002
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1405,
+    "noise": 0.2,
+    "exact_test": 0.11980800000000004
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1406,
+    "noise": 0.0,
+    "exact_test": 0.5
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1406,
+    "noise": 0.01,
+    "exact_test": 0.4713344434816875
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1406,
+    "noise": 0.05,
+    "exact_test": 0.3699640107421874
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1406,
+    "noise": 0.1,
+    "exact_test": 0.2694110625
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1406,
+    "noise": 0.2,
+    "exact_test": 0.13516800000000004
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1407,
+    "noise": 0.0,
+    "exact_test": 0.5
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1407,
+    "noise": 0.01,
+    "exact_test": 0.4713344434816875
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1407,
+    "noise": 0.05,
+    "exact_test": 0.3699640107421874
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1407,
+    "noise": 0.1,
+    "exact_test": 0.2694110625
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1407,
+    "noise": 0.2,
+    "exact_test": 0.13516800000000004
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1408,
+    "noise": 0.0,
+    "exact_test": 0.25
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1408,
+    "noise": 0.01,
+    "exact_test": 0.23834788498124998
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1408,
+    "noise": 0.05,
+    "exact_test": 0.19599056640624996
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1408,
+    "noise": 0.1,
+    "exact_test": 0.151723125
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1408,
+    "noise": 0.2,
+    "exact_test": 0.08704000000000003
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1409,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1409,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1409,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1409,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1409,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1410,
+    "noise": 0.0,
+    "exact_test": 0.125
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1410,
+    "noise": 0.01,
+    "exact_test": 0.1182794481
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1410,
+    "noise": 0.05,
+    "exact_test": 0.09431124999999999
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1410,
+    "noise": 0.1,
+    "exact_test": 0.07016625
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1410,
+    "noise": 0.2,
+    "exact_test": 0.037120000000000014
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1411,
+    "noise": 0.0,
+    "exact_test": 0.25
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1411,
+    "noise": 0.01,
+    "exact_test": 0.235376101719
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1411,
+    "noise": 0.05,
+    "exact_test": 0.18390693749999995
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1411,
+    "noise": 0.1,
+    "exact_test": 0.133315875
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1411,
+    "noise": 0.2,
+    "exact_test": 0.06681600000000003
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1412,
+    "noise": 0.0,
+    "exact_test": 0.125
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1412,
+    "noise": 0.01,
+    "exact_test": 0.1188738168811875
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1412,
+    "noise": 0.05,
+    "exact_test": 0.09672931542968749
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1412,
+    "noise": 0.1,
+    "exact_test": 0.0738568125
+  },
+  {
+    "condition": "categorical_noise5",
+    "seed": 1412,
+    "noise": 0.2,
+    "exact_test": 0.041216000000000017
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1401,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1401,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1401,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1401,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1401,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1402,
+    "noise": 0.0,
+    "exact_test": 0.5625
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1402,
+    "noise": 0.01,
+    "exact_test": 0.5296065989383124
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1402,
+    "noise": 0.05,
+    "exact_test": 0.4139982548828124
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1402,
+    "noise": 0.1,
+    "exact_test": 0.30057581250000004
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1402,
+    "noise": 0.2,
+    "exact_test": 0.15155200000000005
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1403,
+    "noise": 0.0,
+    "exact_test": 0.3125
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1403,
+    "noise": 0.01,
+    "exact_test": 0.294818922919125
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1403,
+    "noise": 0.05,
+    "exact_test": 0.23238881445312493
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1403,
+    "noise": 0.1,
+    "exact_test": 0.17058600000000002
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1403,
+    "noise": 0.2,
+    "exact_test": 0.08806400000000003
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1404,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1404,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1404,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1404,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1404,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1405,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1405,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1405,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1405,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1405,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1406,
+    "noise": 0.0,
+    "exact_test": 0.25
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1406,
+    "noise": 0.01,
+    "exact_test": 0.23716521178762498
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1406,
+    "noise": 0.05,
+    "exact_test": 0.19128840039062497
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1406,
+    "noise": 0.1,
+    "exact_test": 0.144797625
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1406,
+    "noise": 0.2,
+    "exact_test": 0.08012800000000003
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1407,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1407,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1407,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1407,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1407,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1408,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1408,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1408,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1408,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1408,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1409,
+    "noise": 0.0,
+    "exact_test": 0.9375
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1409,
+    "noise": 0.01,
+    "exact_test": 0.8832320088446249
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1409,
+    "noise": 0.05,
+    "exact_test": 0.6915667128906248
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1409,
+    "noise": 0.1,
+    "exact_test": 0.5019165000000001
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1409,
+    "noise": 0.2,
+    "exact_test": 0.24985600000000008
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1410,
+    "noise": 0.0,
+    "exact_test": 0.875
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1410,
+    "noise": 0.01,
+    "exact_test": 0.82498386828825
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1410,
+    "noise": 0.05,
+    "exact_test": 0.6480415351562497
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1410,
+    "noise": 0.1,
+    "exact_test": 0.47239200000000003
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1410,
+    "noise": 0.2,
+    "exact_test": 0.23756800000000008
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1411,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1411,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1411,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1411,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1411,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1412,
+    "noise": 0.0,
+    "exact_test": 1.0
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1412,
+    "noise": 0.01,
+    "exact_test": 0.941480149401
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1412,
+    "noise": 0.05,
+    "exact_test": 0.7350918906249998
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1412,
+    "noise": 0.1,
+    "exact_test": 0.531441
+  },
+  {
+    "condition": "latent_noise0",
+    "seed": 1412,
+    "noise": 0.2,
+    "exact_test": 0.2621440000000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1401,
+    "noise": 0.0,
+    "exact_test": 0.1875
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1401,
+    "noise": 0.01,
+    "exact_test": 0.17656355220075
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1401,
+    "noise": 0.05,
+    "exact_test": 0.13859438671874993
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1401,
+    "noise": 0.1,
+    "exact_test": 0.10212075000000002
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1401,
+    "noise": 0.2,
+    "exact_test": 0.055488000000000016
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1402,
+    "noise": 0.0,
+    "exact_test": 0.125
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1402,
+    "noise": 0.01,
+    "exact_test": 0.117697027350375
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1402,
+    "noise": 0.05,
+    "exact_test": 0.09214172460937498
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1402,
+    "noise": 0.1,
+    "exact_test": 0.06726037500000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1402,
+    "noise": 0.2,
+    "exact_test": 0.03494400000000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1403,
+    "noise": 0.0,
+    "exact_test": 0.0625
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1403,
+    "noise": 0.01,
+    "exact_test": 0.060043254962625005
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1403,
+    "noise": 0.05,
+    "exact_test": 0.05103425976562499
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1403,
+    "noise": 0.1,
+    "exact_test": 0.04142137500000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1403,
+    "noise": 0.2,
+    "exact_test": 0.02668800000000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1404,
+    "noise": 0.0,
+    "exact_test": 0.0625
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1404,
+    "noise": 0.01,
+    "exact_test": 0.060037432556062496
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1404,
+    "noise": 0.05,
+    "exact_test": 0.05092673535156248
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1404,
+    "noise": 0.1,
+    "exact_test": 0.041142937500000004
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1404,
+    "noise": 0.2,
+    "exact_test": 0.02636800000000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1405,
+    "noise": 0.0,
+    "exact_test": 0.375
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1405,
+    "noise": 0.01,
+    "exact_test": 0.35426786913168745
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1405,
+    "noise": 0.05,
+    "exact_test": 0.28101135449218745
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1405,
+    "noise": 0.1,
+    "exact_test": 0.2083573125
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1405,
+    "noise": 0.2,
+    "exact_test": 0.11084800000000003
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1406,
+    "noise": 0.0,
+    "exact_test": 0.0
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1406,
+    "noise": 0.01,
+    "exact_test": 0.0
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1406,
+    "noise": 0.05,
+    "exact_test": 0.0
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1406,
+    "noise": 0.1,
+    "exact_test": 0.0
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1406,
+    "noise": 0.2,
+    "exact_test": 0.0
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1407,
+    "noise": 0.0,
+    "exact_test": 0.25
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1407,
+    "noise": 0.01,
+    "exact_test": 0.235988422256875
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1407,
+    "noise": 0.05,
+    "exact_test": 0.18670081054687496
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1407,
+    "noise": 0.1,
+    "exact_test": 0.13820125000000003
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1407,
+    "noise": 0.2,
+    "exact_test": 0.07386000000000002
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1408,
+    "noise": 0.0,
+    "exact_test": 0.125
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1408,
+    "noise": 0.01,
+    "exact_test": 0.1177210416380625
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1408,
+    "noise": 0.05,
+    "exact_test": 0.09265043847656247
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1408,
+    "noise": 0.1,
+    "exact_test": 0.06889556250000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1408,
+    "noise": 0.2,
+    "exact_test": 0.03897600000000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1409,
+    "noise": 0.0,
+    "exact_test": 0.1875
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1409,
+    "noise": 0.01,
+    "exact_test": 0.17656355158818748
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1409,
+    "noise": 0.05,
+    "exact_test": 0.13859403417968746
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1409,
+    "noise": 0.1,
+    "exact_test": 0.10211568750000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1409,
+    "noise": 0.2,
+    "exact_test": 0.055424000000000015
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1410,
+    "noise": 0.0,
+    "exact_test": 0.1875
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1410,
+    "noise": 0.01,
+    "exact_test": 0.176557547863125
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1410,
+    "noise": 0.05,
+    "exact_test": 0.13846676757812496
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1410,
+    "noise": 0.1,
+    "exact_test": 0.10170562500000002
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1410,
+    "noise": 0.2,
+    "exact_test": 0.05440000000000001
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1411,
+    "noise": 0.0,
+    "exact_test": 0.1875
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1411,
+    "noise": 0.01,
+    "exact_test": 0.1777403417315625
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1411,
+    "noise": 0.05,
+    "exact_test": 0.14318197753906245
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1411,
+    "noise": 0.1,
+    "exact_test": 0.10871718750000002
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1411,
+    "noise": 0.2,
+    "exact_test": 0.06176000000000002
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1412,
+    "noise": 0.0,
+    "exact_test": 0.25
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1412,
+    "noise": 0.01,
+    "exact_test": 0.23538811100687498
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1412,
+    "noise": 0.05,
+    "exact_test": 0.18416252929687496
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1412,
+    "noise": 0.1,
+    "exact_test": 0.13415125
+  },
+  {
+    "condition": "latent_noise5",
+    "seed": 1412,
+    "noise": 0.2,
+    "exact_test": 0.06906000000000002
+  }
+]

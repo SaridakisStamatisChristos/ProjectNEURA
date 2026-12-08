@@ -1,0 +1,602 @@
+[
+  {
+    "seed": 1401,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 0.7916666666666666,
+    "train_field": 0.9305555555555556,
+    "test": 0.25,
+    "test_field": 0.7291666666666666,
+    "entropy": 5.527114648336088
+  },
+  {
+    "seed": 1402,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 1.0,
+    "train_field": 1.0,
+    "test": 1.0,
+    "test_field": 1.0,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1403,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 0.9375,
+    "train_field": 0.9791666666666666,
+    "test": 0.5625,
+    "test_field": 0.8333333333333334,
+    "entropy": 5.706954882778696
+  },
+  {
+    "seed": 1404,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 0.8125,
+    "train_field": 0.9375,
+    "test": 0.0625,
+    "test_field": 0.6666666666666666,
+    "entropy": 5.327819531114783
+  },
+  {
+    "seed": 1405,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 1.0,
+    "train_field": 1.0,
+    "test": 0.875,
+    "test_field": 0.9583333333333334,
+    "entropy": 5.9375
+  },
+  {
+    "seed": 1406,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 0.8333333333333334,
+    "train_field": 0.9444444444444444,
+    "test": 0.375,
+    "test_field": 0.7916666666666666,
+    "entropy": 5.581954882778696
+  },
+  {
+    "seed": 1407,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 1.0,
+    "train_field": 1.0,
+    "test": 0.875,
+    "test_field": 0.9583333333333334,
+    "entropy": 5.96875
+  },
+  {
+    "seed": 1408,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 1.0,
+    "train_field": 1.0,
+    "test": 1.0,
+    "test_field": 1.0,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1409,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 0.9166666666666666,
+    "train_field": 0.9722222222222222,
+    "test": 0.375,
+    "test_field": 0.7916666666666666,
+    "entropy": 5.675704882778696
+  },
+  {
+    "seed": 1410,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 0.9583333333333334,
+    "train_field": 0.9861111111111112,
+    "test": 0.1875,
+    "test_field": 0.7291666666666666,
+    "entropy": 5.65625
+  },
+  {
+    "seed": 1411,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 0.9583333333333334,
+    "train_field": 0.9861111111111112,
+    "test": 0.0,
+    "test_field": 0.6666666666666666,
+    "entropy": 5.519454882778696
+  },
+  {
+    "seed": 1412,
+    "phase": "base",
+    "eval_noise": 0.0,
+    "train": 0.8541666666666666,
+    "train_field": 0.9513888888888888,
+    "test": 0.125,
+    "test_field": 0.7083333333333334,
+    "entropy": 5.456954882778696
+  },
+  {
+    "seed": 1401,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.7470703125,
+    "train_field": 0.9052191840277778,
+    "test": 0.23681640625,
+    "test_field": 0.716796875,
+    "entropy": 5.527114648336088
+  },
+  {
+    "seed": 1402,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.93994140625,
+    "train_field": 0.9797634548611112,
+    "test": 0.9453125,
+    "test_field": 0.9814453125,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1403,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.8859049479166666,
+    "train_field": 0.9564344618055556,
+    "test": 0.5322265625,
+    "test_field": 0.8212890625,
+    "entropy": 5.706954882778696
+  },
+  {
+    "seed": 1404,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.7674153645833334,
+    "train_field": 0.9136284722222222,
+    "test": 0.0595703125,
+    "test_field": 0.6554361979166666,
+    "entropy": 5.327819531114783
+  },
+  {
+    "seed": 1405,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.93994140625,
+    "train_field": 0.9794921875,
+    "test": 0.81787109375,
+    "test_field": 0.9378255208333334,
+    "entropy": 5.9375
+  },
+  {
+    "seed": 1406,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.7822265625,
+    "train_field": 0.9189453125,
+    "test": 0.35205078125,
+    "test_field": 0.77783203125,
+    "entropy": 5.581954882778696
+  },
+  {
+    "seed": 1407,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.94091796875,
+    "train_field": 0.9753146701388888,
+    "test": 0.8291015625,
+    "test_field": 0.9392903645833334,
+    "entropy": 5.96875
+  },
+  {
+    "seed": 1408,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.9430338541666666,
+    "train_field": 0.9805230034722222,
+    "test": 0.93994140625,
+    "test_field": 0.9794921875,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1409,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.8595377604166666,
+    "train_field": 0.9460177951388888,
+    "test": 0.3544921875,
+    "test_field": 0.7781575520833334,
+    "entropy": 5.675704882778696
+  },
+  {
+    "seed": 1410,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.9036458333333334,
+    "train_field": 0.95947265625,
+    "test": 0.1767578125,
+    "test_field": 0.71630859375,
+    "entropy": 5.65625
+  },
+  {
+    "seed": 1411,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.9070638020833334,
+    "train_field": 0.9606119791666666,
+    "test": 0.0009765625,
+    "test_field": 0.65673828125,
+    "entropy": 5.519454882778696
+  },
+  {
+    "seed": 1412,
+    "phase": "base",
+    "eval_noise": 0.01,
+    "train": 0.8045247395833334,
+    "train_field": 0.9242078993055556,
+    "test": 0.119140625,
+    "test_field": 0.6964518229166666,
+    "entropy": 5.456954882778696
+  },
+  {
+    "seed": 1401,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.5880533854166666,
+    "train_field": 0.8140733506944444,
+    "test": 0.18896484375,
+    "test_field": 0.66650390625,
+    "entropy": 5.527114648336088
+  },
+  {
+    "seed": 1402,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.7369791666666666,
+    "train_field": 0.9035373263888888,
+    "test": 0.732421875,
+    "test_field": 0.9036458333333334,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1403,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.6883138020833334,
+    "train_field": 0.8633897569444444,
+    "test": 0.4189453125,
+    "test_field": 0.7626953125,
+    "entropy": 5.706954882778696
+  },
+  {
+    "seed": 1404,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.6028645833333334,
+    "train_field": 0.8242730034722222,
+    "test": 0.05712890625,
+    "test_field": 0.6204427083333334,
+    "entropy": 5.327819531114783
+  },
+  {
+    "seed": 1405,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.736328125,
+    "train_field": 0.9029405381944444,
+    "test": 0.630859375,
+    "test_field": 0.86376953125,
+    "entropy": 5.9375
+  },
+  {
+    "seed": 1406,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.6276041666666666,
+    "train_field": 0.8410915798611112,
+    "test": 0.27978515625,
+    "test_field": 0.7307942708333334,
+    "entropy": 5.581954882778696
+  },
+  {
+    "seed": 1407,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.7394205729166666,
+    "train_field": 0.8901909722222222,
+    "test": 0.62890625,
+    "test_field": 0.8505859375,
+    "entropy": 5.96875
+  },
+  {
+    "seed": 1408,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.7390950520833334,
+    "train_field": 0.9043511284722222,
+    "test": 0.72705078125,
+    "test_field": 0.9016927083333334,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1409,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.67822265625,
+    "train_field": 0.8523220486111112,
+    "test": 0.27880859375,
+    "test_field": 0.7236328125,
+    "entropy": 5.675704882778696
+  },
+  {
+    "seed": 1410,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.70654296875,
+    "train_field": 0.8614366319444444,
+    "test": 0.146484375,
+    "test_field": 0.6736653645833334,
+    "entropy": 5.65625
+  },
+  {
+    "seed": 1411,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.7132161458333334,
+    "train_field": 0.8582899305555556,
+    "test": 0.00390625,
+    "test_field": 0.6136067708333334,
+    "entropy": 5.519454882778696
+  },
+  {
+    "seed": 1412,
+    "phase": "base",
+    "eval_noise": 0.05,
+    "train": 0.6424153645833334,
+    "train_field": 0.8343098958333334,
+    "test": 0.095703125,
+    "test_field": 0.6500651041666666,
+    "entropy": 5.456954882778696
+  },
+  {
+    "seed": 1401,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.4378255208333333,
+    "train_field": 0.7125651041666666,
+    "test": 0.140625,
+    "test_field": 0.6072591145833334,
+    "entropy": 5.527114648336088
+  },
+  {
+    "seed": 1402,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.5283203125,
+    "train_field": 0.8119032118055556,
+    "test": 0.54248046875,
+    "test_field": 0.8162434895833334,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1403,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.50390625,
+    "train_field": 0.7669813368055556,
+    "test": 0.28955078125,
+    "test_field": 0.6866861979166666,
+    "entropy": 5.706954882778696
+  },
+  {
+    "seed": 1404,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.4405924479166667,
+    "train_field": 0.7179904513888888,
+    "test": 0.03857421875,
+    "test_field": 0.57177734375,
+    "entropy": 5.327819531114783
+  },
+  {
+    "seed": 1405,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.5322265625,
+    "train_field": 0.8123914930555556,
+    "test": 0.4755859375,
+    "test_field": 0.7747395833333334,
+    "entropy": 5.9375
+  },
+  {
+    "seed": 1406,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.4482421875,
+    "train_field": 0.7344292534722222,
+    "test": 0.20556640625,
+    "test_field": 0.66455078125,
+    "entropy": 5.581954882778696
+  },
+  {
+    "seed": 1407,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.53125,
+    "train_field": 0.7835286458333334,
+    "test": 0.46484375,
+    "test_field": 0.7679036458333334,
+    "entropy": 5.96875
+  },
+  {
+    "seed": 1408,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.5341796875,
+    "train_field": 0.8116861979166666,
+    "test": 0.5263671875,
+    "test_field": 0.8089192708333334,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1409,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.501953125,
+    "train_field": 0.7521158854166666,
+    "test": 0.1953125,
+    "test_field": 0.6552734375,
+    "entropy": 5.675704882778696
+  },
+  {
+    "seed": 1410,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.5065104166666666,
+    "train_field": 0.7491861979166666,
+    "test": 0.1083984375,
+    "test_field": 0.60986328125,
+    "entropy": 5.65625
+  },
+  {
+    "seed": 1411,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.5100911458333334,
+    "train_field": 0.7356228298611112,
+    "test": 0.0107421875,
+    "test_field": 0.5724283854166666,
+    "entropy": 5.519454882778696
+  },
+  {
+    "seed": 1412,
+    "phase": "base",
+    "eval_noise": 0.1,
+    "train": 0.4593098958333333,
+    "train_field": 0.7247721354166666,
+    "test": 0.0625,
+    "test_field": 0.5849609375,
+    "entropy": 5.456954882778696
+  },
+  {
+    "seed": 1401,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.23193359375,
+    "train_field": 0.5556640625,
+    "test": 0.08056640625,
+    "test_field": 0.4964192708333333,
+    "entropy": 5.527114648336088
+  },
+  {
+    "seed": 1402,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.2672526041666667,
+    "train_field": 0.6432291666666666,
+    "test": 0.248046875,
+    "test_field": 0.6298828125,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1403,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.2596028645833333,
+    "train_field": 0.59619140625,
+    "test": 0.1494140625,
+    "test_field": 0.55517578125,
+    "entropy": 5.706954882778696
+  },
+  {
+    "seed": 1404,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.22623697916666666,
+    "train_field": 0.5591362847222222,
+    "test": 0.02294921875,
+    "test_field": 0.4700520833333333,
+    "entropy": 5.327819531114783
+  },
+  {
+    "seed": 1405,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.2682291666666667,
+    "train_field": 0.6445855034722222,
+    "test": 0.244140625,
+    "test_field": 0.6266276041666666,
+    "entropy": 5.9375
+  },
+  {
+    "seed": 1406,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.22705078125,
+    "train_field": 0.5678168402777778,
+    "test": 0.1025390625,
+    "test_field": 0.5406901041666666,
+    "entropy": 5.581954882778696
+  },
+  {
+    "seed": 1407,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.2565104166666667,
+    "train_field": 0.5985243055555556,
+    "test": 0.22021484375,
+    "test_field": 0.5978190104166666,
+    "entropy": 5.96875
+  },
+  {
+    "seed": 1408,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.2708333333333333,
+    "train_field": 0.6421983506944444,
+    "test": 0.267578125,
+    "test_field": 0.6448567708333334,
+    "entropy": 6.0
+  },
+  {
+    "seed": 1409,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.24381510416666666,
+    "train_field": 0.5649956597222222,
+    "test": 0.0986328125,
+    "test_field": 0.5330403645833334,
+    "entropy": 5.675704882778696
+  },
+  {
+    "seed": 1410,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.263671875,
+    "train_field": 0.5731336805555556,
+    "test": 0.05859375,
+    "test_field": 0.49560546875,
+    "entropy": 5.65625
+  },
+  {
+    "seed": 1411,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.26318359375,
+    "train_field": 0.5641818576388888,
+    "test": 0.01318359375,
+    "test_field": 0.4713541666666667,
+    "entropy": 5.519454882778696
+  },
+  {
+    "seed": 1412,
+    "phase": "base",
+    "eval_noise": 0.2,
+    "train": 0.24446614583333334,
+    "train_field": 0.5576714409722222,
+    "test": 0.03125,
+    "test_field": 0.48193359375,
+    "entropy": 5.456954882778696
+  }
+]

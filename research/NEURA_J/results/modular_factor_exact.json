@@ -1,0 +1,2162 @@
+[
+  {
+    "condition": "modular_factor_exact",
+    "seed": 201,
+    "step": 450,
+    "train": 0.5208333333333334,
+    "test": 0.1875,
+    "full": 0.4375,
+    "unique": 31,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      2,
+      0,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 2,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 3,
+        "2": 0,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 202,
+    "step": 450,
+    "train": 0.7916666666666666,
+    "test": 0.625,
+    "full": 0.75,
+    "unique": 48,
+    "perfect": false,
+    "observer_test": 0.5625,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 203,
+    "step": 450,
+    "train": 0.6875,
+    "test": 0.3125,
+    "full": 0.59375,
+    "unique": 42,
+    "perfect": false,
+    "observer_test": 0.375,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 204,
+    "step": 450,
+    "train": 0.5625,
+    "test": 0.0,
+    "full": 0.421875,
+    "unique": 33,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      2,
+      1,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 1,
+        "1": 2,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 205,
+    "step": 450,
+    "train": 0.5833333333333334,
+    "test": 0.125,
+    "full": 0.46875,
+    "unique": 35,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 206,
+    "step": 450,
+    "train": 0.6041666666666666,
+    "test": 0.125,
+    "full": 0.484375,
+    "unique": 35,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      2,
+      1,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "3": 2
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 207,
+    "step": 450,
+    "train": 0.6041666666666666,
+    "test": 0.3125,
+    "full": 0.53125,
+    "unique": 40,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 3
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 208,
+    "step": 450,
+    "train": 0.625,
+    "test": 0.25,
+    "full": 0.53125,
+    "unique": 37,
+    "perfect": false,
+    "observer_test": 0.5,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 3,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 209,
+    "step": 450,
+    "train": 0.5208333333333334,
+    "test": 0.0625,
+    "full": 0.40625,
+    "unique": 27,
+    "perfect": false,
+    "observer_test": 0.1875,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 2,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 3,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 0,
+        "2": 3,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 210,
+    "step": 450,
+    "train": 0.5,
+    "test": 0.125,
+    "full": 0.40625,
+    "unique": 35,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 1,
+        "3": 2
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 211,
+    "step": 450,
+    "train": 0.4791666666666667,
+    "test": 0.0,
+    "full": 0.359375,
+    "unique": 28,
+    "perfect": false,
+    "observer_test": 0.0625,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 212,
+    "step": 450,
+    "train": 0.7083333333333334,
+    "test": 0.1875,
+    "full": 0.578125,
+    "unique": 41,
+    "perfect": false,
+    "observer_test": 0.1875,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 1,
+        "2": 2,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 0,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 213,
+    "step": 450,
+    "train": 0.75,
+    "test": 0.6875,
+    "full": 0.734375,
+    "unique": 47,
+    "perfect": false,
+    "observer_test": 0.5,
+    "perm": [
+      2,
+      0,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 0,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "3": 2
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 214,
+    "step": 450,
+    "train": 0.9375,
+    "test": 0.9375,
+    "full": 0.9375,
+    "unique": 60,
+    "perfect": false,
+    "observer_test": 0.9375,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 215,
+    "step": 450,
+    "train": 0.7083333333333334,
+    "test": 0.375,
+    "full": 0.625,
+    "unique": 41,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 216,
+    "step": 450,
+    "train": 0.4583333333333333,
+    "test": 0.0625,
+    "full": 0.359375,
+    "unique": 28,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 217,
+    "step": 450,
+    "train": 0.3958333333333333,
+    "test": 0.0,
+    "full": 0.296875,
+    "unique": 23,
+    "perfect": false,
+    "observer_test": 0.0625,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 218,
+    "step": 450,
+    "train": 1.0,
+    "test": 1.0,
+    "full": 1.0,
+    "unique": 64,
+    "perfect": true,
+    "observer_test": 1.0,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 219,
+    "step": 450,
+    "train": 0.5416666666666666,
+    "test": 0.0625,
+    "full": 0.421875,
+    "unique": 32,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 220,
+    "step": 450,
+    "train": 0.7291666666666666,
+    "test": 0.25,
+    "full": 0.609375,
+    "unique": 41,
+    "perfect": false,
+    "observer_test": 0.4375,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 221,
+    "step": 450,
+    "train": 0.5,
+    "test": 0.0,
+    "full": 0.375,
+    "unique": 27,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 3,
+        "2": 2,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 222,
+    "step": 450,
+    "train": 0.5208333333333334,
+    "test": 0.0625,
+    "full": 0.40625,
+    "unique": 28,
+    "perfect": false,
+    "observer_test": 0.1875,
+    "perm": [
+      2,
+      1,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 3,
+        "3": 0
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 223,
+    "step": 450,
+    "train": 0.5625,
+    "test": 0.0625,
+    "full": 0.4375,
+    "unique": 33,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 2,
+        "2": 2,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 0,
+        "1": 3,
+        "2": 2,
+        "3": 2
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 224,
+    "step": 450,
+    "train": 0.5625,
+    "test": 0.0625,
+    "full": 0.4375,
+    "unique": 32,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 225,
+    "step": 450,
+    "train": 0.5625,
+    "test": 0.0,
+    "full": 0.421875,
+    "unique": 32,
+    "perfect": false,
+    "observer_test": 0.1875,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 3,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 226,
+    "step": 450,
+    "train": 0.5833333333333334,
+    "test": 0.125,
+    "full": 0.46875,
+    "unique": 36,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 227,
+    "step": 450,
+    "train": 0.7291666666666666,
+    "test": 0.1875,
+    "full": 0.59375,
+    "unique": 43,
+    "perfect": false,
+    "observer_test": 0.375,
+    "perm": [
+      2,
+      1,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 1,
+        "2": 3,
+        "3": 2
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 228,
+    "step": 450,
+    "train": 0.6041666666666666,
+    "test": 0.125,
+    "full": 0.484375,
+    "unique": 33,
+    "perfect": false,
+    "observer_test": 0.1875,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 1
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 2,
+        "3": 2
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 229,
+    "step": 450,
+    "train": 1.0,
+    "test": 1.0,
+    "full": 1.0,
+    "unique": 64,
+    "perfect": true,
+    "observer_test": 1.0,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 230,
+    "step": 450,
+    "train": 0.5625,
+    "test": 0.3125,
+    "full": 0.5,
+    "unique": 34,
+    "perfect": false,
+    "observer_test": 0.4375,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 2,
+        "2": 1,
+        "3": 3
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 2,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 201,
+    "step": 900,
+    "train": 0.6041666666666666,
+    "test": 0.25,
+    "full": 0.515625,
+    "unique": 33,
+    "perfect": false,
+    "observer_test": 0.1875,
+    "perm": [
+      2,
+      1,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 202,
+    "step": 900,
+    "train": 0.7916666666666666,
+    "test": 0.625,
+    "full": 0.75,
+    "unique": 48,
+    "perfect": false,
+    "observer_test": 0.5625,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 203,
+    "step": 900,
+    "train": 0.6875,
+    "test": 0.25,
+    "full": 0.578125,
+    "unique": 41,
+    "perfect": false,
+    "observer_test": 0.375,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 204,
+    "step": 900,
+    "train": 0.5833333333333334,
+    "test": 0.0,
+    "full": 0.4375,
+    "unique": 33,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 0,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 2,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 205,
+    "step": 900,
+    "train": 0.625,
+    "test": 0.0625,
+    "full": 0.484375,
+    "unique": 38,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 206,
+    "step": 900,
+    "train": 0.6458333333333334,
+    "test": 0.1875,
+    "full": 0.53125,
+    "unique": 38,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      2,
+      1,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 2
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 207,
+    "step": 900,
+    "train": 0.6666666666666666,
+    "test": 0.1875,
+    "full": 0.546875,
+    "unique": 40,
+    "perfect": false,
+    "observer_test": 0.1875,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 208,
+    "step": 900,
+    "train": 0.6458333333333334,
+    "test": 0.3125,
+    "full": 0.5625,
+    "unique": 39,
+    "perfect": false,
+    "observer_test": 0.5,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 3,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 209,
+    "step": 900,
+    "train": 0.5833333333333334,
+    "test": 0.0625,
+    "full": 0.453125,
+    "unique": 32,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 2,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 3,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 0,
+        "2": 3,
+        "3": 2
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 210,
+    "step": 900,
+    "train": 0.5416666666666666,
+    "test": 0.0625,
+    "full": 0.421875,
+    "unique": 31,
+    "perfect": false,
+    "observer_test": 0.0625,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 0,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 211,
+    "step": 900,
+    "train": 0.5208333333333334,
+    "test": 0.0625,
+    "full": 0.40625,
+    "unique": 29,
+    "perfect": false,
+    "observer_test": 0.125,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 2,
+        "3": 2
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 212,
+    "step": 900,
+    "train": 0.7083333333333334,
+    "test": 0.1875,
+    "full": 0.578125,
+    "unique": 40,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 1,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      },
+      {
+        "0": 1,
+        "1": 3,
+        "2": 0,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 213,
+    "step": 900,
+    "train": 0.75,
+    "test": 0.75,
+    "full": 0.75,
+    "unique": 48,
+    "perfect": false,
+    "observer_test": 0.5,
+    "perm": [
+      2,
+      0,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 0,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "3": 2
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 214,
+    "step": 900,
+    "train": 0.9791666666666666,
+    "test": 1.0,
+    "full": 0.984375,
+    "unique": 63,
+    "perfect": false,
+    "observer_test": 1.0,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 215,
+    "step": 900,
+    "train": 0.7291666666666666,
+    "test": 0.1875,
+    "full": 0.59375,
+    "unique": 39,
+    "perfect": false,
+    "observer_test": 0.1875,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 216,
+    "step": 900,
+    "train": 0.4791666666666667,
+    "test": 0.125,
+    "full": 0.390625,
+    "unique": 28,
+    "perfect": false,
+    "observer_test": 0.0625,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 1,
+        "1": 0,
+        "2": 3,
+        "3": 2
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 217,
+    "step": 900,
+    "train": 0.4375,
+    "test": 0.0,
+    "full": 0.328125,
+    "unique": 28,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 218,
+    "step": 900,
+    "train": 1.0,
+    "test": 1.0,
+    "full": 1.0,
+    "unique": 64,
+    "perfect": true,
+    "observer_test": 1.0,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 219,
+    "step": 900,
+    "train": 0.5833333333333334,
+    "test": 0.0625,
+    "full": 0.453125,
+    "unique": 37,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 220,
+    "step": 900,
+    "train": 0.75,
+    "test": 0.3125,
+    "full": 0.640625,
+    "unique": 41,
+    "perfect": false,
+    "observer_test": 0.375,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 221,
+    "step": 900,
+    "train": 0.5208333333333334,
+    "test": 0.0625,
+    "full": 0.40625,
+    "unique": 31,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      1,
+      0,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 2,
+        "1": 0,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 2,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 222,
+    "step": 900,
+    "train": 0.5625,
+    "test": 0.0,
+    "full": 0.421875,
+    "unique": 31,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 1,
+        "3": 3
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 223,
+    "step": 900,
+    "train": 0.5833333333333334,
+    "test": 0.0625,
+    "full": 0.453125,
+    "unique": 34,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 2,
+        "2": 2,
+        "3": 0
+      },
+      {
+        "0": 2,
+        "1": 2,
+        "2": 1,
+        "3": 3
+      },
+      {
+        "0": 0,
+        "1": 3,
+        "2": 0,
+        "3": 2
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 224,
+    "step": 900,
+    "train": 0.625,
+    "test": 0.1875,
+    "full": 0.515625,
+    "unique": 35,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      0,
+      2,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      {
+        "0": 1,
+        "1": 3,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 225,
+    "step": 900,
+    "train": 0.6458333333333334,
+    "test": 0.1875,
+    "full": 0.53125,
+    "unique": 36,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      2,
+      0,
+      1
+    ],
+    "dictionary": [
+      {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 0
+      },
+      {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 2,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 226,
+    "step": 900,
+    "train": 0.6666666666666666,
+    "test": 0.1875,
+    "full": 0.546875,
+    "unique": 37,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 2,
+        "1": 0,
+        "2": 3,
+        "3": 1
+      },
+      {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 227,
+    "step": 900,
+    "train": 0.7291666666666666,
+    "test": 0.1875,
+    "full": 0.59375,
+    "unique": 38,
+    "perfect": false,
+    "observer_test": 0.3125,
+    "perm": [
+      2,
+      1,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 1,
+        "2": 3,
+        "3": 2
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 228,
+    "step": 900,
+    "train": 0.7083333333333334,
+    "test": 0.125,
+    "full": 0.5625,
+    "unique": 37,
+    "perfect": false,
+    "observer_test": 0.25,
+    "perm": [
+      1,
+      2,
+      0
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 1,
+        "3": 2
+      },
+      {
+        "0": 2,
+        "1": 3,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 0
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 229,
+    "step": 900,
+    "train": 1.0,
+    "test": 1.0,
+    "full": 1.0,
+    "unique": 64,
+    "perfect": true,
+    "observer_test": 1.0,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 0,
+        "1": 3,
+        "2": 2,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 0,
+        "2": 2,
+        "3": 3
+      },
+      {
+        "0": 3,
+        "1": 0,
+        "2": 2,
+        "3": 1
+      }
+    ]
+  },
+  {
+    "condition": "modular_factor_exact",
+    "seed": 230,
+    "step": 900,
+    "train": 0.5833333333333334,
+    "test": 0.3125,
+    "full": 0.515625,
+    "unique": 36,
+    "perfect": false,
+    "observer_test": 0.5,
+    "perm": [
+      0,
+      1,
+      2
+    ],
+    "dictionary": [
+      {
+        "0": 3,
+        "1": 2,
+        "2": 0,
+        "3": 1
+      },
+      {
+        "0": 1,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      },
+      {
+        "0": 3,
+        "1": 2,
+        "2": 1,
+        "3": 0
+      }
+    ]
+  }
+]

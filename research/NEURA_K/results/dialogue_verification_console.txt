@@ -1,0 +1,93 @@
+{
+  "checks": 964,
+  "failures": [],
+  "one_way_oracles": {
+    "full": {
+      "exhaustive_codebooks": 635376,
+      "states": 64,
+      "optimal_correct": 108,
+      "accuracy": 0.5625,
+      "decoder_guesses": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "train": {
+      "exhaustive_codebooks": 635376,
+      "states": 48,
+      "optimal_correct": 83,
+      "accuracy": 0.5763888888888888,
+      "decoder_guesses": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "test": {
+      "exhaustive_codebooks": 635376,
+      "states": 16,
+      "optimal_correct": 28,
+      "accuracy": 0.5833333333333334,
+      "decoder_guesses": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "two_question_upper_bound": 0.75,
+  "four_question_upper_bound": 1.0,
+  "uniform_random_answer_expected": 0.25
+}

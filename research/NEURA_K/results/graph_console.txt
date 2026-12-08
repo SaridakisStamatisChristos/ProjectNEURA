@@ -1,0 +1,4 @@
+graph_cost0 base {'base': 0.0105, 'cycle': 0.0, 'new_atom': 0.0, 'new_atom_cycle': 0.0, 'new_atom_field': 0.5368, 'mean_wire_symbols': 4.9294}
+graph_cost0 adapt {'base': 0.0118, 'cycle': 0.0, 'new_atom': 0.0, 'new_atom_cycle': 0.0, 'new_atom_field': 0.5411, 'mean_wire_symbols': 4.9206}
+graph_cost3 base {'base': 0.0067, 'cycle': 0.0, 'new_atom': 0.0, 'new_atom_cycle': 0.0, 'new_atom_field': 0.5095, 'mean_wire_symbols': 1.8257}
+graph_cost3 adapt {'base': 0.0067, 'cycle': 0.0, 'new_atom': 0.0, 'new_atom_cycle': 0.0, 'new_atom_field': 0.5112, 'mean_wire_symbols': 1.6926}

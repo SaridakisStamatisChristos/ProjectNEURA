@@ -1,0 +1,1038 @@
+{
+  "archives": [
+    {
+      "archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
+      "imported": [
+        {
+          "bytes": 1750,
+          "path": "research/NEURA_L/README.md",
+          "sha256": "eeb613a081ca50e7249edb154f70958d2ad64ed6bc2dd35c6e6a58754e536193"
+        },
+        {
+          "bytes": 2552,
+          "path": "research/NEURA_L/checkpoint.json",
+          "sha256": "3e8506ecb8af822ee8a17059af337783bdb6a70592256c7cc1070434921ee850"
+        },
+        {
+          "bytes": 3824,
+          "path": "research/NEURA_L/docs/LITERATURE.md",
+          "sha256": "d829a0953eb42f417c3a60cbd11bacac5802cb1af0183a9283287728773ae684"
+        },
+        {
+          "bytes": 3782,
+          "path": "research/NEURA_L/docs/PROTOCOL.md",
+          "sha256": "f25e38e67d6f69ead2caf224c45bbe82c9b78b956d2ca17450f9a30fdd476fd1"
+        },
+        {
+          "bytes": 4023,
+          "path": "research/NEURA_L/docs/QUALIFICATION.md",
+          "sha256": "a3f814bac79d93203e81788a9a15b4975b31fa3da15116391fd6384216ecc6e5"
+        },
+        {
+          "bytes": 5770,
+          "path": "research/NEURA_L/docs/REPORT.md",
+          "sha256": "960e6cc2cb9e5a3f49707da1b0761f257d54cc637113623c6ec263e5fffc19c4"
+        },
+        {
+          "bytes": 3411,
+          "path": "research/NEURA_L/docs/THEOREM.md",
+          "sha256": "eb952d60f325fae92de6c5dee3471b11ba28410d41e3ea5b26b6012e2a6519b2"
+        },
+        {
+          "bytes": 63556,
+          "path": "research/NEURA_L/figures/alignment.png",
+          "sha256": "a22d25d751e044fdf83a1196404c49c80b580d10015308f52ba7b44223cb47e9"
+        },
+        {
+          "bytes": 53395,
+          "path": "research/NEURA_L/figures/dialogue.png",
+          "sha256": "ae97e3b4f91f6f1566fd611b05ab247e3f44e17da78c7603a1cefdfcd4919a8f"
+        },
+        {
+          "bytes": 38877,
+          "path": "research/NEURA_L/figures/identifiability.png",
+          "sha256": "287d6efdef4da5f09a1557b03364ead4975347e95d58fd48d611691dc7918c22"
+        },
+        {
+          "bytes": 97564,
+          "path": "research/NEURA_L/figures/noise.png",
+          "sha256": "34b79e249c6e8cea643071ced09f3d4779da0c21d9631543d68ac55271a45baa"
+        },
+        {
+          "bytes": 3658,
+          "path": "research/NEURA_L/l_alignment.py",
+          "sha256": "6bb6e650c8e314bb9e962551e6fee68b601884032a1f21cdf2cd3ddbec6b8807"
+        },
+        {
+          "bytes": 4858,
+          "path": "research/NEURA_L/l_analyze.py",
+          "sha256": "0e43fc899187163b0456967169a2ab372382478fb5c6e390e2369ffff6b06c1e"
+        },
+        {
+          "bytes": 5182,
+          "path": "research/NEURA_L/l_dialogue.py",
+          "sha256": "612680f11e56be034f5b0adc4be08359f58469f462aabc6cf3d9e34f49276a89"
+        },
+        {
+          "bytes": 5093,
+          "path": "research/NEURA_L/l_graph.py",
+          "sha256": "b637af87d378265b9c1f7b0835e82b4b7280ea1068072cd73c55c48f28c24f0f"
+        },
+        {
+          "bytes": 2579,
+          "path": "research/NEURA_L/l_identifiability.py",
+          "sha256": "1b91325fb39a2657e5d9b30c529ecfb7b892dd0354a2d4ff67f8b170562149a8"
+        },
+        {
+          "bytes": 4579,
+          "path": "research/NEURA_L/l_noise.py",
+          "sha256": "84552a596fb57a16b9f9a74ce06265bfabd4c7d0d679c0715da8e7b124f1ebfe"
+        },
+        {
+          "bytes": 9280,
+          "path": "research/NEURA_L/l_verify.py",
+          "sha256": "ee0296a85604216b59745f0ded872fffb612c04b30da69dfe63fa6a2bfd4da55"
+        },
+        {
+          "bytes": 60,
+          "path": "research/NEURA_L/requirements.txt",
+          "sha256": "9eea3ebd4d87267aa4260ea7412a25aeeb1c4832de41cf4c6332ddeba9b68c91"
+        },
+        {
+          "bytes": 2102644,
+          "path": "research/NEURA_L/results/alignment.json",
+          "sha256": "85fdbf9ec60170145438bc96ba214a318f681081fdf363732cf6563575ed77c2"
+        },
+        {
+          "bytes": 733,
+          "path": "research/NEURA_L/results/alignment_console.txt",
+          "sha256": "0c31fb1f76dec24f179900fc9dd7b975d3c33253122eb580034eefc198f5ecfd"
+        },
+        {
+          "bytes": 1157,
+          "path": "research/NEURA_L/results/alignment_sources.json",
+          "sha256": "f20580bc5edf01b6cdc0fba9ab208a09e8fec59f86f7f1f7e556c7b3813d3cb3"
+        },
+        {
+          "bytes": 390,
+          "path": "research/NEURA_L/results/dialogue_console.txt",
+          "sha256": "a86571c81f5eb82d1a812459da57b24c90f49de4c45424fe05959a905acf4c6c"
+        },
+        {
+          "bytes": 2193,
+          "path": "research/NEURA_L/results/dialogue_fixed.json",
+          "sha256": "3b77becefb129d61a076232740caee2d6b23cefa795daabfa45957ac92217c08"
+        },
+        {
+          "bytes": 2230,
+          "path": "research/NEURA_L/results/dialogue_frozen.json",
+          "sha256": "b17be5cecf3a7cc9d9e8ad4e54654c3bea3fe52b191546c88489ececfb9fa486"
+        },
+        {
+          "bytes": 2253,
+          "path": "research/NEURA_L/results/dialogue_learned.json",
+          "sha256": "c03fd8559236362c488c8a39d2663d1566c329337adc6eb6223cd71f1c7b18d3"
+        },
+        {
+          "bytes": 2199,
+          "path": "research/NEURA_L/results/dialogue_learned_reward.json",
+          "sha256": "7d1900e763c65ad08b1e5ee38034c5917b12af95660238824cced95eee82c35f"
+        },
+        {
+          "bytes": 2212,
+          "path": "research/NEURA_L/results/dialogue_oneway16.json",
+          "sha256": "ff76bda7d742cfe5cee1362b503220cc0ed905c0b86f2a7a70fdaef94eb5effc"
+        },
+        {
+          "bytes": 2191,
+          "path": "research/NEURA_L/results/dialogue_oneway16_reward.json",
+          "sha256": "988659cfc9235e8627645ee6277a46cfaeadff8588a3bce2cdd542990dcfadaf"
+        },
+        {
+          "bytes": 2199,
+          "path": "research/NEURA_L/results/dialogue_oneway4.json",
+          "sha256": "bbe317d0632755947141b11dce6489f4d1ab98321d826961da06382d75838d56"
+        },
+        {
+          "bytes": 147,
+          "path": "research/NEURA_L/results/dialogue_reward_console.txt",
+          "sha256": "1de401c654452dd1df5f700b81ff283d3e291d04d32943e83b58ced40ba1d712"
+        },
+        {
+          "bytes": 2199,
+          "path": "research/NEURA_L/results/dialogue_two_binary.json",
+          "sha256": "2178828beea08a1ae5103242e4d87c193f264118ac208dce1441b6031099d5c7"
+        },
+        {
+          "bytes": 430,
+          "path": "research/NEURA_L/results/graph_console.txt",
+          "sha256": "04e8f6c32bf7c072faac7e8787ed18073367bb36fb40d315080e03e2503d635f"
+        },
+        {
+          "bytes": 3335,
+          "path": "research/NEURA_L/results/graph_reward_curriculum.json",
+          "sha256": "0f5785287ca610a2dc5399ac890e9aff1312307e33e34fe600c5bd90f5d5ae8a"
+        },
+        {
+          "bytes": 3332,
+          "path": "research/NEURA_L/results/graph_reward_uniform.json",
+          "sha256": "81c2eebda73e18510d1d7b202b7952ae9df0d0b43d77668f63226c5c0fd84421"
+        },
+        {
+          "bytes": 3371,
+          "path": "research/NEURA_L/results/graph_ste_curriculum.json",
+          "sha256": "11f5dd5d4b29a023f11375204ccd255f694a1a5ee16fb6bc12b7ac0411d98e4d"
+        },
+        {
+          "bytes": 3346,
+          "path": "research/NEURA_L/results/graph_ste_uniform.json",
+          "sha256": "344d654bb7e232b71e1148c18aa9410c729148e1c15d4133c0063ff3c6424fa1"
+        },
+        {
+          "bytes": 479,
+          "path": "research/NEURA_L/results/historical_integrity.json",
+          "sha256": "2e59302c882c6861adb1dc5fd3d6088674e8f015c0470704deef7b8cd4baa810"
+        },
+        {
+          "bytes": 15346,
+          "path": "research/NEURA_L/results/identifiability.json",
+          "sha256": "40ba922935024eaca4cccbcf1b09348c05b5e1fa804a76ef742833930c3555ef"
+        },
+        {
+          "bytes": 310,
+          "path": "research/NEURA_L/results/identifiability_console.txt",
+          "sha256": "b3dfba93b7a5a6038cab39bd1e3a099aafa6a70fa0ad8e92d72800d5ae3c55b6"
+        },
+        {
+          "bytes": 580,
+          "path": "research/NEURA_L/results/noise_console.txt",
+          "sha256": "a39eb24b01e86bcb3d729d833a0d22e6ca74fc01351f3c9e2b7692731f7ebf94"
+        },
+        {
+          "bytes": 7963,
+          "path": "research/NEURA_L/results/noise_exact_0.json",
+          "sha256": "27874cd6d867507c5f566c127cc8cdcab29e4d1566c0a6cd20c9e02f2063894f"
+        },
+        {
+          "bytes": 7907,
+          "path": "research/NEURA_L/results/noise_exact_5.json",
+          "sha256": "423ad7d7a77884a35a8d63ecb7794da2d3dd89521c76903b1929be2f462a1a8b"
+        },
+        {
+          "bytes": 7892,
+          "path": "research/NEURA_L/results/noise_reward_0.json",
+          "sha256": "865fb4e33529b273b806eeebe1e74d07b29a5e60172d4a4d4948031645491230"
+        },
+        {
+          "bytes": 8076,
+          "path": "research/NEURA_L/results/noise_reward_5.json",
+          "sha256": "68c985fb2cb11430cf2124d305f36beb92c5c90b925f7f2e30665382bfd8341e"
+        },
+        {
+          "bytes": 7892,
+          "path": "research/NEURA_L/results/noise_ste_0.json",
+          "sha256": "4a557273f25f830d2a3f77712b9e646f7564e648c8563c1fecac357437028bed"
+        },
+        {
+          "bytes": 8009,
+          "path": "research/NEURA_L/results/noise_ste_5.json",
+          "sha256": "e733e33b40ed8618ff0642169e392b61ced368b25735466e80ca139d860805fe"
+        },
+        {
+          "bytes": 33226,
+          "path": "research/NEURA_L/results/summary.json",
+          "sha256": "1b4eb6e2a0067185207480e0e9cb27dc97c1d1041ef6130c0590633fbb680b75"
+        },
+        {
+          "bytes": 144,
+          "path": "research/NEURA_L/results/upstream_access.txt",
+          "sha256": "cb9a0104b04e2d9bfef569bf8b14c08663f4a4b4a370f7560028701146faecaa"
+        },
+        {
+          "bytes": 38062,
+          "path": "research/NEURA_L/results/verification.json",
+          "sha256": "c2b51ec981c9b40cc54099fc189a351fcd7bc10f6d96ea9d5f188985eed81256"
+        },
+        {
+          "bytes": 92,
+          "path": "research/NEURA_L/results/verification_console.txt",
+          "sha256": "5b2045e39b8d291202e88f60707efc692efe38672bc6c0e9c5e117d10ba21252"
+        },
+        {
+          "bytes": 999,
+          "path": "research/NEURA_L/verify_history.py",
+          "sha256": "60ab53ca19995d3c162aa9390383c024917a7e0c74e57edac259f2134b7b8feb"
+        },
+        {
+          "bytes": 8284,
+          "path": "research/NEURA_L/SHA256SUMS",
+          "sha256": "0becff5b2cfce11f33adfcf18383701e4958acd1171cf9f33eb051ba2288dd3b"
+        }
+      ],
+      "manifest_entries": 90,
+      "root": "NEURA_L",
+      "version": "1.3"
+    },
+    {
+      "archive_sha256": "90a85ee60eb7819742712f09226ae70f3079f419fa9782fbb0c0b02b9391b897",
+      "imported": [
+        {
+          "bytes": 2300,
+          "path": "research/NEURA_K/README.md",
+          "sha256": "160eb06fe9ce06cf6f87962f42f63b09a9c9a57bac16069ca5a275315da3a6f2"
+        },
+        {
+          "bytes": 10299,
+          "path": "research/NEURA_K/SHA256SUMS",
+          "sha256": "36592849e1fa6debcbe98cbfd5027cd3920046e386733968c7aff2d9471f87b6"
+        },
+        {
+          "bytes": 3415,
+          "path": "research/NEURA_K/checkpoint.json",
+          "sha256": "018536d9df5fe795c3ffce54263577aad60b57f8e6f83ddb30a1ba5f24423c2f"
+        },
+        {
+          "bytes": 3145,
+          "path": "research/NEURA_K/docs/LITERATURE.md",
+          "sha256": "6e8de64706225762eeced544f575f93101db7f4135baf7a1765f9fde12ab287e"
+        },
+        {
+          "bytes": 9771,
+          "path": "research/NEURA_K/docs/PROTOCOL.md",
+          "sha256": "15df51518a49e3066f52a23c3c0a563e9980da5f1fd03b72f7600828a779a994"
+        },
+        {
+          "bytes": 5669,
+          "path": "research/NEURA_K/docs/QUALIFICATION.md",
+          "sha256": "ca88d63163bbd686f94b219be265c8257a925ad6d08d3fca244dee5e05a37f9b"
+        },
+        {
+          "bytes": 9888,
+          "path": "research/NEURA_K/docs/REPORT.md",
+          "sha256": "255e9e70180e9e1fb19bb7499bddf413b6dc09ea939b92f48d9686881dc2fc33"
+        },
+        {
+          "bytes": 41428,
+          "path": "research/NEURA_K/figures/graphs.png",
+          "sha256": "b2a76baee61373277055b6eb5c6ea9bb7857ebb3a2c070d630f4c1a76fff5fb8"
+        },
+        {
+          "bytes": 110588,
+          "path": "research/NEURA_K/figures/noise.png",
+          "sha256": "89ac35346edddc806846bc1e9c6710ddf327a4556ec5e59d170d9f0c91c89ace"
+        },
+        {
+          "bytes": 69606,
+          "path": "research/NEURA_K/figures/population.png",
+          "sha256": "593b398066f90d89f6ee82c1c7ab11e489810d5b99792e061f4709535072449b"
+        },
+        {
+          "bytes": 8110,
+          "path": "research/NEURA_K/k_analyze.py",
+          "sha256": "15419ec3c6fb725bc1e5470febf65ccddcc01370adba8bde8c753d2e46dcbcf8"
+        },
+        {
+          "bytes": 5027,
+          "path": "research/NEURA_K/k_channels.py",
+          "sha256": "67c4f171e2aadb6f1e7f985b6ae2fc40a3d9a0fd803458f4c9c6a88908727c75"
+        },
+        {
+          "bytes": 4479,
+          "path": "research/NEURA_K/k_dialogue.py",
+          "sha256": "86f3867e04a1f138ee991c623cf4ee9da34f71e079c566e44d116803bf8fcc19"
+        },
+        {
+          "bytes": 4043,
+          "path": "research/NEURA_K/k_dialogue_verify.py",
+          "sha256": "0e35e9a0bdf54d67cde1a3ad7537b9ba8d0a5ac260cfc3fb59a5f9494fc81f38"
+        },
+        {
+          "bytes": 2437,
+          "path": "research/NEURA_K/k_finalize.py",
+          "sha256": "2ee59c194d897c3709f2f2f217dc9bc6c9d2aef3c3354553f15b5a7e389e411d"
+        },
+        {
+          "bytes": 2814,
+          "path": "research/NEURA_K/k_free.py",
+          "sha256": "24880ee4822e121290accb590f07873203533e31313f8956c01b896bd4ba8fa7"
+        },
+        {
+          "bytes": 4590,
+          "path": "research/NEURA_K/k_graph.py",
+          "sha256": "c83aee90659c227080fd36a9d53f303409dda779c9cc9077c7914887458bce12"
+        },
+        {
+          "bytes": 4720,
+          "path": "research/NEURA_K/k_matched.py",
+          "sha256": "84a7048361f3d9a46a1589b3ca135979d5703d2a6771520206fa1a8a78e2b7c4"
+        },
+        {
+          "bytes": 4315,
+          "path": "research/NEURA_K/k_matched_free_attempt.py",
+          "sha256": "1a20bdec3e9d0636562e007f27c523506bb0eba252704255fbff2554436f1f26"
+        },
+        {
+          "bytes": 5002,
+          "path": "research/NEURA_K/k_population.py",
+          "sha256": "a712954e5d5f02570ef82a4e985b7f52c72c212fda74e82450484bafc26e2336"
+        },
+        {
+          "bytes": 4116,
+          "path": "research/NEURA_K/k_turnover.py",
+          "sha256": "35ccc60cb97d98ab58b286dc95b0fa43d1693b9eb72b620ac6b855449609e3eb"
+        },
+        {
+          "bytes": 8638,
+          "path": "research/NEURA_K/k_verify.py",
+          "sha256": "252fba69c7baefd8d0f2f870f38eb8d808a890818a74b1f5767a977e6f54a3f4"
+        },
+        {
+          "bytes": 4400,
+          "path": "research/NEURA_K/k_verify_extra.py",
+          "sha256": "618e809a74b2229ab3fe58492391b4d76e0a321287dfaf4449e8aa21041b7827"
+        },
+        {
+          "bytes": 60,
+          "path": "research/NEURA_K/requirements.txt",
+          "sha256": "c915b8a09195f78d154b7f09d9b130426cbba1a1b05a2dac3d4c8eb7284a57fb"
+        },
+        {
+          "bytes": 15583,
+          "path": "research/NEURA_K/results/analysis_console.txt",
+          "sha256": "caece3893dfce84f55c05a14697127e823e78a8e1a8510667a5128fd957345b5"
+        },
+        {
+          "bytes": 13580,
+          "path": "research/NEURA_K/results/categorical_noise0.json",
+          "sha256": "3db7e8b0858b34bf3815ded3b7e5bfe2c0f1cf8b35c54aff6fcbd15ede054716"
+        },
+        {
+          "bytes": 13361,
+          "path": "research/NEURA_K/results/categorical_noise5.json",
+          "sha256": "88bbc96eb449b3608c7da54a62c7084b7da0b21e35542e3be9cc5b600afdab79"
+        },
+        {
+          "bytes": 478,
+          "path": "research/NEURA_K/results/channels_console.txt",
+          "sha256": "ded071f82abddd06ce9c66a3879708e211aaa4edca9628745401703deb6260fd"
+        },
+        {
+          "bytes": 467,
+          "path": "research/NEURA_K/results/dialogue_console.txt",
+          "sha256": "be6a61b808d7abebf73425919847063c505d89873ec37da8179efddbcec71358"
+        },
+        {
+          "bytes": 13715,
+          "path": "research/NEURA_K/results/dialogue_q1.json",
+          "sha256": "76a33bca3cb87c2e672c09db96494ffd855a41c5782aea6c11fe8e9484b7be26"
+        },
+        {
+          "bytes": 13972,
+          "path": "research/NEURA_K/results/dialogue_q2.json",
+          "sha256": "5cb26f583633887ffc9b4055c4f2fcb96ec744fe63e7cc0d809e17ce8606bece"
+        },
+        {
+          "bytes": 13937,
+          "path": "research/NEURA_K/results/dialogue_q4.json",
+          "sha256": "bbf87fb030ddcd4e12a1e479f4668263be809e870ae41c5c1babb7b8c8b29394"
+        },
+        {
+          "bytes": 1416,
+          "path": "research/NEURA_K/results/dialogue_verification.json",
+          "sha256": "87e269dac6f02bb1e59a8ac7687865866c1d2dd82102b13eede1335971d1ca55"
+        },
+        {
+          "bytes": 1417,
+          "path": "research/NEURA_K/results/dialogue_verification_console.txt",
+          "sha256": "75c2fa57e45e8e7b81376e08aa2ecff352cddf1c59e6fa0a1f667552cabfadf7"
+        },
+        {
+          "bytes": 413,
+          "path": "research/NEURA_K/results/environment.json",
+          "sha256": "46e05bffc0a1dc2bfbbb14515e0122eea6ddfd44a7a6bce67db3e905967a5eab"
+        },
+        {
+          "bytes": 1081,
+          "path": "research/NEURA_K/results/event_counts.json",
+          "sha256": "025e38af7fdb1aa6a6974d01888c15f4612a66febef518a7e5db076673ece393"
+        },
+        {
+          "bytes": 27643,
+          "path": "research/NEURA_K/results/exact_noise.json",
+          "sha256": "9ba7bbf2abee3a3929ef4209fd5d787d7afee0327c87f96d69bff29339aed2b9"
+        },
+        {
+          "bytes": 744,
+          "path": "research/NEURA_K/results/free.json",
+          "sha256": "57733e7602c6285724e3949557f2563fbd573bdfd5711b8baa83d3bd80d421cf"
+        },
+        {
+          "bytes": 637,
+          "path": "research/NEURA_K/results/free_console.txt",
+          "sha256": "6bb34916c0ffaab9adfce2153546cf2bcf8dd15c8b848ed5166522f2dad032fb"
+        },
+        {
+          "bytes": 574,
+          "path": "research/NEURA_K/results/graph_console.txt",
+          "sha256": "f186440476a19e3243efc5139f30e498052bf66a5ca9cf21af4d3d02d9ea58dc"
+        },
+        {
+          "bytes": 7688,
+          "path": "research/NEURA_K/results/graph_cost0.json",
+          "sha256": "13b35465a8d6f8f4ad13734e861d64d42bcdde7f701f85b15c18017018402b28"
+        },
+        {
+          "bytes": 7650,
+          "path": "research/NEURA_K/results/graph_cost3.json",
+          "sha256": "a7494d0f4a99d89378285e77b03f5ace0cac6d817144105f8b0d4826af08a85d"
+        },
+        {
+          "bytes": 5901,
+          "path": "research/NEURA_K/results/graph_ste.json",
+          "sha256": "1e63b3359fe45882afc7c0f26602580ddc9fa8eb33d2b087dbd818f4b58340a2"
+        },
+        {
+          "bytes": 44706,
+          "path": "research/NEURA_K/results/graph_structure.json",
+          "sha256": "9d1c355f47d36a268dbc6682d638f772b99fcdc0eafbfa8d5abbd5b28567301f"
+        },
+        {
+          "bytes": 13253,
+          "path": "research/NEURA_K/results/latent_noise0.json",
+          "sha256": "ef7060f877205d07d188a1a5507820c81f6236ead1e029f65adbf184abfc9e43"
+        },
+        {
+          "bytes": 13698,
+          "path": "research/NEURA_K/results/latent_noise5.json",
+          "sha256": "8de8f865b21b20a1bbdcb17343c86a55386884a3f8af8c0caf7e1fa139e7d97e"
+        },
+        {
+          "bytes": 891,
+          "path": "research/NEURA_K/results/matched.json",
+          "sha256": "4248cba35929c9c536089a38882e2192ee76f1acb338f2260a80d2a7b8eff1f0"
+        },
+        {
+          "bytes": 808,
+          "path": "research/NEURA_K/results/matched_console.txt",
+          "sha256": "74b9b66cf8fb9a3bbb0c7426693695fb7aa8107b788b707cb9b558b292ea69c3"
+        },
+        {
+          "bytes": 955,
+          "path": "research/NEURA_K/results/matched_initial_failure.txt",
+          "sha256": "63697768fbfad4afa920698e09a0c31c2c2722ac7360b818428d5b320a277b35"
+        },
+        {
+          "bytes": 1805,
+          "path": "research/NEURA_K/results/matched_second_failure.txt",
+          "sha256": "65f0e077112c91925a456b616ddf8f2d6b96b5e62dec37cbbce0c753a339fe93"
+        },
+        {
+          "bytes": 1682,
+          "path": "research/NEURA_K/results/matched_third_failure.txt",
+          "sha256": "60e029a32e7d8d0b5e2290b8e7d0f8deb09b69a2216bec714eea0bb176223391"
+        },
+        {
+          "bytes": 2000,
+          "path": "research/NEURA_K/results/noise_analysis.json",
+          "sha256": "2bc12c2534cce4e40c60848315c56e4c806998445f9775ed6646323858979067"
+        },
+        {
+          "bytes": 90636,
+          "path": "research/NEURA_K/results/population.json",
+          "sha256": "09c0f2c6b1f4b6cdebc8528be7f91dd2c7370d4441fdc6973618f80f0081f4a1"
+        },
+        {
+          "bytes": 7686,
+          "path": "research/NEURA_K/results/population_analysis.json",
+          "sha256": "cb775e7c2e0ae62bdb90986723ad3bafbbae367420b700d21de491a302b49f42"
+        },
+        {
+          "bytes": 1034,
+          "path": "research/NEURA_K/results/population_console.txt",
+          "sha256": "9990669192ef35c79f663fc2e22804caa00ad56623f539c227150dcaa6526c8d"
+        },
+        {
+          "bytes": 7062,
+          "path": "research/NEURA_K/results/population_design.json",
+          "sha256": "d40165a13be10dbe94aa1463889e0dfa9832a9a55c08c6f72244227c8a5fbed5"
+        },
+        {
+          "bytes": 14315,
+          "path": "research/NEURA_K/results/specimen.json",
+          "sha256": "939cf2b1d9329f63406f84b4abba0e272560f1d86c57231b6b5d849ddc9589cc"
+        },
+        {
+          "bytes": 19888,
+          "path": "research/NEURA_K/results/summary.json",
+          "sha256": "7592a723ace582239957ec26ff9eea8ce97fbd38c7a14fe0fcf60cef5524db6e"
+        },
+        {
+          "bytes": 12502,
+          "path": "research/NEURA_K/results/turnover.json",
+          "sha256": "c0665d2bc043093df41a39c0da3974f0c61bc629650a06f5e50d9e443c8c8cd7"
+        },
+        {
+          "bytes": 473,
+          "path": "research/NEURA_K/results/turnover_console.txt",
+          "sha256": "e3528849367c81e23abbdaf90b719c904c7e5ddd8403cfbb7bbcf0562777f149"
+        },
+        {
+          "bytes": 1767,
+          "path": "research/NEURA_K/results/turnover_design.json",
+          "sha256": "e1636f060c05d0f0e8201dacd7833006dc6525064b796ad858ef74a57d9775d5"
+        },
+        {
+          "bytes": 1021,
+          "path": "research/NEURA_K/results/verification.json",
+          "sha256": "605bdf01a366eaceca7d7d91504be6f8a1f303d4a0b66ba87e6e713a1d45c53b"
+        },
+        {
+          "bytes": 1022,
+          "path": "research/NEURA_K/results/verification_console.txt",
+          "sha256": "ab1760511c160db4f94a0f76d7454d87fbf1ef6948affaf3b0fd005c0a82ec5a"
+        },
+        {
+          "bytes": 554,
+          "path": "research/NEURA_K/results/verification_extra.json",
+          "sha256": "c69966797028d7782f7b2862bd81d41fba9b2554b59e92fb74f25a9d6dc7e54b"
+        },
+        {
+          "bytes": 555,
+          "path": "research/NEURA_K/results/verification_extra_console.txt",
+          "sha256": "81daac3285c114d53a824fc5a5fd032d324d493d47b8a87ae9b2d88e911bfa9b"
+        }
+      ],
+      "manifest_entries": 114,
+      "root": "NEURA_K",
+      "version": "1.2"
+    },
+    {
+      "archive_sha256": "b7a6b93e3919080bf7e23569dfb78155197f6fdf7f81c608250bb8eeea85e86b",
+      "imported": [
+        {
+          "bytes": 3083,
+          "path": "research/NEURA_J/j_isolated.py",
+          "sha256": "9d4fb377c80f7a6535faa9bad60fc94e64b546ece52dcd917987c220c5c9d2d6"
+        },
+        {
+          "bytes": 4539,
+          "path": "research/NEURA_J/j_train.py",
+          "sha256": "309e2e124ac6b469413ae674cc7156f487ddca4354723a112612d2bdda2efb4d"
+        },
+        {
+          "bytes": 3190,
+          "path": "research/NEURA_J/j_gamma.py",
+          "sha256": "d794554e76eea1b394984bdb65a3d028cfdcac355b1518448f23bf46c0f5c458"
+        },
+        {
+          "bytes": 60,
+          "path": "research/NEURA_J/requirements.txt",
+          "sha256": "5f8e0e4995c74bdc0c317473c85e36c7995988431883c99203baf732c1d469ad"
+        },
+        {
+          "bytes": 5262,
+          "path": "research/NEURA_J/j_verify.py",
+          "sha256": "2b1cd86f30a9e3d12d33532b004f7bfaa98797843babca2b3c418497a4acff52"
+        },
+        {
+          "bytes": 2218,
+          "path": "research/NEURA_J/j_verify_extra.py",
+          "sha256": "88bd5cd49182fb8c12fedababfc3cede4d41e78b11e346e472f9c8b623c3313d"
+        },
+        {
+          "bytes": 1943,
+          "path": "research/NEURA_J/j_controls.py",
+          "sha256": "a87bee3eca7b8156fb1fdf51d7e89e90f1b14746c3b3beab770adb76ea0af8b7"
+        },
+        {
+          "bytes": 3455,
+          "path": "research/NEURA_J/j_relational.py",
+          "sha256": "4a51ee96e2c2cd70d824bbbbc2b88a546be8c41dadfe752a3eb7c0d2f4722ca4"
+        },
+        {
+          "bytes": 1373,
+          "path": "research/NEURA_J/checkpoint.json",
+          "sha256": "c8be982bb8b001b30a167c7296c5c4bddc89ba4ea06e2a1f9b655a444c8cd067"
+        },
+        {
+          "bytes": 3319,
+          "path": "research/NEURA_J/j_numpy.py",
+          "sha256": "7b0ce5595eca5d878c66dff56eb34ef8125a49b9e67ad020598d56fb7e927547"
+        },
+        {
+          "bytes": 927,
+          "path": "research/NEURA_J/README.md",
+          "sha256": "ed307e98392f7301bfbe0a648e14c6580390dce9aa252e8663607b60e1106732"
+        },
+        {
+          "bytes": 2910,
+          "path": "research/NEURA_J/j_analyze.py",
+          "sha256": "da2fa7f9365be6e21eb40cab6d484bad2f291787abfd29acec92dfe637d71166"
+        },
+        {
+          "bytes": 64198,
+          "path": "research/NEURA_J/figures/gamma.png",
+          "sha256": "1cdcaf491f254201d431b4b9d4838f7f7b76477a03195411c797d1f750966cd9"
+        },
+        {
+          "bytes": 46419,
+          "path": "research/NEURA_J/figures/causal.png",
+          "sha256": "d42d43748fea0d40b4131de68d466468152358972babc337884f695afdcbb9f3"
+        },
+        {
+          "bytes": 31670,
+          "path": "research/NEURA_J/results/modular_opaque_exact.json",
+          "sha256": "7bd7e5e644910de15baf86a136904068e4a2ac843b58ce14802db47ca0c6a9b7"
+        },
+        {
+          "bytes": 31904,
+          "path": "research/NEURA_J/results/modular_opaque_shaped.json",
+          "sha256": "55e14e3249149dfa8f48cd697f3c9e18f89f776d9b28658d5fad43ef31d11115"
+        },
+        {
+          "bytes": 2005,
+          "path": "research/NEURA_J/results/relational_0.json",
+          "sha256": "7815ce2f88663714df286b2a3a3cc5122a779dc939e912183703b899aa8c74c9"
+        },
+        {
+          "bytes": 31912,
+          "path": "research/NEURA_J/results/random_factor_shaped.json",
+          "sha256": "0d8b6243e9ff2ce12a12967cd42f8124f52b1825370a6a7a413345e417a11dd1"
+        },
+        {
+          "bytes": 31916,
+          "path": "research/NEURA_J/results/modular_factor_shaped.json",
+          "sha256": "8516ff25deb0255b2c0fa7df27610b5e247172d6ead2ded520271351bf9f28ae"
+        },
+        {
+          "bytes": 31650,
+          "path": "research/NEURA_J/results/random_opaque_shaped.json",
+          "sha256": "594523c5fb51f207ac19008bbd2a6ad8065b23bf599bbaff0aacc75a0d07f4dd"
+        },
+        {
+          "bytes": 2312,
+          "path": "research/NEURA_J/results/control_fixed.json",
+          "sha256": "8f240da084ba404be7cc1aa642a7c16609a771d8658183aea15ec742caf38925"
+        },
+        {
+          "bytes": 37,
+          "path": "research/NEURA_J/results/verification_extra.json",
+          "sha256": "2e3ccd8ed0f8684d9143bfd9a39c3b8d771900e2307d95db7fc5c3b1e85dddba"
+        },
+        {
+          "bytes": 931,
+          "path": "research/NEURA_J/results/isolated.json",
+          "sha256": "9b37d55515887306824a9da36e9fd64726be2e14d8a906fa98b8df37eb8c8276"
+        },
+        {
+          "bytes": 2860,
+          "path": "research/NEURA_J/results/control_constant.json",
+          "sha256": "3e13471bf70e659865a6c4f594247ab831166250e03accd8f656e7a1dd4d9e05"
+        },
+        {
+          "bytes": 3116,
+          "path": "research/NEURA_J/results/control_random.json",
+          "sha256": "ba5e607d973a886e209e44f3895251f3efb2cb6061a683e26682bfa8e3aa494c"
+        },
+        {
+          "bytes": 7993,
+          "path": "research/NEURA_J/results/numpy.json",
+          "sha256": "d121983eda1d3af6bfd709e92811a0e4304558305d87c0ff138d616c3b30398c"
+        },
+        {
+          "bytes": 4823,
+          "path": "research/NEURA_J/results/summary.json",
+          "sha256": "f128186b647a0fceb8e19d2596ce14fc83441d09805bf8b05caf4e2d6f46acec"
+        },
+        {
+          "bytes": 31509,
+          "path": "research/NEURA_J/results/pair_opaque_shaped.json",
+          "sha256": "8676ce0df2ce34c8856dd9fdb44908d45a1b32c966f09814f53a8c50d88c2707"
+        },
+        {
+          "bytes": 275,
+          "path": "research/NEURA_J/results/environment.json",
+          "sha256": "5287b4d8cde2a7f14c412e5d020b5c998a8624beb804b15120cc289507385638"
+        },
+        {
+          "bytes": 102427,
+          "path": "research/NEURA_J/results/verification.json",
+          "sha256": "38c89697573394642df0cb66e439051cbd5a4181cdc6e6842ca244c4f60b8049"
+        },
+        {
+          "bytes": 1930,
+          "path": "research/NEURA_J/results/relational_3.json",
+          "sha256": "9887c6d94c3f4b353d860aee0d77d391a3626899a56bea4af836dd3f3723b1ea"
+        },
+        {
+          "bytes": 31912,
+          "path": "research/NEURA_J/results/modular_factor_exact.json",
+          "sha256": "12b7add030681daeca4ddda611d944435b8b505957f48196ad47309b918d30d7"
+        },
+        {
+          "bytes": 31728,
+          "path": "research/NEURA_J/results/pair_factor_shaped.json",
+          "sha256": "34317991998d8d595405b90c9a53f28784e0954dcf80b7113c4bbc1fd2c0df58"
+        },
+        {
+          "bytes": 44517,
+          "path": "research/NEURA_J/results/gamma.json",
+          "sha256": "1f0e711aee60baf9c73141466b836a871b0a1977600fbcc2d78a8106fab12dc2"
+        },
+        {
+          "bytes": 2348,
+          "path": "research/NEURA_J/docs/LITERATURE.md",
+          "sha256": "babc873c0295f140ac54d229be5fdb4b7fe20f786e4b250a840a9b7826d866d1"
+        },
+        {
+          "bytes": 1524,
+          "path": "research/NEURA_J/docs/PROTOCOL.md",
+          "sha256": "6e4d558280635c3b6c615d0a21f1d893891cd8aae6600a33592301ddd42622f6"
+        },
+        {
+          "bytes": 6399,
+          "path": "research/NEURA_J/docs/REPORT.md",
+          "sha256": "4864bcb16122219e34679742a06fb2414d5925bdc46e33b205672f26b57339eb"
+        },
+        {
+          "bytes": 10127,
+          "path": "research/NEURA_J/SHA256SUMS",
+          "sha256": "f526ce49b479ce85547bb78bbbc3f238992cd18f75d0999c2ef946fec30d5b38"
+        }
+      ],
+      "manifest_entries": 108,
+      "root": "NEURA_J",
+      "version": "1.1"
+    },
+    {
+      "archive_sha256": "1472f0c54ba24bfd1589ada67beaeeda37ae5fd9ebe380d3780f609adacd08a7",
+      "imported": [
+        {
+          "bytes": 3768,
+          "path": "research/NEURA_v1.0/README.md",
+          "sha256": "2288c11a398dec0233c02897a8afe60d56692edf7db65a90769e343307e1ba11"
+        },
+        {
+          "bytes": 51222,
+          "path": "research/NEURA_v1.0/SHA256SUMS",
+          "sha256": "da496cc2a3d08c3b20cde5627df6cc7c5c3c7fba91b64ae239ccfbf76fa7e814"
+        },
+        {
+          "bytes": 5323,
+          "path": "research/NEURA_v1.0/analyze.py",
+          "sha256": "cbd2a6f63a98455f2c2f354bc855095a78bc4a0a64ad843b0bf435583c9c4165"
+        },
+        {
+          "bytes": 1536,
+          "path": "research/NEURA_v1.0/checkpoint.json",
+          "sha256": "f13ce3c2a88ffff2ea3c199d404c7a7550390af2ff8a79cf39cf0311b79baf55"
+        },
+        {
+          "bytes": 2152,
+          "path": "research/NEURA_v1.0/docs/CONTINUATION.md",
+          "sha256": "9ff0b8f60fa111dd537e9486cf35f60ec912096fa07b045ae0f260e5090b64a7"
+        },
+        {
+          "bytes": 3907,
+          "path": "research/NEURA_v1.0/docs/INDEPENDENT_VERIFICATION.md",
+          "sha256": "8fe0d78238de94df93cfccca11c27cd2c337f4a6d51320a65037cd8746218e53"
+        },
+        {
+          "bytes": 3031,
+          "path": "research/NEURA_v1.0/docs/LITERATURE_AND_NOVELTY.md",
+          "sha256": "2c3cd95a7376b5fb8e49c42f821c994dff789f36f530bd3cdb24fba63d2dd547"
+        },
+        {
+          "bytes": 8449,
+          "path": "research/NEURA_v1.0/docs/RESEARCH_REPORT.md",
+          "sha256": "0f3354a971d545556adbbd0021db55b8ee350453eb028250d691ac669aac8097"
+        },
+        {
+          "bytes": 7694,
+          "path": "research/NEURA_v1.0/docs/RESEARCH_SPECIFICATION.md",
+          "sha256": "72692f94cef0553b55680a6839946748472fdac2296b8cdabff32659f607a154"
+        },
+        {
+          "bytes": 8757,
+          "path": "research/NEURA_v1.0/experiment.py",
+          "sha256": "c5f7ed28d2bf3284450fd41af039e8cca6b5a1f4ed500139eaea6a06e8b2af09"
+        },
+        {
+          "bytes": 5406,
+          "path": "research/NEURA_v1.0/extended.py",
+          "sha256": "3ea1515c9d5d288fa9bc812c16993937c467e7fb88aec1a23f8bf112f656ea99"
+        },
+        {
+          "bytes": 120015,
+          "path": "research/NEURA_v1.0/figures/bandwidth.png",
+          "sha256": "4854cc118ac306595846369398ec8dc0ab87ce9c61b7a99f17feea0da1d83dbe"
+        },
+        {
+          "bytes": 88189,
+          "path": "research/NEURA_v1.0/figures/generalization.png",
+          "sha256": "71a569cbce0c8011fbf24c95c5c338e807a85b1255b9196e75bd03c07d47ebb8"
+        },
+        {
+          "bytes": 47908,
+          "path": "research/NEURA_v1.0/figures/interventions.png",
+          "sha256": "d72cbcb578e2faf8ab14f71688b57810746c2085abe6c27c51071531b306d735"
+        },
+        {
+          "bytes": 52216,
+          "path": "research/NEURA_v1.0/figures/reward_replication.png",
+          "sha256": "9d47d36fd5ec4cbaf10f7b5d5b5da5c67bb8da24c374d63167d5f759a31b0445"
+        },
+        {
+          "bytes": 5323,
+          "path": "research/NEURA_v1.0/pilot_v0/analyze.py",
+          "sha256": "cbd2a6f63a98455f2c2f354bc855095a78bc4a0a64ad843b0bf435583c9c4165"
+        },
+        {
+          "bytes": 7659,
+          "path": "research/NEURA_v1.0/pilot_v0/experiment.py",
+          "sha256": "9642a2aeca357f0c83f7d6102598bd6a6ae0bd3790d686eeb501359f8f9ae810"
+        },
+        {
+          "bytes": 120015,
+          "path": "research/NEURA_v1.0/pilot_v0/figures/bandwidth.png",
+          "sha256": "4854cc118ac306595846369398ec8dc0ab87ce9c61b7a99f17feea0da1d83dbe"
+        },
+        {
+          "bytes": 66407,
+          "path": "research/NEURA_v1.0/pilot_v0/figures/generalization.png",
+          "sha256": "5be0257a537a0c34f23dcb5dbdf399b53cfb8f8acdb5995a32ee95a048fdb359"
+        },
+        {
+          "bytes": 47908,
+          "path": "research/NEURA_v1.0/pilot_v0/figures/interventions.png",
+          "sha256": "d72cbcb578e2faf8ab14f71688b57810746c2085abe6c27c51071531b306d735"
+        },
+        {
+          "bytes": 268,
+          "path": "research/NEURA_v1.0/pilot_v0/results/environment.json",
+          "sha256": "cc811e2df438e58b5decb3e0c78f59f9f692ac33096fa254d11d892e747a29b7"
+        },
+        {
+          "bytes": 4270,
+          "path": "research/NEURA_v1.0/pilot_v0/results/observer.json",
+          "sha256": "2e97962a0fa94871cca3f23878448f4f99efa02151d8090c39bd5250372a3eed"
+        },
+        {
+          "bytes": 5732,
+          "path": "research/NEURA_v1.0/pilot_v0/results/run_metrics.csv",
+          "sha256": "aff88d6d9b3b12be3286e8f94f32645755cb6d20414835559bc4f76533402efb"
+        },
+        {
+          "bytes": 217596,
+          "path": "research/NEURA_v1.0/pilot_v0/results/runs.json",
+          "sha256": "82d9679908f809efde4d890c1ea93ff06f1bb5c600b614f6168e61ad58471c04"
+        },
+        {
+          "bytes": 12390,
+          "path": "research/NEURA_v1.0/pilot_v0/results/specimens.csv",
+          "sha256": "0baaf01435a829746faea9de74e5dde12860aa8a800ebadadfb5738648ac8764"
+        },
+        {
+          "bytes": 28505,
+          "path": "research/NEURA_v1.0/pilot_v0/results/summary.json",
+          "sha256": "c4a8f59c4b6c11608ea1eb44e19f2601632ced8aa8d74922813e3a10f1a386f5"
+        },
+        {
+          "bytes": 259,
+          "path": "research/NEURA_v1.0/pilot_v0/results/verification.json",
+          "sha256": "8f1c3c0c38d2e4e964e4bf8463d29a7402c6da4175fd3fc317620bd114b03c6d"
+        },
+        {
+          "bytes": 4164,
+          "path": "research/NEURA_v1.0/pilot_v0/verify.py",
+          "sha256": "cb5a5ab04d0d08a8f2a1b088306be69cabe95f084f56d0949a1791eb75efb476"
+        },
+        {
+          "bytes": 786,
+          "path": "research/NEURA_v1.0/replicate.py",
+          "sha256": "118aa2d401f6f8d40aac3d003a80b3d6c6c0950e77712b368d3e72f2bb03a025"
+        },
+        {
+          "bytes": 60,
+          "path": "research/NEURA_v1.0/requirements.txt",
+          "sha256": "c915b8a09195f78d154b7f09d9b130426cbba1a1b05a2dac3d4c8eb7284a57fb"
+        },
+        {
+          "bytes": 79595,
+          "path": "research/NEURA_v1.0/results/all_specimens.csv",
+          "sha256": "730ac75348e42d80b31aa2003bea630c5fa1a4b8fc1c63f21bbf113a2dc8a1ef"
+        },
+        {
+          "bytes": 267,
+          "path": "research/NEURA_v1.0/results/environment.json",
+          "sha256": "163ed459b51a18050b97cdfa6f8b92ac149b0352dc615a4f9b00a6b41dc1e67b"
+        },
+        {
+          "bytes": 127909,
+          "path": "research/NEURA_v1.0/results/extended.json",
+          "sha256": "091b493732d97a8c32bb15e757d0435e4b484fd0819d2ecb9d6b3b6e99348f65"
+        },
+        {
+          "bytes": 4270,
+          "path": "research/NEURA_v1.0/results/observer.json",
+          "sha256": "2e97962a0fa94871cca3f23878448f4f99efa02151d8090c39bd5250372a3eed"
+        },
+        {
+          "bytes": 11309,
+          "path": "research/NEURA_v1.0/results/run_metrics.csv",
+          "sha256": "b70afaab0b09a46b81a4cfcfb028c3780bc627995db98d83e1a0ab8e12b3437d"
+        },
+        {
+          "bytes": 383135,
+          "path": "research/NEURA_v1.0/results/runs.json",
+          "sha256": "26eb4c4f8b2a16b66796e783f7fd9aed279f70c1afbe9ffe0d48edbe1679f4b9"
+        },
+        {
+          "bytes": 12390,
+          "path": "research/NEURA_v1.0/results/specimens.csv",
+          "sha256": "0baaf01435a829746faea9de74e5dde12860aa8a800ebadadfb5738648ac8764"
+        },
+        {
+          "bytes": 98082,
+          "path": "research/NEURA_v1.0/results/structure.json",
+          "sha256": "eff7e378c24501e4b0c8d08a8a5e7b7030d3de6922a468e7c91a2de3285a0499"
+        },
+        {
+          "bytes": 47113,
+          "path": "research/NEURA_v1.0/results/summary.json",
+          "sha256": "a627ffc71a727777008bcd32306862d80e60a7ffc6d38841672f949bf6a13d5a"
+        },
+        {
+          "bytes": 272,
+          "path": "research/NEURA_v1.0/results/verification.json",
+          "sha256": "4309104f5c6a3045fd25c06e810f51c6736d4b0b2c3ff4a0763ba6ae9b60c7c7"
+        },
+        {
+          "bytes": 156,
+          "path": "research/NEURA_v1.0/results/verification_extended.json",
+          "sha256": "4ca22f997a5a3bded92a246ec559c5b738098983ad44bf9926864d219fd007e9"
+        },
+        {
+          "bytes": 1744,
+          "path": "research/NEURA_v1.0/structure.py",
+          "sha256": "a44fb6c25be1df7d9e30abbde67a74ec96bd4652967f5c0ab939d8a0e364f020"
+        },
+        {
+          "bytes": 5072,
+          "path": "research/NEURA_v1.0/verify.py",
+          "sha256": "d72eb8ce820dac0531d1d7d504a034251b7417f617d2b719f22f631563f1491f"
+        },
+        {
+          "bytes": 3501,
+          "path": "research/NEURA_v1.0/verify_extended.py",
+          "sha256": "a992e4032228443f33ba438ca3d6a4be093972424ca8a3d76272793e95628c57"
+        }
+      ],
+      "manifest_entries": 557,
+      "root": "NEURA_v1.0",
+      "version": "1.0"
+    }
+  ],
+  "note": "Original manifests also cover external logs and weights; source import is a subset.",
+  "schema": 1
+}

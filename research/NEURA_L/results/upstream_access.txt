@@ -1,0 +1,2 @@
+fatal: unable to access 'https://github.com/FushanLi/Ease-of-teaching-and-language-structure.git/': Could not resolve host: github.com
+exit=128
