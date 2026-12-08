@@ -1,0 +1,52 @@
+{
+  "gate": "M5",
+  "upstream": {
+    "url": "https://github.com/facebookresearch/EGG",
+    "tag": "v1.0",
+    "commit": "ed1f587d1ed0ef2c3a1d771ccd63027376dc9b2c",
+    "license": "MIT",
+    "paper": "https://doi.org/10.18653/v1/2020.acl-main.407",
+    "target": "Table 4, Section 8.2, three handcrafted 16-input languages and three compositionality metrics"
+  },
+  "primary": {
+    "expected": [
+      [
+        0.82,
+        1,
+        0.42
+      ],
+      [
+        0.75,
+        0.79,
+        0.13
+      ],
+      [
+        0.75,
+        0.43,
+        1
+      ]
+    ],
+    "metric_order": [
+      "topsim",
+      "posdis",
+      "bosdis"
+    ],
+    "absolute_tolerance": 0.0051,
+    "upstream_vs_reference_tolerance": 0.000001,
+    "scope": "Exact published numerical fixture; not training replication. Shift symbols by +1 to avoid EGG EOS 0. No alteration of source."
+  },
+  "replay": {
+    "runs": [
+      48170308992,
+      48174505232,
+      48176015802
+    ],
+    "artifacts": [
+      "neura-m1-confirm-evidence",
+      "neura-m3-confirm-evidence",
+      "neura-m4-confirm-evidence"
+    ],
+    "scope": "Fresh GitHub runner, reference verifier on original confirmation artifacts with SHA256SUMS verification. Same provider/dependency root, not external replication."
+  },
+  "limits": "CPU only. No historical training reruns. Separate external learned-agent replication not planned in this bounded gate because paper grid aggregate is not an exact seed-level target; preserve any mismatch. External independent provider attestation unavailable unless demonstrated, report explicitly."
+}
