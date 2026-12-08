@@ -1,0 +1,18 @@
+# Local experiment outputs and external archive assets
+workspaces/
+archives/
+*.zip
+*.npz
+*.pt
+*.pth
+*.npy
+*.log
+**/logs/
+**/models/
+**/weights/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
