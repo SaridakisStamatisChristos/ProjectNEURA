@@ -214,10 +214,11 @@ def main():
     archive=pathlib.Path(sys.argv[2]); out=pathlib.Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=False)
     started=time.monotonic(); perfect,other=historical_codes(archive)
     seeds=config['seeds']; cases=[]
+    ordered_pairs=list(itertools.permutations(range(len(perfect)),2))
+    random.Random(5100).shuffle(ordered_pairs)
     for j,seed in enumerate(seeds):
         split=config['splits'][str(seed)];pool=split['pool'];test=split['test']
-        r=random.Random(seed+300000)
-        pair=r.sample(perfect,2)
+        pair=[perfect[k] for k in ordered_pairs[j]]
         learned_pair=[learned(seed+off,config['training']['episodes'],config['training']['exploration'],out) for off in (100000,200000)]
         families={'historical_selected_perfect':pair,'historical_unselected':other[2*j:2*j+2],
                   'fresh_reward_only':learned_pair,
