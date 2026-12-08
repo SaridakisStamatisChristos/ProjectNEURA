@@ -1,0 +1,41 @@
+{
+  "version": "1.3",
+  "campaign": "L bounded experiments executed; partial scientific qualification",
+  "parent_archive": "history/NEURA_Research_Package_v1.2.zip",
+  "parent_sha256": "90a85ee60eb7819742712f09226ae70f3079f419fa9782fbb0c0b02b9391b897",
+  "training_trajectories": 176,
+  "training_state_query_exposures": 12134400,
+  "alignment_trials": 4368,
+  "local_check_invocations": 14501,
+  "direct_math_checks": 31,
+  "evidence": [
+    "docs/REPORT.md",
+    "docs/PROTOCOL.md",
+    "docs/THEOREM.md",
+    "docs/QUALIFICATION.md",
+    "docs/LITERATURE.md",
+    "results/summary.json",
+    "results/verification.json",
+    "results/identifiability.json"
+  ],
+  "next_campaign": "M \u2014 Active grounding, adaptive interoperability and independent benchmark qualification",
+  "next_actions": [
+    "M0 verify all nested archives and manifests, freeze prior results, prospectively specify seeds and criteria.",
+    "M1 test active anchor selection under unknown correspondences; use theorem only as observer/control, not imposed agent vocabulary; compare random vs information-gain query and held-out alignment. Extend to non-bijective and non-positional languages, including newly trained unselected source and target pairs.",
+    "M2 investigate reward-only interactive repair: independent processes, sparse scalar rewards, explicitly matched directed and total bit budgets, exact expectation as oracle/control, multiple rounds with adaptive stop; test different private query tasks and splits.",
+    "M3 use graph predicates and set-based tasks with unseen relation types and variable sizes; separate inductive biases from learned semantics; compare invariant architecture, dense and sparse reward, equal compute.",
+    "M4 improve robustness with a matched rate-distortion curve and learned redundancy across discrete/quantized latent channels; hold compute constant or report it.",
+    "M5 acquire pinned published benchmark code on authorized network-enabled runtime (Li/Bowling, Ren or EGG), reproduce published settings, run independent external qualification and Aether Synthesis audit if attested disjoint dependency roots available."
+  ],
+  "unverified": [
+    "productive grammar or full language",
+    "novel ontology",
+    "autonomous unsupervised alignment",
+    "generalized graph reconstruction",
+    "robustness beyond tested six-bit configurations",
+    "published benchmark reproduction (DNS blocked)",
+    "external host and official Aether Synthesis audit",
+    "cross-platform qualification",
+    "scientific priority"
+  ]
+}
