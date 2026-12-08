@@ -1,0 +1,43 @@
+name: NEURA M2 isolated dialogue confirm
+on:
+  push:
+    branches: [research/campaign-m-t]
+    paths:
+      - '.github/workflows/neura-m2-confirm.yml'
+      - 'research/NEURA_M/m2_confirm_config.json'
+      - 'research/NEURA_M/m2_inference.py'
+permissions:
+  contents: read
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Pin numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/neura-venv"
+          "$RUNNER_TEMP/neura-venv/bin/python" -m pip install --only-binary=:all: numpy==2.3.5
+          "$RUNNER_TEMP/neura-venv/bin/python" -m pip freeze
+      - name: Execute isolated confirm and independent audit
+        run: |
+          "$RUNNER_TEMP/neura-venv/bin/python" research/NEURA_M/m2_dialogue.py research/NEURA_M/m2_confirm_config.json "$RUNNER_TEMP/neura-m2-confirm"
+          "$RUNNER_TEMP/neura-venv/bin/python" research/NEURA_M/verify_m2.py "$RUNNER_TEMP/neura-m2-confirm" research/NEURA_M/m2_confirm_config.json
+          "$RUNNER_TEMP/neura-venv/bin/python" research/NEURA_M/m2_inference.py research/NEURA_M/m2_confirm_config.json "$RUNNER_TEMP/neura-m2-confirm"
+          cd "$RUNNER_TEMP/neura-m2-confirm"
+          sha256sum *.json *.bin.gz *.npz > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - name: Preserve raw events, safe parameters and exact path tapes
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: neura-m2-confirm-evidence
+          path: ${{ runner.temp }}/neura-m2-confirm
+          retention-days: 90
+          if-no-files-found: warn
