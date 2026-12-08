@@ -34,17 +34,33 @@
       "gate_id": "M1",
       "predecessor_gate": "M0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": "research/NEURA_M/protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
-      "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Active paired grounding improves exact downstream reward at four anchors in the correctly specified finite positional family; generalization across arbitrary learned and engineered families not supported."
+      ],
+      "preregistration_ref": "research/NEURA_M/m1_pilot_config.json; research/NEURA_M/m1_confirm_config.json",
+      "source_commit": "eeb39e34269c24069cb0d086a14a775ea4656d5d",
+      "run_ids": [
+        48169445358,
+        48170308992
+      ],
+      "evidence": [
+        "research/NEURA_M/m1_pilot_evidence.json",
+        "research/NEURA_M/m1_confirm_evidence.json",
+        "research/NEURA_M/GREEDY_ANCHOR_THEOREM.md"
+      ],
+      "verification": [
+        "25 pilot + 110 confirmation cases; all declared seeds preserved; independent metric replay, group enumeration and training-event replay; 409600 new training events; 4579 finite certificate count comparisons; 48-pool counterexample; Holm corrected primary analysis"
+      ],
+      "failures": [
+        "Nonbijective, nonpositional and fresh reward-only primary improvements not supported; model misspecification and empty posterior retained."
+      ],
+      "limitations": [
+        "Historical selected cases share lineages; descriptive only. Historical unselected confirmation has 10 disjoint pairs, not 20; main fresh and engineered arms each use 20 seeds.",
+        "No independent external provider or proof assistant; raw artifacts expire in March 2027 unless packaged separately; code/seed manifests, case data and raw hashes committed."
+      ],
+      "next_action": "M2 strict isolated adaptive dialogue; preregister budget and heldout geometries."
     },
     {
       "gate_id": "M2",
