@@ -142,13 +142,13 @@
       "gate_id": "M4",
       "predecessor_gate": "M3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
-      "scientific_outcome": "INCONCLUSIVE",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Noise-aware training improves heldout attribute reconstruction accuracy versus clean-trained model under same noisy channel, >=5 pp after Holm correction across architectures."
       ],
       "preregistration_ref": "research/NEURA_M/m4_pilot_config.json; research/NEURA_M/m4_confirm_config.json",
-      "source_commit": "c8cacdcc63cf34e0acbbab041c2d86bbd59d1f2b",
+      "source_commit": "1450fc47cb742de3a0be934ecdfef93663a409ee",
       "run_ids": [
         48175617338,
         48176015802
@@ -157,18 +157,26 @@
         "research/NEURA_M/m4_pilot_evidence.json",
         "research/NEURA_M/m4_pilot_categorical_cases.json",
         "research/NEURA_M/m4_pilot_quantized_latent_cases.json",
-        "research/NEURA_M/m4_pilot_controls.json"
+        "research/NEURA_M/m4_pilot_controls.json",
+        "research/NEURA_M/m4_confirm_2bit_cases.json",
+        "research/NEURA_M/m4_confirm_4bit_cases.json",
+        "research/NEURA_M/m4_confirm_6bit_cases.json",
+        "research/NEURA_M/m4_confirm_8bit_cases.json",
+        "research/NEURA_M/m4_confirm_12bit_cases.json",
+        "research/NEURA_M/m4_confirm_controls.json",
+        "research/NEURA_M/m4_confirm_evidence.json"
       ],
       "verification": [
-        "Pilot 150 learned and 150 engineered controls; 1,152,000 training events, 3,281,280 frozen replay events, 1800 gradient checks, 260 analytic/exact control comparisons."
+        "Pilot 150 learned and 150 engineered controls; 1,152,000 training events, 3,281,280 frozen replay events, 1800 gradient checks, 260 analytic/exact control comparisons.",
+        "600 learned confirmation runs and 600 engineered controls; 4,608,000 training events, 13,125,120 frozen evaluation replays, 7200 gradient checks, 1040 analytic/exact control comparisons; all verification PASS."
       ],
       "failures": [
-        "Pilot matching noisy training mostly did not improve heldout accuracy; confirmation pending."
+        "Matching noise-aware training decreased rather than improved heldout mean attribute accuracy: categorical −2.9958 pp (Holm p=0.0000038147), quantized latent −0.9020 pp (Holm p=0.00165367)."
       ],
       "limitations": [
         "Fixed binary rate, model-assisted receiver supervision, unequal parameter/compute counts, 12-bit noisy Monte Carlo masks shared across states, engineered adaptive allocation assumes known channel noise and uniform prior."
       ],
-      "next_action": "Inspect confirmation workflow and retain all cases; independent verification and Holm-corrected primary inference before M4 closure."
+      "next_action": "M5 pinned external published benchmark; independent local replay; disclose external independence limits."
     },
     {
       "gate_id": "M5",
