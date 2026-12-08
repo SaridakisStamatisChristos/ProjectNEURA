@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+  "branch": "research/campaign-m-t",
+  "release_tag": "research-v1.3",
+  "archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
+  "historical_manifest_counts": [
+    90,
+    114,
+    108,
+    557
+  ],
+  "historical_curated_counts": [
+    53,
+    65,
+    38,
+    44
+  ],
+  "seed_policy": {
+    "pilot": [
+      5101,
+      5102,
+      5103,
+      5104,
+      5105
+    ],
+    "confirmatory": [
+      5201,
+      5202,
+      5203,
+      5204,
+      5205,
+      5206,
+      5207,
+      5208,
+      5209,
+      5210,
+      5211,
+      5212,
+      5213,
+      5214,
+      5215,
+      5216,
+      5217,
+      5218,
+      5219,
+      5220
+    ],
+    "reserved_replication": [
+      5301,
+      5302,
+      5303,
+      5304,
+      5305,
+      5306,
+      5307,
+      5308,
+      5309,
+      5310,
+      5311,
+      5312,
+      5313,
+      5314,
+      5315,
+      5316,
+      5317,
+      5318,
+      5319,
+      5320
+    ],
+    "reuse_across_arms": "paired; no seed exclusion"
+  },
+  "M1": {
+    "hypothesis": "Active source-side selection reduces paired grounding cost versus random",
+    "anchors": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      24
+    ],
+    "primary": "held-out target-message exact accuracy at 4 anchors and downstream task reward, paired code-pair/seed aggregate",
+    "arms": [
+      "random",
+      "diversity",
+      "information_gain",
+      "learned_adapter",
+      "constant",
+      "no_pair"
+    ],
+    "families": [
+      "historical_selected_perfect",
+      "unselected_independently_trained",
+      "nonbijective",
+      "nonpositional"
+    ],
+    "test_policy": "fixed holdout IDs disjoint from all acquisition candidates; freeze per-run split before test; historical oracle separate",
+    "decision": "5 percentage points and paired two-sided 95% interval excluding zero; pilot descriptive; exact finite result separate"
+  },
+  "M2": {
+    "hypothesis": "Strict isolated reward-only adaptive interaction improves downstream reward versus matched total-bit one-way",
+    "controls": [
+      "one_way",
+      "fixed_questions",
+      "random_questions",
+      "learned_questions",
+      "exact_expectation",
+      "no_channel"
+    ],
+    "test_policy": "two held-out geometries; freeze task-specific seeds and split before runs"
+  },
+  "M3": {
+    "hypothesis": "Structured curriculum improves transfer under stated architecture/reward conditions",
+    "test_policy": "canonical isomorphism-disjoint holdout; unseen size/relation; exact and balanced metrics distinct"
+  },
+  "M4": {
+    "budgets": [
+      2,
+      4,
+      6,
+      8,
+      12
+    ],
+    "channels": [
+      "categorical",
+      "quantized_latent"
+    ],
+    "noise": [
+      "clean",
+      "BSC",
+      "erasure"
+    ],
+    "controls": [
+      "fixed_engineered",
+      "adaptive_redundancy"
+    ]
+  },
+  "M5": {
+    "benchmark_candidates": [
+      "https://github.com/facebookresearch/EGG",
+      "https://github.com/FushanLi/Ease-of-teaching-and-language-structure"
+    ],
+    "external_independence": "unverified until attested disjoint roots"
+  },
+  "budget": {
+    "m0_ci_minutes": 8,
+    "training": "not authorized by M0 workflow; per-gate bounded configs before pilots"
+  },
+  "status": "Prospective initial defaults; gate-specific frozen configurations required before executing test arms."
+}
