@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "gate": "M4",
+  "phase": "confirmation",
+  "predecessor_required": "M3 VERIFIED",
+  "prospective_before_M4_execution": true,
+  "seeds": [
+    8201,
+    8202,
+    8203,
+    8204,
+    8205,
+    8206,
+    8207,
+    8208,
+    8209,
+    8210,
+    8211,
+    8212,
+    8213,
+    8214,
+    8215,
+    8216,
+    8217,
+    8218,
+    8219,
+    8220
+  ],
+  "budgets": [
+    2,
+    4,
+    6,
+    8,
+    12
+  ],
+  "architectures": [
+    "categorical",
+    "quantized_latent"
+  ],
+  "train_channels": [
+    "clean",
+    "bsc",
+    "erasure"
+  ],
+  "eval_channels": [
+    "clean",
+    "bsc",
+    "erasure"
+  ],
+  "noise_probability": 0.1,
+  "steps": 120,
+  "batch": 64,
+  "learning_rate": 0.012,
+  "decoder_hidden": 24,
+  "task": {
+    "states": "All triples of four-valued attributes, 64 source states, six source bits.",
+    "split": "Train where sum of attributes mod 4 != 0; holdout where sum mod 4 == 0 (48/16). No train access to test labels.",
+    "objective": "Exact reconstruction and per-attribute distortion, plus bit error."
+  },
+  "sender": {
+    "categorical": "Factorized one-hot state features to 2^B logits, sampled categorical symbol; transmit fixed B-bit index. Deterministic argmax at evaluation.",
+    "quantized_latent": "Same one-hot input to B continuous logits, independently Bernoulli-sampled binary quantization; transmit B bits. Hard threshold at evaluation.",
+    "update": "REINFORCE scalar pre-update decoder correct-label probability mean, minibatch mean baseline. No gradient through discrete wire."
+  },
+  "decoder": {
+    "architecture": "Shared MLP size 24, received bits encoded as +/-1; erased values 0; separate erasure flags as physical channel output. Predict three four-class attributes.",
+    "update": "Model-assisted cross entropy on training labels. Not strict reward-only."
+  },
+  "channel": {
+    "clean": "No flips or erasures.",
+    "bsc": "Independent bit flips with p=.1.",
+    "erasure": "Independent erasures with p=.1; receiver observes physical erasure location, not additional sender metadata.",
+    "allocation": "Fixed B transmitted bits all arms; learned noise-aware code allocation; no free real-valued signals.",
+    "evaluation": "All 2^B corruption masks exactly weighted for B<=8, including exact clean. For 12-bit noise, 512 independently generated masks per budget, channel and seed, shared across source states and compared arms; record raw masks. Use same eval masks for both learned arms and fixed controls."
+  },
+  "engineered": {
+    "fixed": "Systematic first min(6,B) source bits, interleaved high attribute bits then low bits; distribute B replicas cyclically over k retained bits. Majority decode, ties zero, erased replicas ignored; missing source bits default zero.",
+    "adaptive": "Choose k=1..min(6,B) maximizing analytically expected uniform-grid attribute accuracy at assumed channel probability, tie prefer larger k. No test-label fit. Fixed B bits, fixed allocation per condition; no claim of adaptive interactive retransmission.",
+    "oracles": "Independent analytic majority probability and exact mask audit at small B; held-out metrics separately."
+  },
+  "metrics": [
+    "exact accuracy",
+    "attribute distortion",
+    "bit error",
+    "transmitted bits",
+    "empirical/expected corruption rate",
+    "erasure count",
+    "deterministic message entropy",
+    "distinct codewords",
+    "mean pairwise Hamming distance",
+    "runtime",
+    "parameter count"
+  ],
+  "controls": [
+    "fixed engineered systematic repetition",
+    "analytically adaptive engineered redundancy",
+    "clean-trained model under noise",
+    "noise-trained model under matching and cross-noise",
+    "no-channel train-label modal baseline"
+  ],
+  "analysis": {
+    "primary": "Per architecture, seed-paired improvement in heldout attribute accuracy under matching noisy training (BSC-trained evaluated BSC; erasure-trained evaluated erasure) versus clean-trained under the identical noise; average equally across all five budgets and both noise channels. Two-sided sign-flip, Holm two architectures, effect >= .05 and paired bootstrap 95% lower bound >0.",
+    "secondary": "Clean and noisy rate-distortion per budget, exact state accuracy, quantized latent vs categorical, engineered fixed/adaptive redundancy and realized corruption rates; descriptive; report unequal parameter counts.",
+    "bootstrap_seed": 44801,
+    "bootstrap_draws": 10000,
+    "model_unchanged": true
+  },
+  "limitations": [
+    "Fixed binary quantization versus categorical codebook; categorical parameter count grows exponentially, report actual counts, not exact compute equivalence.",
+    "Engineered adaptive allocation depends on known channel model and uniform source prior; not discovered language.",
+    "Factorized inputs supplied; held-out interpolation/extrapolation bounded."
+  ]
+}
