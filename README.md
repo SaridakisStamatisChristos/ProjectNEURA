@@ -14,6 +14,8 @@ Campaigns A–L have been investigated in research packages v1.0–v1.3. Campaig
 
 This is the public repository bootstrap, not yet the complete archive migration. Large raw logs, trained weights and nested ZIP archives are deliberately excluded from Git history. See [migration instructions](docs/ARCHIVE_IMPORT.md) and [research roadmap](docs/ROADMAP.md).
 
+The original [Campaign L checkpoint](research/NEURA_L/checkpoint.json), [finite anchor-identifiability proof](research/NEURA_L/docs/THEOREM.md), and [enumeration implementation](research/NEURA_L/l_identifiability.py) are already committed byte-identically to their archival originals. The rest of the history is staged for import. Attach the canonical ZIP to a release tagged `research-v1.3` to trigger the bounded archive import workflow, which creates a review branch without merging.
+
 The historical research source and evidence must be imported from the verified v1.3 archive before starting new experiments. Original archive versions must remain immutable. No new experiments are claimed by this repository initialization.
 
 ## Research principles
