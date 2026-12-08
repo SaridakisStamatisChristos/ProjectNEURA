@@ -68,13 +68,13 @@
       "gate_id": "M2",
       "predecessor_gate": "M1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
-      "scientific_outcome": "INCONCLUSIVE",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Strict local reward-only adaptive learned questions improve heldout query accuracy over trained one-way baseline at equal 5-bit maximum; >=5pp effect, adjusted paired inference."
       ],
       "preregistration_ref": "research/NEURA_M/m2_pilot_config.json; research/NEURA_M/m2_confirm_config.json",
-      "source_commit": "60397107f188f9af5516d97ff9f40361cc5c1142",
+      "source_commit": "7f8a16d196525ca962a8e1da846cb4fbfd380c2e",
       "run_ids": [
         48172156249,
         48172859324
@@ -82,18 +82,23 @@
       "evidence": [
         "research/NEURA_M/m2_pilot_evidence.json",
         "research/NEURA_M/m2_pilot_modular_cases.json",
-        "research/NEURA_M/m2_pilot_pair_equality_cases.json"
+        "research/NEURA_M/m2_pilot_pair_equality_cases.json",
+        "research/NEURA_M/m2_confirm_evidence.json",
+        "research/NEURA_M/m2_confirm_modular_cases.json",
+        "research/NEURA_M/m2_confirm_pair_equality_cases.json"
       ],
       "verification": [
-        "Pilot 80 cases all passed, 1,612,800 sampled exposures, 230,400 exact exposures, 4,377,600 enumerated paths; independent wire replay, 140 peer-private interface rejections, 46,080 frozen eval replays, 100 first-gradient finite differences."
+        "Pilot 80 cases all passed, 1,612,800 sampled exposures, 230,400 exact exposures, 4,377,600 enumerated paths; independent wire replay, 140 peer-private interface rejections, 46,080 frozen eval replays, 100 first-gradient finite differences.",
+        "Confirmation 320 cases passed; 6,451,200 sampled exposures, 921,600 exact exposures, 17,510,400 exact paths; 184,320 frozen evaluation replays, 14,400 metric checks, 560 interface rejections, 400 numerical gradient checks."
       ],
       "failures": [
-        "Pilot independently learned questions did not outperform one-way on either geometry."
+        "Pilot independently learned questions did not outperform one-way on either geometry.",
+        "Primary modular effect -2.8125 pp, adjusted p=.162323; pair-equality +5 pp, adjusted p=.109627. Neither meets predeclared criterion. Direction-matched secondary +5.833 pp on pair equality, unadjusted descriptive only."
       ],
       "limitations": [
-        "20-seed confirmation submitted but not yet qualified. Same-host spawn isolation, not OS sandbox; centralized exact expectation and fixed query semantics not emergent language; actual realized bits vary."
+        "No external replication or OS sandbox claim. Raw artifacts expire March 2027 unless packaged separately."
       ],
-      "next_action": "Inspect confirmation workflow 48172859324 and actual log/artifact results before closing M2."
+      "next_action": "M3 graph/set predicate pilot; independently audit canonical identities and frozen evaluations."
     },
     {
       "gate_id": "M3",
