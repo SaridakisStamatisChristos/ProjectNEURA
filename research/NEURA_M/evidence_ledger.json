@@ -142,17 +142,33 @@
       "gate_id": "M4",
       "predecessor_gate": "M3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": "research/NEURA_M/protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
-      "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "execution_status": "PARTIAL",
+      "scientific_outcome": "INCONCLUSIVE",
+      "hypotheses": [
+        "Noise-aware training improves heldout attribute reconstruction accuracy versus clean-trained model under same noisy channel, >=5 pp after Holm correction across architectures."
+      ],
+      "preregistration_ref": "research/NEURA_M/m4_pilot_config.json; research/NEURA_M/m4_confirm_config.json",
+      "source_commit": "c8cacdcc63cf34e0acbbab041c2d86bbd59d1f2b",
+      "run_ids": [
+        48175617338,
+        48176015802
+      ],
+      "evidence": [
+        "research/NEURA_M/m4_pilot_evidence.json",
+        "research/NEURA_M/m4_pilot_categorical_cases.json",
+        "research/NEURA_M/m4_pilot_quantized_latent_cases.json",
+        "research/NEURA_M/m4_pilot_controls.json"
+      ],
+      "verification": [
+        "Pilot 150 learned and 150 engineered controls; 1,152,000 training events, 3,281,280 frozen replay events, 1800 gradient checks, 260 analytic/exact control comparisons."
+      ],
+      "failures": [
+        "Pilot matching noisy training mostly did not improve heldout accuracy; confirmation pending."
+      ],
+      "limitations": [
+        "Fixed binary rate, model-assisted receiver supervision, unequal parameter/compute counts, 12-bit noisy Monte Carlo masks shared across states, engineered adaptive allocation assumes known channel noise and uniform prior."
+      ],
+      "next_action": "Inspect confirmation workflow and retain all cases; independent verification and Holm-corrected primary inference before M4 closure."
     },
     {
       "gate_id": "M5",
