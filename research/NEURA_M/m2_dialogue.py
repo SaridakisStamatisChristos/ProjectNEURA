@@ -84,7 +84,10 @@ class Actor:
         ids=np.arange(self.n)
         if self.role=='alpha':
             if cmd=='oneway':
-                check(not payload and self.arm in {'one_way32','direction_dummy4'},'oneway schema')
+                check(self.arm in {'one_way32','direction_dummy4'},'oneway schema')
+                if self.arm=='direction_dummy4':
+                    check(set(payload)=={'dummy'} and np.all(ints(payload['dummy'],self.n,0,7)==0),'fixed reverse dummy schema')
+                else:check(not payload,'oneway payload')
                 return self.act('send',np.zeros(self.n,dtype=int),self.x,ids).tolist()
             if cmd=='first':
                 check(set(payload)=={'qtoken'} and self.arm in ADAPTIVE,'first schema')
@@ -100,6 +103,8 @@ class Actor:
                 a[use]=self.act('a2',2*self.tokens[use]+self.a1[use],self.x[use],use)
                 return a.tolist()
         else:
+            if cmd=='dummy':
+                check(not payload and self.arm=='direction_dummy4','dummy schema');return [0]*self.n
             if cmd=='question':
                 check(not payload and self.arm in ADAPTIVE,'question schema')
                 if self.arm=='fixed_questions':self.tokens=self.q.copy()
@@ -176,7 +181,10 @@ def interact(alpha,beta,arm,x,q,train,intervention='normal'):
         if intervention=='constant_forward_answer':r2=np.where(a2<0,-1,0)
         y=np.array(beta.call('final',a2=r2.tolist()));forward=(qt!=3).astype(int)+(cont==1);reverse=2+(qt!=3).astype(int)
     elif arm in {'one_way32','direction_dummy4'}:
-        a1=np.array(alpha.call('oneway'));r1=a1.copy()
+        if arm=='direction_dummy4':
+            qt=np.array(beta.call('dummy'));rq=qt.copy();a1=np.array(alpha.call('oneway',dummy=rq.tolist()))
+        else:a1=np.array(alpha.call('oneway'))
+        r1=a1.copy()
         if intervention=='constant_forward_answer':r1[:]=0
         y=np.array(beta.call('decode',message=r1.tolist()));forward[:]=5 if arm=='one_way32' else 2
         if arm=='direction_dummy4':reverse[:]=3;qt[:]=0;rq[:]=0
@@ -191,7 +199,7 @@ def interact(alpha,beta,arm,x,q,train,intervention='normal'):
 def exact_train(alpha,beta,x,q,steps,out):
     """Centralized exact marginalization; target used only in joint model objective."""
     a=alpha.p;b=beta.p;f=FEATURES[x];n=len(x);one=ones(n);target=STATES[x,q]
-    path_tape=[];correct_tape=[];curves=[]
+    path_tape=[];correct_tape=[];curves=[];initial={f'initial_{role}_{k}':v.w.copy() for role,pol in [('alpha',a),('beta',b)] for k,v in pol.items()};first_grad={}
     for step in range(steps):
         ga={k:np.zeros_like(p.w) for k,p in a.items()};gb={k:np.zeros_like(p.w) for k,p in b.items()}
         pq=b['question'].probs(q,one);masses=[];pcorrect=[];total=np.zeros(n)
@@ -219,9 +227,10 @@ def exact_train(alpha,beta,x,q,steps,out):
         check(mass.shape==(n,19) and np.allclose(mass.sum(1),1,atol=1e-12),'exact path mass')
         check(np.allclose((mass*correct).sum(1),total),'exact expectation')
         path_tape.append(mass);correct_tape.append(correct);curves.append(float(total.mean()))
+        if step==0:first_grad={**{f'grad_alpha_{k}':v.copy() for k,v in ga.items()},**{f'grad_beta_{k}':v.copy() for k,v in gb.items()}}
         for k in a:a[k].step(ga[k])
         for k in b:b[k].step(gb[k])
-    np.savez_compressed(out,mass=np.stack(path_tape),correct=np.stack(correct_tape),expected=np.array(curves),x=x,q=q)
+    np.savez_compressed(out,mass=np.stack(path_tape),correct=np.stack(correct_tape),expected=np.array(curves),x=x,q=q,**initial,**first_grad)
     return curves
 
 def metrics(events,split):
