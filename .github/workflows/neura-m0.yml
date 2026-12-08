@@ -1,0 +1,30 @@
+name: NEURA M0 historical integrity
+on:
+  push:
+    branches: [research/campaign-m-t]
+    paths:
+      - '.github/workflows/neura-m0.yml'
+      - 'research/NEURA_M/protocol.json'
+      - 'research/NEURA_M/verify_m0.py'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch canonical original archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download research-v1.3 --repo "$GITHUB_REPOSITORY" --pattern 'NEURA_Research_Package_v1.3.zip' --dir "$RUNNER_TEMP"
+      - name: Independently verify historical archive and committed curated bytes
+        run: |
+          git merge-base --is-ancestor 2b265d51c190f25ff24670db028955bb0b0115d9 HEAD
+          git diff --exit-code 2b265d51c190f25ff24670db028955bb0b0115d9 HEAD -- research/NEURA_v1.0 research/NEURA_J research/NEURA_K research/NEURA_L research/ARCHIVE_INDEX.json tools/import_archive.py
+          python3 research/NEURA_M/verify_m0.py "$RUNNER_TEMP/NEURA_Research_Package_v1.3.zip"
+          python3 -m compileall -q research
