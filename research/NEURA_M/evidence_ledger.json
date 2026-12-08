@@ -104,17 +104,32 @@
       "gate_id": "M3",
       "predecessor_gate": "M2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": "research/NEURA_M/protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
-      "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "execution_status": "PARTIAL",
+      "scientific_outcome": "INCONCLUSIVE",
+      "hypotheses": [
+        "Curriculum improves seed-paired exact four-predicate accuracy over uniform training across held-out splits by at least 5 pp, corrected across two domains."
+      ],
+      "preregistration_ref": "research/NEURA_M/m3_pilot_config.json; research/NEURA_M/m3_confirm_config.json",
+      "source_commit": "1ba42f5692405417967d21c268f074c599c8bd10",
+      "run_ids": [
+        48174157939,
+        48174505232
+      ],
+      "evidence": [
+        "research/NEURA_M/m3_pilot_evidence.json",
+        "research/NEURA_M/m3_pilot_graph_cases.json",
+        "research/NEURA_M/m3_pilot_set_cases.json"
+      ],
+      "verification": [
+        "80 cases; 1434 canonical independently verified graph/set records; 1,843,200 training feature events, 114,720 frozen replay events, 1400 metric groups, 1200 numerical gradient checks."
+      ],
+      "failures": [
+        "Pilot curriculum generally degraded graph size/relation transfer; confirmatory inference pending."
+      ],
+      "limitations": [
+        "Fixed graph/set predicate semantics and engineered features; centralized exact expectation; no graph reconstruction or concept invention. Directed relation-family shift, not novel predicate meanings. Same-host reference, fixed data distribution."
+      ],
+      "next_action": "Inspect confirmation workflow and retain all cases; independent verification and Holm-corrected primary inference before M3 closure."
     },
     {
       "gate_id": "M4",
