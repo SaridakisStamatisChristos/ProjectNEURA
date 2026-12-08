@@ -182,17 +182,37 @@
       "gate_id": "M5",
       "predecessor_gate": "M4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": "research/NEURA_M/protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
-      "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Published Table 4 metrics match pinned upstream implementation and independent reference under predeclared all-symbol convention."
+      ],
+      "preregistration_ref": "research/NEURA_M/m5_protocol.json",
+      "source_commit": "b6c21792882892c93474d68b24ad47f3feed4fe8",
+      "run_ids": [
+        48177212017,
+        48177574819
+      ],
+      "evidence": [
+        "research/NEURA_M/m5_protocol.json",
+        "research/NEURA_M/m5_primary_evidence.json",
+        "research/NEURA_M/m5_replay_evidence.json",
+        "research/NEURA_M/m5_zero_evidence.json"
+      ],
+      "verification": [
+        "Pinned EGG v1.0 commit ed1f587d1ed0ef2c3a1d771ccd63027376dc9b2c acquired, MIT license and upstream unpinned requirements archived; Python 3.11.18/Torch 2.5.1 CPU/NumPy 1.26.4/SciPy 1.12.0/editdistance 0.8.1.",
+        "All 9 upstream vs independent numerical metrics match under all-symbol convention; 8/9 rounded published values match; exploratory zero-exclusion diagnostic matches all three published BOSDIS values, accounting for discrepancy.",
+        "Fresh same-provider runner redownloaded original M1/M3/M4 confirmation artifacts, checked every SHA256SUMS entry and passed all three reference verifiers without training."
+      ],
+      "failures": [
+        "Primary preregistered comparison MISMATCH: Lang2 BOSDIS all symbols 0.1006954 vs published 0.13; primary job exit 2 intentionally preserved. Follow-up omission of symbol zero gives 0.13426055; post-hoc convention sensitivity is not a new preregistered confirmation."
+      ],
+      "limitations": [
+        "Qualification is of execution and narrow handcrafted published metric fixture, not learned-agent replication. Primary comparison not supported; bounded zero-exclusion explanation supported as exploratory. No exact paper-era environment or independent full training reproduction.",
+        "External independence attempt limited by lack of independently attested provider/runtime dependency roots. GitHub runner and independent reference implementations are not independent scientific teams. No Aether Synthesis external independence or formal proof-assistant claim.",
+        "Raw CI artifacts expire March 2027 unless independently archived; no release publication authorized."
+      ],
+      "next_action": "N0 typed expression semantics, independent evaluator, canonical disjoint systematic composition/depth holdouts. Preserve M evidence and frozen branch ancestry before further gates."
     },
     {
       "gate_id": "N0",
