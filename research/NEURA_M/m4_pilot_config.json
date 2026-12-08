@@ -56,7 +56,7 @@
     "bsc": "Independent bit flips with p=.1.",
     "erasure": "Independent erasures with p=.1; receiver observes physical erasure location, not additional sender metadata.",
     "allocation": "Fixed B transmitted bits all arms; learned noise-aware code allocation; no free real-valued signals.",
-    "evaluation": "All 2^B corruption masks exactly weighted for B<=8, including exact clean. For 12-bit noise, 512 common independent masks per state and seed; record raw masks. Use same eval masks for both learned arms and fixed controls."
+    "evaluation": "All 2^B corruption masks exactly weighted for B<=8, including exact clean. For 12-bit noise, 512 independently generated masks per budget, channel and seed, shared across source states and compared arms; record raw masks. Use same eval masks for both learned arms and fixed controls."
   },
   "engineered": {
     "fixed": "Systematic first min(6,B) source bits, interleaved high attribute bits then low bits; distribute B replicas cyclically over k retained bits. Majority decode, ties zero, erased replicas ignored; missing source bits default zero.",
