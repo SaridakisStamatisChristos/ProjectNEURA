@@ -48,7 +48,8 @@
       "evidence": [
         "research/NEURA_M/m1_pilot_evidence.json",
         "research/NEURA_M/m1_confirm_evidence.json",
-        "research/NEURA_M/GREEDY_ANCHOR_THEOREM.md"
+        "research/NEURA_M/GREEDY_ANCHOR_THEOREM.md",
+        "research/NEURA_M/M1_PRIOR_ART.md"
       ],
       "verification": [
         "25 pilot + 110 confirmation cases; all declared seeds preserved; independent metric replay, group enumeration and training-event replay; 409600 new training events; 4579 finite certificate count comparisons; 48-pool counterexample; Holm corrected primary analysis"
@@ -58,7 +59,8 @@
       ],
       "limitations": [
         "Historical selected cases share lineages; descriptive only. Historical unselected confirmation has 10 disjoint pairs, not 20; main fresh and engineered arms each use 20 seeds.",
-        "No independent external provider or proof assistant; raw artifacts expire in March 2027 unless packaged separately; code/seed manifests, case data and raw hashes committed."
+        "No independent external provider or proof assistant; raw artifacts expire in March 2027 unless packaged separately; code/seed manifests, case data and raw hashes committed.",
+        "Established maximum-orbit greedy base selection is prior art; exact 49-state threshold priority unresolved."
       ],
       "next_action": "M2 strict isolated adaptive dialogue; preregister budget and heldout geometries."
     },
@@ -66,17 +68,32 @@
       "gate_id": "M2",
       "predecessor_gate": "M1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": "research/NEURA_M/protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
-      "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "execution_status": "PARTIAL",
+      "scientific_outcome": "INCONCLUSIVE",
+      "hypotheses": [
+        "Strict local reward-only adaptive learned questions improve heldout query accuracy over trained one-way baseline at equal 5-bit maximum; >=5pp effect, adjusted paired inference."
+      ],
+      "preregistration_ref": "research/NEURA_M/m2_pilot_config.json; research/NEURA_M/m2_confirm_config.json",
+      "source_commit": "60397107f188f9af5516d97ff9f40361cc5c1142",
+      "run_ids": [
+        48172156249,
+        48172859324
+      ],
+      "evidence": [
+        "research/NEURA_M/m2_pilot_evidence.json",
+        "research/NEURA_M/m2_pilot_modular_cases.json",
+        "research/NEURA_M/m2_pilot_pair_equality_cases.json"
+      ],
+      "verification": [
+        "Pilot 80 cases all passed, 1,612,800 sampled exposures, 230,400 exact exposures, 4,377,600 enumerated paths; independent wire replay, 140 peer-private interface rejections, 46,080 frozen eval replays, 100 first-gradient finite differences."
+      ],
+      "failures": [
+        "Pilot independently learned questions did not outperform one-way on either geometry."
+      ],
+      "limitations": [
+        "20-seed confirmation submitted but not yet qualified. Same-host spawn isolation, not OS sandbox; centralized exact expectation and fixed query semantics not emergent language; actual realized bits vary."
+      ],
+      "next_action": "Inspect confirmation workflow 48172859324 and actual log/artifact results before closing M2."
     },
     {
       "gate_id": "M3",
