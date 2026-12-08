@@ -1,0 +1,919 @@
+{
+  "summary": {
+    "gate": "M4",
+    "phase": "confirmation",
+    "cases": 600,
+    "engineered_control_cases": 600,
+    "no_channel_trainmode": {
+      "train": {
+        "exact_accuracy": 0.020833333333333332,
+        "attribute_distortion": 0.75,
+        "bit_error": 0.5,
+        "corruption_rate": 0,
+        "transmitted_bits": 0,
+        "erasure_rate": 0
+      },
+      "test": {
+        "exact_accuracy": 0,
+        "attribute_distortion": 0.75,
+        "bit_error": 0.49999999999999994,
+        "corruption_rate": 0,
+        "transmitted_bits": 0,
+        "erasure_rate": 0
+      },
+      "full": {
+        "exact_accuracy": 0.015625,
+        "attribute_distortion": 0.75,
+        "bit_error": 0.49999999999999994,
+        "corruption_rate": 0,
+        "transmitted_bits": 0,
+        "erasure_rate": 0
+      }
+    },
+    "exposures": 4608000,
+    "config_sha256": "916a812ec149b3a78c1f9d737ed89079faa04315ba971f3bafcfa7f796d9838d",
+    "source_sha256": "efb0687c475f6b14be9859570794e43639b7ef20b7bd2cd05c975aba84612c38",
+    "cases_sha256": "c76d0d929620776de1398e9c5a3079b47c89dfbc889beef8a98b35d8bbd36576",
+    "controls_sha256": "ab0325b6bd8aeee49cae782ffea64f11ddbc3f1f1cf5a33c025c4cec2cf7a8b4",
+    "commit": "1450fc47cb742de3a0be934ecdfef93663a409ee",
+    "duration_seconds": 47.669436911000005,
+    "training_columns": [
+      "state",
+      "sent_index",
+      "mask_index",
+      "received_index",
+      "pred_a",
+      "pred_b",
+      "pred_c",
+      "p_correct_a",
+      "p_correct_b",
+      "p_correct_c"
+    ],
+    "limitations": [
+      "Model-assisted decoder supervision; not strict reward-only.",
+      "Categorical and quantized latent parameter counts not matched; identical cases and wire budget.",
+      "For 12-bit noisy evaluation common 512 masks across states and arms, Monte Carlo estimate.",
+      "Adaptive engineered allocation uses assumed known noise and uniform prior, no test label fit.",
+      "No interactive retransmission or universal robustness claim."
+    ]
+  },
+  "audit": {
+    "result": "PASS",
+    "cases": 600,
+    "engineered_control_cases": 600,
+    "training_events_audited": 4608000,
+    "frozen_eval_replays": 13125120,
+    "finite_difference_checks": 7200,
+    "max_gradient_error": 3.741733832496319e-11,
+    "analytic_vs_exact_control_checks": 1040,
+    "common_mask_plans": 300,
+    "scope": "independent reference code; same runner; local gradient and frozen replay, not independent full optimizer trajectory"
+  },
+  "inference": {
+    "primary_supported_any": false,
+    "result": {
+      "categorical": {
+        "paired_seed_differences": [
+          -0.014795683979166651,
+          -0.05074526931250001,
+          -0.015058290822916676,
+          -0.02835752355208332,
+          -0.06789079619791669,
+          -0.024429421729166678,
+          -0.021452446093749966,
+          -0.03952324507291668,
+          -0.012310153864583284,
+          -0.05400957243750002,
+          -0.001366683895833365,
+          -0.012186758104166685,
+          -0.007016155072916685,
+          -0.04825522448958336,
+          -0.05995946775000001,
+          -0.05532860515625,
+          -0.017403720031249993,
+          -0.0263814784791667,
+          -0.026194335708333315,
+          -0.016500531895833326
+        ],
+        "n": 20,
+        "effect": -0.02995826818229167,
+        "ci95": [
+          -0.03865011297694011,
+          -0.021987625770000015
+        ],
+        "p_exact_signflip": 0.0000019073486328125,
+        "p_holm": 0.000003814697265625,
+        "supported": false
+      },
+      "quantized_latent": {
+        "paired_seed_differences": [
+          0.00033592151041665906,
+          -0.010314944999999997,
+          -0.004156186822916663,
+          -0.013288075781249997,
+          -0.005038173937499968,
+          0.015050638510416691,
+          -0.026719439197916684,
+          -0.00825255041666666,
+          0.000696726385416635,
+          -0.011456492208333313,
+          0.005617900020833311,
+          -0.024344828739583324,
+          -0.01039211215625,
+          0.0020315533333333468,
+          -0.005858688385416655,
+          -0.019185370947916634,
+          -0.01427031047916667,
+          -0.018467148635416653,
+          -0.007149972322916665,
+          -0.025230735979166696
+        ],
+        "n": 20,
+        "effect": -0.009019614562499997,
+        "ci95": [
+          -0.0136091204497526,
+          -0.004407148699088537
+        ],
+        "p_exact_signflip": 0.0016536712646484375,
+        "p_holm": 0.0016536712646484375,
+        "supported": false
+      }
+    },
+    "rate_distortion": {
+      "categorical": {
+        "2": {
+          "clean/clean": {
+            "exact_accuracy": 0.046875,
+            "attribute_distortion": 0.54375,
+            "bit_error": 0.3567708333333333,
+            "corruption_rate": 0,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.03796875000000001,
+            "attribute_distortion": 0.5908333333333333,
+            "bit_error": 0.3895416666666667,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.04603125,
+            "attribute_distortion": 0.5648437500000001,
+            "bit_error": 0.37128125000000006,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0.10000000000000002
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.04375,
+            "attribute_distortion": 0.5885416666666667,
+            "bit_error": 0.38697916666666665,
+            "corruption_rate": 0,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.03684375000000001,
+            "attribute_distortion": 0.6237499999999999,
+            "bit_error": 0.41174999999999995,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.04215625,
+            "attribute_distortion": 0.6001875,
+            "bit_error": 0.3950000000000001,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0.10000000000000002
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.05625,
+            "attribute_distortion": 0.5645833333333333,
+            "bit_error": 0.3692708333333333,
+            "corruption_rate": 0,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.04584375,
+            "attribute_distortion": 0.6049999999999999,
+            "bit_error": 0.3975416666666667,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.05287499999999999,
+            "attribute_distortion": 0.58153125,
+            "bit_error": 0.38107812500000005,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0.10000000000000002
+          }
+        },
+        "4": {
+          "clean/clean": {
+            "exact_accuracy": 0.0875,
+            "attribute_distortion": 0.4854166666666667,
+            "bit_error": 0.32499999999999996,
+            "corruption_rate": 0,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.06809906249999999,
+            "attribute_distortion": 0.5462600000000001,
+            "bit_error": 0.36562375,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.075784375,
+            "attribute_distortion": 0.5026275,
+            "bit_error": 0.33656515625,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0.10000000000000002
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.0625,
+            "attribute_distortion": 0.5447916666666667,
+            "bit_error": 0.35937499999999994,
+            "corruption_rate": 0,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.052245,
+            "attribute_distortion": 0.5834425,
+            "bit_error": 0.38606875000000007,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.059356874999999996,
+            "attribute_distortion": 0.5564296875,
+            "bit_error": 0.36790484375,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0.10000000000000002
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.084375,
+            "attribute_distortion": 0.4979166666666667,
+            "bit_error": 0.33333333333333337,
+            "corruption_rate": 0,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.066931875,
+            "attribute_distortion": 0.5552258333333333,
+            "bit_error": 0.37081166666666665,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.07588500000000001,
+            "attribute_distortion": 0.5139159374999999,
+            "bit_error": 0.34438531249999993,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0.10000000000000002
+          }
+        },
+        "6": {
+          "clean/clean": {
+            "exact_accuracy": 0.08125,
+            "attribute_distortion": 0.4916666666666667,
+            "bit_error": 0.3255208333333333,
+            "corruption_rate": 0,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.06324353437500001,
+            "attribute_distortion": 0.5475612916666666,
+            "bit_error": 0.3620404875,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.07095385312500001,
+            "attribute_distortion": 0.5129833406250001,
+            "bit_error": 0.33877431874999997,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0.10000000000000002
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.03125,
+            "attribute_distortion": 0.5614583333333332,
+            "bit_error": 0.37500000000000006,
+            "corruption_rate": 0,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.03147485625000001,
+            "attribute_distortion": 0.5987079583333332,
+            "bit_error": 0.39868855000000003,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.03621881250000002,
+            "attribute_distortion": 0.579166003125,
+            "bit_error": 0.3859473875,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0.10000000000000002
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.06875,
+            "attribute_distortion": 0.5302083333333334,
+            "bit_error": 0.3447916666666666,
+            "corruption_rate": 0,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.054850921875000014,
+            "attribute_distortion": 0.5707647083333335,
+            "bit_error": 0.37408290833333335,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.06234816562500001,
+            "attribute_distortion": 0.542730646875,
+            "bit_error": 0.35420532031250007,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0.10000000000000002
+          }
+        },
+        "8": {
+          "clean/clean": {
+            "exact_accuracy": 0.08125,
+            "attribute_distortion": 0.5645833333333334,
+            "bit_error": 0.3729166666666666,
+            "corruption_rate": 0,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.05656531612500001,
+            "attribute_distortion": 0.6059125848333333,
+            "bit_error": 0.4007458688333334,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.0649643983125,
+            "attribute_distortion": 0.5909364416249999,
+            "bit_error": 0.39061210114062506,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0.10000000000000002
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.040625,
+            "attribute_distortion": 0.6500000000000001,
+            "bit_error": 0.4359375,
+            "corruption_rate": 0,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.03167307403125001,
+            "attribute_distortion": 0.6706744739166666,
+            "bit_error": 0.44933155504166666,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.03362622565625001,
+            "attribute_distortion": 0.6632930900624999,
+            "bit_error": 0.44424628512500003,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0.10000000000000002
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.040625,
+            "attribute_distortion": 0.6145833333333333,
+            "bit_error": 0.4109375,
+            "corruption_rate": 0,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.036497407781250005,
+            "attribute_distortion": 0.6458176668333333,
+            "bit_error": 0.43131752854166666,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.04136423190625001,
+            "attribute_distortion": 0.6305772197812499,
+            "bit_error": 0.42209436120312505,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0.10000000000000002
+          }
+        },
+        "12": {
+          "clean/clean": {
+            "exact_accuracy": 0.025,
+            "attribute_distortion": 0.7093749999999999,
+            "bit_error": 0.465625,
+            "corruption_rate": 0,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.01947021484375,
+            "attribute_distortion": 0.724609375,
+            "bit_error": 0.4772755940755208,
+            "corruption_rate": 0.10027669270833332,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.018731689453125,
+            "attribute_distortion": 0.722515869140625,
+            "bit_error": 0.4756113688151042,
+            "corruption_rate": 0.09969075520833333,
+            "transmitted_bits": 12,
+            "erasure_rate": 0.09969075520833333
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.015625,
+            "attribute_distortion": 0.7364583333333334,
+            "bit_error": 0.496875,
+            "corruption_rate": 0,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.01630859375,
+            "attribute_distortion": 0.7360392252604168,
+            "bit_error": 0.4939717610677084,
+            "corruption_rate": 0.10027669270833332,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.01748046875,
+            "attribute_distortion": 0.7335591634114584,
+            "bit_error": 0.4924916585286458,
+            "corruption_rate": 0.09969075520833333,
+            "transmitted_bits": 12,
+            "erasure_rate": 0.09969075520833333
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.028125,
+            "attribute_distortion": 0.721875,
+            "bit_error": 0.4947916666666667,
+            "corruption_rate": 0,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.02115478515625,
+            "attribute_distortion": 0.7323201497395833,
+            "bit_error": 0.4952219645182292,
+            "corruption_rate": 0.10027669270833332,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.023529052734375,
+            "attribute_distortion": 0.7272969563802084,
+            "bit_error": 0.4936503092447917,
+            "corruption_rate": 0.09969075520833333,
+            "transmitted_bits": 12,
+            "erasure_rate": 0.09969075520833333
+          }
+        }
+      },
+      "quantized_latent": {
+        "2": {
+          "clean/clean": {
+            "exact_accuracy": 0.053125,
+            "attribute_distortion": 0.5218750000000001,
+            "bit_error": 0.3546875,
+            "corruption_rate": 0,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.04331250000000001,
+            "attribute_distortion": 0.5734166666666667,
+            "bit_error": 0.38775,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.05059375000000001,
+            "attribute_distortion": 0.5440312499999999,
+            "bit_error": 0.3685625,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0.10000000000000002
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.065625,
+            "attribute_distortion": 0.5250000000000001,
+            "bit_error": 0.35572916666666665,
+            "corruption_rate": 0,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.053718749999999996,
+            "attribute_distortion": 0.5754166666666667,
+            "bit_error": 0.38825,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.05865625,
+            "attribute_distortion": 0.5459999999999999,
+            "bit_error": 0.36931250000000004,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0.10000000000000002
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.0625,
+            "attribute_distortion": 0.5197916666666667,
+            "bit_error": 0.3484375,
+            "corruption_rate": 0,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.05090625000000001,
+            "attribute_distortion": 0.5721666666666666,
+            "bit_error": 0.3837083333333333,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.05781249999999999,
+            "attribute_distortion": 0.5417812499999999,
+            "bit_error": 0.36350000000000005,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 2,
+            "erasure_rate": 0.10000000000000002
+          }
+        },
+        "4": {
+          "clean/clean": {
+            "exact_accuracy": 0.14375,
+            "attribute_distortion": 0.4125,
+            "bit_error": 0.26822916666666663,
+            "corruption_rate": 0,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.10081968749999999,
+            "attribute_distortion": 0.4897191666666667,
+            "bit_error": 0.3213370833333334,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.12512062499999999,
+            "attribute_distortion": 0.43688531249999996,
+            "bit_error": 0.28506968749999995,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0.10000000000000002
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.153125,
+            "attribute_distortion": 0.4020833333333334,
+            "bit_error": 0.2640625,
+            "corruption_rate": 0,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.10924875,
+            "attribute_distortion": 0.4845133333333333,
+            "bit_error": 0.3201225,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.1287515625,
+            "attribute_distortion": 0.43126031249999996,
+            "bit_error": 0.28449453125,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0.10000000000000002
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.1375,
+            "attribute_distortion": 0.425,
+            "bit_error": 0.2807291666666667,
+            "corruption_rate": 0,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.09750374999999999,
+            "attribute_distortion": 0.4975741666666666,
+            "bit_error": 0.32958458333333335,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.12080093750000001,
+            "attribute_distortion": 0.44284406249999997,
+            "bit_error": 0.29350109375000005,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 4,
+            "erasure_rate": 0.10000000000000002
+          }
+        },
+        "6": {
+          "clean/clean": {
+            "exact_accuracy": 0.26875,
+            "attribute_distortion": 0.3166666666666667,
+            "bit_error": 0.209375,
+            "corruption_rate": 0,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.16823750625000003,
+            "attribute_distortion": 0.42069141666666654,
+            "bit_error": 0.28063889583333335,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.22499905937500006,
+            "attribute_distortion": 0.35165812499999993,
+            "bit_error": 0.23439075781250002,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0.10000000000000002
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.25,
+            "attribute_distortion": 0.3375,
+            "bit_error": 0.2255208333333333,
+            "corruption_rate": 0,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.16068096562500003,
+            "attribute_distortion": 0.4329909833333333,
+            "bit_error": 0.28719046666666664,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.20739652187500007,
+            "attribute_distortion": 0.36958574062499994,
+            "bit_error": 0.24533361875,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0.10000000000000002
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.24375,
+            "attribute_distortion": 0.33229166666666676,
+            "bit_error": 0.22395833333333331,
+            "corruption_rate": 0,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.15719771250000003,
+            "attribute_distortion": 0.42591165833333333,
+            "bit_error": 0.2849514666666667,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.20660907500000003,
+            "attribute_distortion": 0.3600431249999999,
+            "bit_error": 0.24133039531249997,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 6,
+            "erasure_rate": 0.10000000000000002
+          }
+        },
+        "8": {
+          "clean/clean": {
+            "exact_accuracy": 0.340625,
+            "attribute_distortion": 0.2697916666666667,
+            "bit_error": 0.18333333333333335,
+            "corruption_rate": 0,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.22079706215625006,
+            "attribute_distortion": 0.3746753317499999,
+            "bit_error": 0.25256844462500005,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.29342807537500004,
+            "attribute_distortion": 0.2991293826562499,
+            "bit_error": 0.20326853182812502,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0.10000000000000002
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.296875,
+            "attribute_distortion": 0.30208333333333337,
+            "bit_error": 0.2208333333333333,
+            "corruption_rate": 0,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.19631505262500007,
+            "attribute_distortion": 0.39388735974999994,
+            "bit_error": 0.2755184661666667,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.2622370425625,
+            "attribute_distortion": 0.32724070621875,
+            "bit_error": 0.23375700471875,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0.10000000000000002
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.290625,
+            "attribute_distortion": 0.29999999999999993,
+            "bit_error": 0.21197916666666666,
+            "corruption_rate": 0,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.19097979778125007,
+            "attribute_distortion": 0.39371385249999996,
+            "bit_error": 0.2713628869583334,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.25480661693750006,
+            "attribute_distortion": 0.32525251434374997,
+            "bit_error": 0.2278305430625,
+            "corruption_rate": 0.10000000000000002,
+            "transmitted_bits": 8,
+            "erasure_rate": 0.10000000000000002
+          }
+        },
+        "12": {
+          "clean/clean": {
+            "exact_accuracy": 0.496875,
+            "attribute_distortion": 0.18854166666666675,
+            "bit_error": 0.12604166666666666,
+            "corruption_rate": 0,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "clean/bsc": {
+            "exact_accuracy": 0.309881591796875,
+            "attribute_distortion": 0.30229492187500007,
+            "bit_error": 0.19951477050781247,
+            "corruption_rate": 0.10027669270833332,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "clean/erasure": {
+            "exact_accuracy": 0.42835693359375,
+            "attribute_distortion": 0.22202148437500008,
+            "bit_error": 0.14686075846354169,
+            "corruption_rate": 0.09969075520833333,
+            "transmitted_bits": 12,
+            "erasure_rate": 0.09969075520833333
+          },
+          "bsc/clean": {
+            "exact_accuracy": 0.446875,
+            "attribute_distortion": 0.2260416666666667,
+            "bit_error": 0.14791666666666664,
+            "corruption_rate": 0,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "bsc/bsc": {
+            "exact_accuracy": 0.28515625,
+            "attribute_distortion": 0.3230448404947917,
+            "bit_error": 0.21261698404947915,
+            "corruption_rate": 0.10027669270833332,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "bsc/erasure": {
+            "exact_accuracy": 0.38922119140625,
+            "attribute_distortion": 0.2508504231770834,
+            "bit_error": 0.16478474934895834,
+            "corruption_rate": 0.09969075520833333,
+            "transmitted_bits": 12,
+            "erasure_rate": 0.09969075520833333
+          },
+          "erasure/clean": {
+            "exact_accuracy": 0.4625,
+            "attribute_distortion": 0.2010416666666667,
+            "bit_error": 0.13281249999999997,
+            "corruption_rate": 0,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "erasure/bsc": {
+            "exact_accuracy": 0.295416259765625,
+            "attribute_distortion": 0.30746053059895834,
+            "bit_error": 0.2043365478515625,
+            "corruption_rate": 0.10027669270833332,
+            "transmitted_bits": 12,
+            "erasure_rate": 0
+          },
+          "erasure/erasure": {
+            "exact_accuracy": 0.41602783203125,
+            "attribute_distortion": 0.22494506835937506,
+            "bit_error": 0.1495849609375,
+            "corruption_rate": 0.09969075520833333,
+            "transmitted_bits": 12,
+            "erasure_rate": 0.09969075520833333
+          }
+        }
+      }
+    },
+    "method": "paired seed mean across five budgets and both noisy channels; exact sign-flip under exchangeability, Holm two architectures, bootstrap CI; descriptive curves"
+  },
+  "run_id": 48176015802,
+  "job_id": 147866102853,
+  "artifact": {
+    "id": 16224522009,
+    "name": "neura-m4-confirm-evidence",
+    "size_in_bytes": 227493771,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16224522009",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16224522009/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:25:46Z",
+    "expires_at": "2027-03-08T22:24:25Z",
+    "updated_at": "2026-12-08T22:25:46Z",
+    "digest": "sha256:3b4ac4aaf2ec10c4dd5b1d65dd8608f39e783645974a2d73668928b59b46cc1f",
+    "workflow_run": {
+      "id": 48176015802,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "1450fc47cb742de3a0be934ecdfef93663a409ee"
+    }
+  },
+  "case_paths": [
+    "research/NEURA_M/m4_confirm_2bit_cases.json",
+    "research/NEURA_M/m4_confirm_4bit_cases.json",
+    "research/NEURA_M/m4_confirm_6bit_cases.json",
+    "research/NEURA_M/m4_confirm_8bit_cases.json",
+    "research/NEURA_M/m4_confirm_12bit_cases.json",
+    "research/NEURA_M/m4_confirm_controls.json"
+  ]
+}
