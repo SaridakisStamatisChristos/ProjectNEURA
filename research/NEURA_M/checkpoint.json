@@ -246,7 +246,10 @@
       "preregistration": "research/NEURA_O/o0_protocol.json",
       "run_ids": [],
       "evidence": [
-        "research/NEURA_O/o0_protocol.json"
+        "research/NEURA_O/o0_protocol.json",
+        "research/NEURA_O/o0_world.py",
+        "research/NEURA_O/verify_o0.py",
+        ".github/workflows/neura-o0.yml"
       ]
     }
   ],
@@ -716,7 +719,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Implement, generate and independently audit continuous procedural worlds and agent/observer data separation.",
+  "next_action": "Reconcile scoped O0 generation and independent simulator/raster verification; preserve actual data and qualify O0.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -729,7 +732,14 @@
     "local_git": "DNS failure; connector available",
     "external_independence": "not established"
   },
-  "pending_operation": null,
+  "pending_operation": {
+    "gate": "O0",
+    "kind": "scoped_ci",
+    "workflow": ".github/workflows/neura-o0.yml",
+    "status": "PUSH_PENDING_RUN_RECONCILIATION",
+    "expected_scenes": 1408,
+    "expected_causal_pairs": 128
+  },
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
     "sha256": "e7f31fd781f5952b64e0600f20766c26160beee1428fe816f53dced44a036b29",

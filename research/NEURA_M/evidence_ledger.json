@@ -453,12 +453,15 @@
       "source_commit": null,
       "run_ids": [],
       "evidence": [
-        "research/NEURA_O/o0_protocol.json"
+        "research/NEURA_O/o0_protocol.json",
+        "research/NEURA_O/o0_world.py",
+        "research/NEURA_O/verify_o0.py",
+        ".github/workflows/neura-o0.yml"
       ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Implement, generate and independently audit continuous procedural worlds and agent/observer data separation."
+      "next_action": "Reconcile scoped O0 generation and independent simulator/raster verification; preserve actual data and qualify O0."
     },
     {
       "gate_id": "O1",
