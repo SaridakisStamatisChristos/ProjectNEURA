@@ -255,8 +255,8 @@
       "gate_id": "N1",
       "predecessor_gate": "N0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "RUNNING",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Variable-length reward-only and model-assisted protocols improve held-out semantic reconstruction compared with same-mode fixed-length controls at equal 24-bit maximum, not necessarily realized rate."
       ],
@@ -269,18 +269,23 @@
       "evidence": [
         "research/NEURA_N/n1_autoregressive.py",
         "research/NEURA_N/verify_n1.py",
-        "research/NEURA_N/n1_pilot_evidence.json"
+        "research/NEURA_N/n1_pilot_evidence.json",
+        "research/NEURA_N/n1_confirm_evidence.json"
       ],
       "verification": [
-        "Pilot 30 actual CPU models, 92,160 training events, 24,300 receiver and 16,200 sender frozen replays, 1,890 metric comparisons; all verification PASS."
+        "Pilot 30 actual CPU models, 92,160 training events, 24,300 receiver and 16,200 sender frozen replays, 1,890 metric comparisons; all verification PASS.",
+        "Confirmation 120 cases, 368,640 training events, 97,200 receiver and 64,800 sender frozen replays, 7,560 metric comparisons; all verification PASS; all 20 paired seeds retained."
       ],
       "failures": [
-        "Pilot: zero held-out exact semantic accuracy for all six conditions; no valid parse in reward-only greedy evaluation. Exploratory, not final scientific inference."
+        "Pilot: zero held-out exact semantic accuracy for all six conditions; no valid parse in reward-only greedy evaluation. Exploratory, not final scientific inference.",
+        "Confirmation variable reward vs fixed reward delta 0 pp, Holm p=1; variable assisted vs fixed assisted +0.015625 pp, CI [0,0.046875] pp, Holm p=1. Zero canonical exact on all held-out arms; reward-only semantic exact zero; assisted variable 0.03125% equals random/no-channel control. Rate savings do not imply useful compression."
       ],
       "limitations": [
-        "Single-process separated policies and detached messages, not OS process isolation. Assisted receiver has labels. Pilot run started; confirmatory seeds frozen, no outcome yet."
+        "Single-process trusted local reward policy updates, not separately spawned or OS sandboxed. Model-assisted receiver has supervised targets, counted separately.",
+        "Fixed initial 96 updates x32 exposures, poor training-set learning and broad greedy failure. Negative result limited to tested architecture and budget, not general impossibility.",
+        "Same-provider independent NumPy frozen inference/reference semantics and reward arithmetic, not independent full optimizer trajectory. All raw artifacts expire March 2027 unless separately archived."
       ],
-      "next_action": "Confirmation run 48196656909 in progress; inspect exit status and independent replay before closing N1. Do not tune from pilot."
+      "next_action": "N2 systematic composition: use prospectively frozen stronger model-assisted gradient through discrete bottleneck, compare recurrent, attention, explicit tree structure and memorization controls; intervention audit."
     },
     {
       "gate_id": "N2",
