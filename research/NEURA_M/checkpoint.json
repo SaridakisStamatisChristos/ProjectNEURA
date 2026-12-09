@@ -7,9 +7,9 @@
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
   "verified_count": 13,
-  "partial_count": 0,
+  "partial_count": 1,
   "blocked_count": 0,
-  "pending_count": 35,
+  "pending_count": 34,
   "last_verified": "O0",
   "next_gate": "O1",
   "ledger": "research/NEURA_M/evidence_ledger.json",
@@ -254,6 +254,20 @@
         ".github/workflows/neura-o0.yml",
         "research/NEURA_O/o0_evidence.json"
       ]
+    },
+    {
+      "gate": "O1",
+      "status": "PARTIAL",
+      "outcome": "NOT_SUPPORTED",
+      "preregistration": "research/NEURA_O/o1_protocol.json",
+      "preregistration_commit": "dc41e715470d3306a4f2717c93ae2ef0a73bf002",
+      "evidence": [
+        "research/NEURA_O/o1_predict.py",
+        "research/NEURA_O/verify_o1.py",
+        "research/NEURA_O/o1_local_evidence.json"
+      ],
+      "run_ids": [],
+      "reason": "Local training and replay complete; durable raw evidence and matched-trainable-capacity qualification outstanding"
     }
   ],
   "artifacts": [
@@ -755,8 +769,7 @@
   },
   "current_operation": {
     "gate": "O1",
-    "status": "PREREGISTERED",
-    "protocol": "research/NEURA_O/o1_protocol.json",
-    "next_action": "Execute O1 on checksum-verified O0 artifact under the fixed protocol; retain all predictions and independent replay."
+    "status": "PARTIAL",
+    "next_action": "Preserve full O1 raw evidence via scoped CI replay/artifact, resolve or explicitly qualify trainable-capacity mismatch, then audit O1 before O2."
   }
 }

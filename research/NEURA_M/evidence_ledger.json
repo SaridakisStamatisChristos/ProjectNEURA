@@ -1034,6 +1034,20 @@
       "failures": [],
       "limitations": [],
       "next_action": "Await predecessor qualification."
+    },
+    {
+      "gate": "O1",
+      "status": "PARTIAL",
+      "outcome": "NOT_SUPPORTED",
+      "preregistration": "research/NEURA_O/o1_protocol.json",
+      "preregistration_commit": "dc41e715470d3306a4f2717c93ae2ef0a73bf002",
+      "evidence": [
+        "research/NEURA_O/o1_predict.py",
+        "research/NEURA_O/verify_o1.py",
+        "research/NEURA_O/o1_local_evidence.json"
+      ],
+      "run_ids": [],
+      "reason": "Local training and replay complete; durable raw evidence and matched-trainable-capacity qualification outstanding"
     }
   ]
 }

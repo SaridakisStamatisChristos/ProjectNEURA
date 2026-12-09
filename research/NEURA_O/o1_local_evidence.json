@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "preregistration_commit": "dc41e715470d3306a4f2717c93ae2ef0a73bf002",
+  "execution": "actual local CPU run; independent metric replay using separate source and augmented least squares",
+  "status": "PARTIAL",
+  "scientific_outcome": "NOT_SUPPORTED",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cpu",
+    "model_runs": 25,
+    "training_seconds": 12.937317583999516
+  },
+  "seed_columns": [
+    "seed",
+    "combined_mse",
+    "target_delta_mse",
+    "combined_probe_mean_r2"
+  ],
+  "seed_metrics": {
+    "learned": [
+      [
+        7101,
+        0.0037130710760554415,
+        0.0008139365068648324,
+        -0.16149261466352471
+      ],
+      [
+        7102,
+        0.003728034222180944,
+        0.0007510786455024677,
+        -0.16812189555910098
+      ],
+      [
+        7103,
+        0.003539950852368303,
+        0.001015023260416114,
+        -0.1623478097497895
+      ],
+      [
+        7104,
+        0.003713556502617264,
+        0.000785507176356196,
+        -0.18042113987915473
+      ],
+      [
+        7105,
+        0.002974020054782143,
+        0.0008038456537113822,
+        -0.16024133323005138
+      ]
+    ],
+    "opaque": [
+      [
+        7101,
+        0.006019970800496533,
+        0.004142751661944346,
+        -0.1635682702536536
+      ],
+      [
+        7102,
+        0.005843931065219861,
+        0.003953559268380369,
+        -0.16450405083827455
+      ],
+      [
+        7103,
+        0.006011774021505528,
+        0.003971708620003374,
+        -0.16050033641104847
+      ],
+      [
+        7104,
+        0.0058487399820361064,
+        0.004049697028323473,
+        -0.16207960387472467
+      ],
+      [
+        7105,
+        0.0056845943064939035,
+        0.003909761321050519,
+        -0.16448190650812675
+      ]
+    ],
+    "raw": [
+      [
+        7101,
+        0.005949840340068125,
+        0.003976207388511711,
+        -0.1622622579918679
+      ],
+      [
+        7102,
+        0.005879811735643923,
+        0.00409421263575874,
+        -0.1622622579918679
+      ],
+      [
+        7103,
+        0.005851449004886832,
+        0.003989105799377117,
+        -0.1622622579918679
+      ],
+      [
+        7104,
+        0.005894419580108833,
+        0.004037231667287592,
+        -0.1622622579918679
+      ],
+      [
+        7105,
+        0.0059414326957932355,
+        0.003924146783239555,
+        -0.1622622579918679
+      ]
+    ],
+    "supervised": [
+      [
+        7101,
+        0.0016608205371710686,
+        0.0000763067586752587,
+        0.9999999999990301
+      ],
+      [
+        7102,
+        0.0014567992204433642,
+        0.00007996633105220823,
+        0.9999999999990301
+      ],
+      [
+        7103,
+        0.0018524664701225428,
+        0.0001089206613004205,
+        0.9999999999990301
+      ],
+      [
+        7104,
+        0.0016056603941877205,
+        0.000058033649668668375,
+        0.9999999999990301
+      ],
+      [
+        7105,
+        0.0017983772902086341,
+        0.00009499702184067322,
+        0.9999999999990301
+      ]
+    ],
+    "raw_full": [
+      [
+        7101,
+        0.003959722781475573,
+        0.0008815809396030909,
+        -0.17756868559432268
+      ],
+      [
+        7102,
+        0.003911352921906864,
+        0.0008350436009057514,
+        -0.17756868559432268
+      ],
+      [
+        7103,
+        0.004001080428046851,
+        0.0008490927515793654,
+        -0.17756868559432268
+      ],
+      [
+        7104,
+        0.004051130904999755,
+        0.000916210620483816,
+        -0.17756868559432268
+      ],
+      [
+        7105,
+        0.004189153341488742,
+        0.0008858736286100887,
+        -0.17756868559432268
+      ]
+    ]
+  },
+  "medians": {
+    "learned": {
+      "combined_mse": 0.0037130710760554415,
+      "target_delta_mse": 0.0008038456537113822,
+      "combined_probe_mean_r2": -0.1623478097497895
+    },
+    "opaque": {
+      "combined_mse": 0.0058487399820361064,
+      "target_delta_mse": 0.003971708620003374,
+      "combined_probe_mean_r2": -0.1635682702536536
+    },
+    "raw": {
+      "combined_mse": 0.005894419580108833,
+      "target_delta_mse": 0.003989105799377117,
+      "combined_probe_mean_r2": -0.1622622579918679
+    },
+    "supervised": {
+      "combined_mse": 0.0016608205371710686,
+      "target_delta_mse": 0.00007996633105220823,
+      "combined_probe_mean_r2": 0.9999999999990301
+    },
+    "raw_full": {
+      "combined_mse": 0.004001080428046851,
+      "target_delta_mse": 0.0008815809396030909,
+      "combined_probe_mean_r2": -0.17756868559432268
+    }
+  },
+  "criteria": {
+    "opaque": {
+      "combined": true,
+      "delta": true,
+      "probe": true
+    },
+    "raw": {
+      "combined": true,
+      "delta": true,
+      "probe": false
+    }
+  },
+  "analytic_max_split_mse": 5.576009493240011e-34,
+  "analytic_target_delta_mse": 3.661025727758166e-34,
+  "analytic_untouched_delta_mse": 0,
+  "params": {
+    "learned": [
+      1285,
+      931,
+      3
+    ],
+    "opaque": [
+      354,
+      931,
+      3
+    ],
+    "raw": [
+      354,
+      75,
+      3
+    ],
+    "supervised": [
+      354,
+      0,
+      3
+    ],
+    "raw_full": [
+      1058,
+      0,
+      25
+    ]
+  },
+  "param_columns": [
+    "trainable",
+    "encoder_total_or_PCA_coefficients",
+    "representation_dimension"
+  ],
+  "input_archive_sha256": "46a7da32a62f9698e90f64fb41e0e7d5e3495260114da4a55ef146cadf4e9181",
+  "local_artifact": {
+    "name": "NEURA_O1_local_evidence.zip",
+    "sha256": "7256adb547faf4d018ea2782e3103db712354b19c1d078272a295dbe4d5cc3b1",
+    "files": {
+      "o1_predict.py": "410473c41824715235a368f725c7a30c483f0208da358bed12dad2d9db9ca0d7",
+      "verify_o1.py": "192ec39516fd2919b3116f7401df257f703ec3c2f63d4a66124eac84aa2e7a9e",
+      "evidence/summary.json": "45df70ae9992edd858aa152febc55c7eef78243bc4cd7738918013e674272316",
+      "evidence/raw.npz": "cdcb0278db0e11bf533ed7340de46fa8f6ee052a40e0588275bb4bdacc27c155",
+      "evidence/runtime.json": "3c76877ec7afd57b4c42e2d75b3df1399b392873886e9f4276515e41822bc438"
+    },
+    "durable_repo_raw": false
+  },
+  "limitations": [
+    "Full raw arrays and per-split metrics retained in local evidence archive; not yet durably deposited in repository or GitHub artifact.",
+    "Equal bottleneck dimension and decoder capacity, unequal trainable encoder parameters; full raw control has larger decoder; no causal claim isolating representation from training capacity.",
+    "Kinematics sensor only; appearance split cannot establish visual invariance.",
+    "Independent metric code, not independently attested external provider. No positive abstraction claim."
+  ]
+}
