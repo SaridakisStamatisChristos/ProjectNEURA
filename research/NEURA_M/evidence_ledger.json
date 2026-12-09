@@ -588,22 +588,34 @@
       "gate_id": "O3",
       "predecessor_gate": "O2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "RUNNING",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
       "hypotheses": [
         "At budget128 on HH new_test, continual MSE <= 90% frozen MSE.",
         "At budget128 on old_test, continual MSE <= frozen MSE + .001 (absolute units)."
       ],
       "preregistration_ref": "research/NEURA_O/o3_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [
-        "research/NEURA_O/o3_protocol.json"
+      "source_commit": "a2a29a91ac3a8212a8585e2ad81cedfba33ef922",
+      "run_ids": [
+        48359253330
       ],
-      "verification": [],
+      "evidence": [
+        "research/NEURA_O/o3_protocol.json",
+        "research/NEURA_O/o3_exposure.py",
+        "research/NEURA_O/verify_o3.py",
+        ".github/workflows/neura-o3.yml",
+        "research/NEURA_O/o3_evidence.json"
+      ],
+      "verification": [
+        "Exact-source scoped CI PASS; archive digest and 30 manifest entries verified; source blobs match.",
+        "Independent scalar evaluator 492312 checks, 22400 disjoint latent/action identities, full paired inference PASS.",
+        "Full local producer replay 2450/2450 arrays bit exact. Both preregistered contrasts supported on all 20 confirm seeds; 175 poison-repeat fits equal."
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Implement and execute frozen O3 protocol; verify actual outputs."
+      "limitations": [
+        "Controlled two-object extension, not neural O1/O2 weights. Known calibration protocol and action-feature product impose strong physical inductive bias. Linear ridge, no communication, no autonomous semantic or ontology claim. Oracle uses exact observer truth. Retention margin .001 is absolute: old median error increases from .000143 to .000200 (about 40%). No external provider independence. CI artifact expires March 2027."
+      ],
+      "next_action": "O4: freeze candidate coupling direction from O3 continual model; test held-out cross-task transfer, nuisance/random/oracle controls, and paired causal interventions with no encoder retraining."
     },
     {
       "gate_id": "O4",
