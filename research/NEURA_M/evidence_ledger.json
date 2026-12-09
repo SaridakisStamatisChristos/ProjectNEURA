@@ -479,7 +479,7 @@
       "gate_id": "O1",
       "predecessor_gate": "O0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "VERIFIED",
+      "execution_status": "PARTIAL",
       "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Frozen train-only learned representation improves combined held-out prediction and paired intervention error against equal-dimensional controls, and improves the held-out linear factor probe. Joint preregistered criterion not supported."
@@ -501,7 +501,8 @@
         ".github/workflows/neura-o1.yml",
         "research/NEURA_O/o1_protocol.json",
         "research/NEURA_O/o1_adversarial.py",
-        "research/NEURA_O/o1_qualification.json"
+        "research/NEURA_O/o1_qualification.json",
+        "research/NEURA_O/o1_confirm_protocol.json"
       ],
       "verification": [
         "25 local CPU runs",
@@ -510,7 +511,8 @@
         "primary producer and verifier blob identity matches locally executed source",
         "Scoped CI passed; 10 SHA256SUMS entries and archive digest checked; 172/172 logical arrays bit-identical to local runs; independent replay matched all metrics exactly.",
         "Poisoned observer values and held-out targets; identical predictions and representations in three discovery arms for seed 7101.",
-        "Predictive and intervention error advantages persisted in every paired seed against both primary and wider controls; no significance claim."
+        "Predictive and intervention error advantages persisted in every paired seed against both primary and wider controls; no significance claim.",
+        "Prior bounded O1 execution qualified at 6b3e904c34286adb468bab8c43398c62baa06f5f; full §4.3 seed confirmation opened prospectively without changing the historical outcome."
       ],
       "failures": [
         "Preregistered factor probe criterion vs PCA failed",
@@ -530,7 +532,8 @@
         "Capacity sensitivity uses same data and seeds; 0.55% trainable parameter difference, different architecture.",
         "CI raw artifact expires 2027-03-09; retain/download or durably archive before expiry. All source, preregistration, compact results and checksums committed."
       ],
-      "next_action": "O2: train independently initialized agents communicating bounded symbols from raw vs learned representations; evaluate held-out reconstruction/reference/affordance tasks, cross-view transfer, nuisance/random controls and causal intervention response."
+      "next_action": "Execute 20 disjoint paired confirmation seeds with original fixed protocols and retain raw outputs, then reconcile O1 before O2.",
+      "confirmation_status": "PREREGISTERED"
     },
     {
       "gate_id": "O2",

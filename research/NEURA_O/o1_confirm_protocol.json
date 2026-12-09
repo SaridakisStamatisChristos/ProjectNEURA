@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "gate": "O1",
+  "kind": "prospective paired seed confirmation of bounded O1 primary experiment",
+  "predecessor": "6b3e904c34286adb468bab8c43398c62baa06f5f",
+  "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md §4.3 and §7 O1",
+  "original_protocol": "research/NEURA_O/o1_protocol.json",
+  "capacity_protocol": "research/NEURA_O/o1_capacity_protocol.json",
+  "original_outcome": "NOT_SUPPORTED (unaltered)",
+  "dataset": {
+    "artifact_id": 16299783802,
+    "sha256": "46a7da32a62f9698e90f64fb41e0e7d5e3495260114da4a55ef146cadf4e9181",
+    "scope": "Same frozen O0 train/dev/heldout splits; seed confirmation only, not independent dataset replication."
+  },
+  "seeds": [
+    7111,
+    7112,
+    7113,
+    7114,
+    7115,
+    7116,
+    7117,
+    7118,
+    7119,
+    7120,
+    7121,
+    7122,
+    7123,
+    7124,
+    7125,
+    7126,
+    7127,
+    7128,
+    7129,
+    7130
+  ],
+  "training": "Reuse byte-identical O1 primary and capacity sensitivity implementations; unchanged preprocessing, model architecture, 400 Adam steps, learning rate, fixed endpoint and task. No hyperparameter selection or dropping seeds.",
+  "arms": {
+    "primary": [
+      "learned",
+      "opaque",
+      "raw",
+      "supervised",
+      "raw_full"
+    ],
+    "capacity": [
+      "opaque",
+      "raw",
+      "supervised"
+    ]
+  },
+  "comparisons": {
+    "primary_controls": [
+      "opaque",
+      "raw"
+    ],
+    "capacity_controls": [
+      "opaque",
+      "raw"
+    ],
+    "signed_margins": {
+      "prediction": "0.9*control_combined_mse - learned_combined_mse",
+      "intervention": "0.9*control_target_delta_mse - learned_target_delta_mse",
+      "probe": "learned_combined_mean_factor_R2 - control_combined_mean_factor_R2"
+    },
+    "seed_unit": "paired training seed",
+    "inference": "Two-sided 95% paired-seed percentile bootstrap intervals for mean margins, 20000 resamples using fixed RNG seed 7199; one-sided exact sign tests excluding ties and Holm adjustment over 6 primary margins. Positive evidence requires original median criteria, all six lower CI bounds >0 and Holm adjusted p<.05; report all margins. Wide controls are sensitivity, not a second primary family. No post-hoc metric changes."
+  },
+  "qualification": "All 20 seeds across eight trained arms retained, exact data and raw array manifests, independent metric replay and parameter/split checks; positive evidence not required.",
+  "resource": "One scoped CPU GitHub Actions job, no historical reruns. Keep O1 execution evidence verified but gate PARTIAL until confirmation observed.",
+  "external_independence": "Not established. Dataset reused, labels available only to supervised oracle and observer probe; no claim of visual invariance or productive concept semantics."
+}
