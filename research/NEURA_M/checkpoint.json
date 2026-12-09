@@ -2,16 +2,16 @@
   "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "54a53fba39b1ba86c2502416b0df41a31c68077e",
+  "verified_evidence_parent": "bdb28e7c22430e4cc90fa18f4a85f3041a361e7c",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 13,
-  "partial_count": 1,
+  "verified_count": 14,
+  "partial_count": 0,
   "blocked_count": 0,
   "pending_count": 34,
-  "last_verified": "O0",
-  "next_gate": "O1",
+  "last_verified": "O1",
+  "next_gate": "O2",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -257,7 +257,7 @@
     },
     {
       "gate": "O1",
-      "status": "PARTIAL",
+      "status": "VERIFIED",
       "outcome": "NOT_SUPPORTED",
       "preregistration": "research/NEURA_O/o1_protocol.json",
       "preregistration_commit": "dc41e715470d3306a4f2717c93ae2ef0a73bf002",
@@ -268,12 +268,16 @@
         "research/NEURA_O/o1_capacity_protocol.json",
         "research/NEURA_O/o1_capacity.py",
         "research/NEURA_O/verify_o1_capacity.py",
-        "research/NEURA_O/o1_capacity_evidence.json"
+        "research/NEURA_O/o1_capacity_evidence.json",
+        ".github/workflows/neura-o1.yml",
+        "research/NEURA_O/o1_protocol.json",
+        "research/NEURA_O/o1_adversarial.py",
+        "research/NEURA_O/o1_qualification.json"
       ],
       "run_ids": [
-        48346431973
+        48346431973,
+        48346667857
       ],
-      "reason": "40 local model runs completed, including capacity sensitivity; durable raw evidence pending",
       "failed_attempts": [
         {
           "run_id": 48346431973,
@@ -283,7 +287,8 @@
           "cause": "Python 3.13.5 x64 not available for ubuntu-latest resolved to Ubuntu 26.04; no training executed",
           "repair": "Pin ubuntu-24.04; retain exact local Python version and dependencies."
         }
-      ]
+      ],
+      "source_commit": "bdb28e7c22430e4cc90fa18f4a85f3041a361e7c"
     }
   ],
   "artifacts": [
@@ -752,16 +757,35 @@
       "expires_at": "2027-03-09T15:24:28Z",
       "run_id": 48335894411,
       "gate": "O0"
+    },
+    {
+      "id": 16306222981,
+      "name": "neura-o1-full-reproduction",
+      "size_in_bytes": 9447111,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16306222981",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16306222981/zip",
+      "expired": false,
+      "created_at": "2026-12-09T16:16:18Z",
+      "expires_at": "2027-03-09T16:15:19Z",
+      "updated_at": "2026-12-09T16:16:18Z",
+      "digest": "sha256:a201a63c7c5afaec63707416e85631e7e757608a775cf7c4d6b9225942eb2cf6",
+      "workflow_run": {
+        "id": 48346667857,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "bdb28e7c22430e4cc90fa18f4a85f3041a361e7c"
+      }
     }
   ],
-  "scope": "M0–O0 qualified; O1 primary executed locally, partial qualification.",
+  "scope": "M0–O1 qualified; O1 scientific outcome NOT_SUPPORTED.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Raw GitHub Actions artifacts expire March 2027; retain/download or archive durably before expiration. Curated case data, manifests, code, statistical results and proof committed.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Observe scoped run on pinned Ubuntu 24.04; verify resulting raw artifact and qualify O1 before O2.",
+  "next_action": "O2: train independently initialized agents communicating bounded symbols from raw vs learned representations; evaluate held-out reconstruction/reference/affordance tasks, cross-view transfer, nuisance/random controls and causal intervention response.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -774,13 +798,7 @@
     "local_git": "DNS failure; connector available",
     "external_independence": "not established"
   },
-  "pending_operation": {
-    "gate": "O1",
-    "status": "CI_REPAIR_PENDING_OBSERVATION",
-    "prior_failed_run": 48346431973,
-    "workflow": ".github/workflows/neura-o1.yml",
-    "next_action": "Observe scoped run on pinned Ubuntu 24.04; verify resulting raw artifact and qualify O1 before O2."
-  },
+  "pending_operation": null,
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
     "sha256": "e7f31fd781f5952b64e0600f20766c26160beee1428fe816f53dced44a036b29",
@@ -789,11 +807,9 @@
     "manifest_entries": 33,
     "location": "Downloadable chat artifact, not committed to repository and not a release. Local audit scripts/results included. GitHub raw artifact expiry remains unresolved unless bundle independently retained."
   },
-  "current_operation": {
-    "gate": "O1",
-    "status": "CI_REPAIR_PENDING_OBSERVATION",
-    "prior_failed_run": 48346431973,
-    "workflow": ".github/workflows/neura-o1.yml",
-    "next_action": "Observe scoped run on pinned Ubuntu 24.04; verify resulting raw artifact and qualify O1 before O2."
+  "current_operation": null,
+  "campaign_o1_downloadable_archive": {
+    "name": "NEURA_O1_qualified_evidence.zip",
+    "sha256": "5174c659e7e4ec8ca58f3c5bb3867932ecdfcbdf69f38b7b1d186995848cdbed"
   }
 }

@@ -479,13 +479,16 @@
       "gate_id": "O1",
       "predecessor_gate": "O0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_SUPPORTED",
-      "hypotheses": [],
+      "hypotheses": [
+        "Frozen train-only learned representation improves combined held-out prediction and paired intervention error against equal-dimensional controls, and improves the held-out linear factor probe. Joint preregistered criterion not supported."
+      ],
       "preregistration_ref": "research/NEURA_O/o1_protocol.json",
-      "source_commit": "82514269c50dd39839725758997febee57dacd30",
+      "source_commit": "bdb28e7c22430e4cc90fa18f4a85f3041a361e7c",
       "run_ids": [
-        48346431973
+        48346431973,
+        48346667857
       ],
       "evidence": [
         "research/NEURA_O/o1_predict.py",
@@ -495,13 +498,19 @@
         "research/NEURA_O/o1_capacity.py",
         "research/NEURA_O/verify_o1_capacity.py",
         "research/NEURA_O/o1_capacity_evidence.json",
-        ".github/workflows/neura-o1.yml"
+        ".github/workflows/neura-o1.yml",
+        "research/NEURA_O/o1_protocol.json",
+        "research/NEURA_O/o1_adversarial.py",
+        "research/NEURA_O/o1_qualification.json"
       ],
       "verification": [
         "25 local CPU runs",
         "independent metric replay PASS",
         "15 matched-trainable-count sensitivity CPU runs, replay PASS; primary outcome unchanged",
-        "primary producer and verifier blob identity matches locally executed source"
+        "primary producer and verifier blob identity matches locally executed source",
+        "Scoped CI passed; 10 SHA256SUMS entries and archive digest checked; 172/172 logical arrays bit-identical to local runs; independent replay matched all metrics exactly.",
+        "Poisoned observer values and held-out targets; identical predictions and representations in three discovery arms for seed 7101.",
+        "Predictive and intervention error advantages persisted in every paired seed against both primary and wider controls; no significance claim."
       ],
       "failures": [
         "Preregistered factor probe criterion vs PCA failed",
@@ -516,10 +525,12 @@
         }
       ],
       "limitations": [
-        "Raw archive local, not repository durable; scoped CI pending",
-        "Near-matched parameter count but different architecture; no external independent replication"
+        "Primary scientific outcome stays NOT_SUPPORTED; predictive advantage does not establish semantic factor abstraction.",
+        "Kinematic histories only, no visual invariance or external independent scientific attestation.",
+        "Capacity sensitivity uses same data and seeds; 0.55% trainable parameter difference, different architecture.",
+        "CI raw artifact expires 2027-03-09; retain/download or durably archive before expiry. All source, preregistration, compact results and checksums committed."
       ],
-      "next_action": "Observe scoped run on pinned Ubuntu 24.04; verify resulting raw artifact and qualify O1 before O2."
+      "next_action": "O2: train independently initialized agents communicating bounded symbols from raw vs learned representations; evaluate held-out reconstruction/reference/affordance tasks, cross-view transfer, nuisance/random controls and causal intervention response."
     },
     {
       "gate_id": "O2",
