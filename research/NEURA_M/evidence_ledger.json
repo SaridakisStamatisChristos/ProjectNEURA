@@ -546,17 +546,20 @@
       "gate_id": "O2",
       "predecessor_gate": "O1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "PARTIAL",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
+      "hypotheses": [
+        "On combined split learned representation improves reconstruction at least 10% and reference/affordance accuracies at least 0.05 absolute vs silent; report comparison with raw PCA without asserting superiority.",
+        "On combined split pixel arm in view1 improves reconstruction at least 10%, reference/affordance at least 0.05 absolute vs shuffled-pixel and silent controls, and exact three-symbol cross-view agreement at least 0.8. Report intervention delta error, not proof of concept semantics."
+      ],
+      "preregistration_ref": "research/NEURA_O/o2_protocol.json",
       "source_commit": null,
       "run_ids": [],
       "evidence": [],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Implement and execute frozen 5-seed O2 pilot; verify raw symbol/task/intervention evidence."
     },
     {
       "gate_id": "O3",

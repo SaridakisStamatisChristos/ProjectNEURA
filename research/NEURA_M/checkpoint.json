@@ -7,9 +7,9 @@
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
   "verified_count": 14,
-  "partial_count": 0,
+  "partial_count": 1,
   "blocked_count": 0,
-  "pending_count": 34,
+  "pending_count": 33,
   "last_verified": "O1",
   "next_gate": "O2",
   "ledger": "research/NEURA_M/evidence_ledger.json",
@@ -296,6 +296,16 @@
       ],
       "source_commit": "f9559e8f520e02520208b896091913b188f68487",
       "confirmation_status": "VERIFIED"
+    },
+    {
+      "gate": "O2",
+      "status": "PARTIAL",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_O/o2_protocol.json",
+      "evidence": [
+        "research/NEURA_O/o2_protocol.json"
+      ],
+      "run_ids": []
     }
   ],
   "artifacts": [
@@ -801,7 +811,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "O2: preregister bounded symbolic communication, independently initialized sender/receiver, reconstruction/reference/affordance tasks, cross-view transfer, nuisance controls and causal interventions; run pilot and disjoint confirmation.",
+  "next_action": "Implement and execute frozen 5-seed O2 pilot; verify raw symbol/task/intervention evidence.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -814,7 +824,12 @@
     "local_git": "DNS failure; connector available",
     "external_independence": "not established"
   },
-  "pending_operation": null,
+  "pending_operation": {
+    "gate": "O2",
+    "status": "PILOT_PREREGISTERED",
+    "protocol": "research/NEURA_O/o2_protocol.json",
+    "next_action": "Implement and execute frozen 5-seed O2 pilot; verify raw symbol/task/intervention evidence."
+  },
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
     "sha256": "e7f31fd781f5952b64e0600f20766c26160beee1428fe816f53dced44a036b29",
@@ -823,7 +838,10 @@
     "manifest_entries": 33,
     "location": "Downloadable chat artifact, not committed to repository and not a release. Local audit scripts/results included. GitHub raw artifact expiry remains unresolved unless bundle independently retained."
   },
-  "current_operation": null,
+  "current_operation": {
+    "gate": "O2",
+    "status": "PILOT_PREREGISTERED"
+  },
   "campaign_o1_downloadable_archive": {
     "name": "NEURA_O1_qualified_evidence.zip",
     "sha256": "5174c659e7e4ec8ca58f3c5bb3867932ecdfcbdf69f38b7b1d186995848cdbed"
