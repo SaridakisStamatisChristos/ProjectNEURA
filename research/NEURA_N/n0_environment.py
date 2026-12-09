@@ -61,7 +61,7 @@ def flags(t):
     op,*xs=t
     children=[x[0] for x in xs if not isinstance(x,str)]
     other=[flags(x) for x in xs]
-    comp=(op=="sub" and "mul" in children) or (op=="and" and "not" in children)
+    comp=(op in ("sub","if") and "mul" in children) or (op in ("eq","lt") and any(z in children for z in ("add","mul")))
     return comp or any(c for c,_ in other), len(children)>=2 or any(s for _,s in other)
 
 def evaluate(t,env):
