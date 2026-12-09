@@ -752,5 +752,11 @@
     "nested_original_artifacts": 23,
     "manifest_entries": 33,
     "location": "Downloadable chat artifact, not committed to repository and not a release. Local audit scripts/results included. GitHub raw artifact expiry remains unresolved unless bundle independently retained."
+  },
+  "current_operation": {
+    "gate": "O1",
+    "status": "PREREGISTERED",
+    "protocol": "research/NEURA_O/o1_protocol.json",
+    "next_action": "Execute O1 on checksum-verified O0 artifact under the fixed protocol; retain all predictions and independent replay."
   }
 }

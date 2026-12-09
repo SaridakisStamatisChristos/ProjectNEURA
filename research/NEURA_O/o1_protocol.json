@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "gate": "O1",
+  "specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md §7 O1",
+  "predecessor": "fbee07ee440f2de3ffc22d0c04d4a4434db64576",
+  "dataset": {
+    "artifact_id": 16299783802,
+    "sha256": "46a7da32a62f9698e90f64fb41e0e7d5e3495260114da4a55ef146cadf4e9181",
+    "generator_commit": "8ad72268656033aea283b90c9a5ee50fc1127895",
+    "train": "512 scenes; shared object model, 1536 observations",
+    "evaluation": "all existing non-train splits, no test selection; appearance split is kinematics only and cannot establish visual invariance"
+  },
+  "input": "Per-object 4×4 raw kinematic history and 3×3 observed action history, standardized with train statistics only; query decoder additionally sees last velocity and query action. Discovery training uses next-velocity environment outcome only, not hidden factors/classes.",
+  "arms": {
+    "learned": "25→32→3 tanh encoder learned by next velocity prediction; 8→32→2 tanh decoder",
+    "opaque": "same architecture with frozen seeded random encoder",
+    "raw": "train-only PCA 3-dimensional projection of standardized raw history; same decoder",
+    "supervised": "three standardized simulator factor values as explicit observer-only oracle, same decoder",
+    "raw_full": "25-dimensional standardized history with larger decoder input, unmatched upper control",
+    "analytic": "closed-form factor recovery using noiseless public histories, direct physical prediction; no trainable parameters",
+    "persistence": "last observed velocity"
+  },
+  "seeds": [
+    7101,
+    7102,
+    7103,
+    7104,
+    7105
+  ],
+  "training": {
+    "steps": 400,
+    "optimizer": "Adam",
+    "lr": 0.003,
+    "batch": "full train objects",
+    "weight_decay": 0,
+    "threads": 1,
+    "selection": "none; fixed final step; train only",
+    "decoder_init": "same seed and initialization across matched decoder arms"
+  },
+  "evaluation": {
+    "prediction": "scene-level MSE on next velocity in physical units; report all splits, seed-specific values",
+    "intervention": "paired predicted velocity changes vs actual changes; target and untouched object errors reported separately",
+    "probe": "post-training ridge linear regression on frozen representations, train observer factors only, evaluate held-out factor MSE and R² by factor; no feedback to learner",
+    "capacity": "report learned/frozen parameter counts, representation dimension, raw float32 bit count (not a communication budget), CPU time",
+    "qualification": "all seeds and arms execute, finite metrics, manifest/array integrity, train/eval separation, independent metric replay, analytic oracle error <1e-12 MSE; no positive result needed",
+    "scientific_support": "median learned MSE <= 0.9 times each matched raw and opaque control on combined split AND intervention target delta MSE; median learned mean factor R² on combined exceeds both controls. No visual or human-like concept claim. If not all criteria met, NOT_SUPPORTED."
+  },
+  "preservation": "retain seed-level metrics, per-scene predictions, representations, config and independent replay; local evidence does not establish external independence",
+  "budget": "CPU only, five seeds, no historical reruns"
+}
