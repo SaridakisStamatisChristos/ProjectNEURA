@@ -1,0 +1,35 @@
+name: NEURA N0 typed semantics
+on:
+  push:
+    branches: [research/campaign-m-t]
+    paths:
+      - 'research/NEURA_N/n0_environment.py'
+      - 'research/NEURA_N/verify_n0.py'
+      - 'research/NEURA_N/n0_protocol.json'
+      - '.github/workflows/neura-n0.yml'
+permissions:
+  contents: read
+jobs:
+  n0:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Generate and verify
+        run: |
+          set -e
+          mkdir -p n0-evidence
+          python --version | tee n0-evidence/runtime.txt
+          uname -a >> n0-evidence/runtime.txt
+          lscpu >> n0-evidence/runtime.txt
+          git rev-parse HEAD >> n0-evidence/runtime.txt
+          python research/NEURA_N/n0_environment.py n0-evidence
+          python research/NEURA_N/verify_n0.py n0-evidence
+          cp research/NEURA_N/n0_protocol.json n0-evidence/
+          (cd n0-evidence && sha256sum * > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: neura-n0-evidence
+          path: n0-evidence/
+          retention-days: 90
