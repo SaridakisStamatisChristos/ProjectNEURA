@@ -450,8 +450,10 @@
         "Grounded continuous procedural world has audited latent/regime holdouts and verified causal interventions; no agent learning hypothesis in O0"
       ],
       "preregistration_ref": "research/NEURA_O/o0_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
+      "source_commit": "8ad72268656033aea283b90c9a5ee50fc1127895",
+      "run_ids": [
+        48335894411
+      ],
       "evidence": [
         "research/NEURA_O/o0_protocol.json",
         "research/NEURA_O/o0_world.py",
