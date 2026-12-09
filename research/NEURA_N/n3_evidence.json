@@ -1,0 +1,1352 @@
+{
+  "schema": 1,
+  "source_commit": "6796d8d08da87b70b6fa993994cf49cb06a2a29b",
+  "run_id": 48330499613,
+  "job_id": 148397360278,
+  "generation": {
+    "dataset_sha256": "490cf056e1cfabc115a92134c553a43c5eafa3426d1fc702fe18332b9ec34dfe",
+    "rows": 192,
+    "pairs": 48,
+    "depth_counts": {
+      "4": 96,
+      "5": 96
+    },
+    "attempts": 563,
+    "deterministic": true
+  },
+  "dataset_verification": {
+    "result": "PASS",
+    "dataset_sha256": "490cf056e1cfabc115a92134c553a43c5eafa3426d1fc702fe18332b9ec34dfe",
+    "rows": 192,
+    "pairs": 48,
+    "truth_table_comparisons": 20736,
+    "strata": 14,
+    "disjoint_from_N0": true
+  },
+  "execution": {
+    "cases": 120,
+    "events": 23040,
+    "new_training_events": 0
+  },
+  "verification": {
+    "result": "PASS",
+    "cases": 120,
+    "frozen_replays": 23040,
+    "semantic_oracle_checks": 23040,
+    "metric_groups": 1440,
+    "pair_checks": 5760,
+    "new_training_events": 0
+  },
+  "inference": {
+    "schema": 1,
+    "cases": 120,
+    "events": 23040,
+    "new_training_events": 0,
+    "rows": 192,
+    "armstats": {
+      "recurrent": {
+        "primary": 0,
+        "per_seed_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_metrics": {
+          "all": {
+            "n": 192,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.4368561921296295,
+            "wire_bits": 24,
+            "distinct_messages": 30.45,
+            "message_entropy": 4.068734488537435
+          },
+          "depth4": {
+            "n": 96,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.44404417438271604,
+            "wire_bits": 24,
+            "distinct_messages": 25.45,
+            "message_entropy": 4.054773972525512
+          },
+          "repeat": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.42487461419753075,
+            "wire_bits": 24,
+            "distinct_messages": 18.05,
+            "message_entropy": 3.744029909720394
+          },
+          "size_17-25": {
+            "n": 113,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.41351196329072437,
+            "wire_bits": 24,
+            "distinct_messages": 22.5,
+            "message_entropy": 3.728482626954071
+          },
+          "type_I": {
+            "n": 72,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.35182613168724286,
+            "wire_bits": 24,
+            "distinct_messages": 12.8,
+            "message_entropy": 2.910703842985245
+          },
+          "size_9-16": {
+            "n": 75,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.465141975308642,
+            "wire_bits": 24,
+            "distinct_messages": 23.2,
+            "message_entropy": 3.9324453169010867
+          },
+          "type_B": {
+            "n": 120,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.4878742283950618,
+            "wire_bits": 24,
+            "distinct_messages": 20,
+            "message_entropy": 3.3765226761888365
+          },
+          "novel_branch": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.41333912037037035,
+            "wire_bits": 24,
+            "distinct_messages": 16.65,
+            "message_entropy": 3.555252333305006
+          },
+          "scope_reversal": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.5259355709876543,
+            "wire_bits": 24,
+            "distinct_messages": 10.45,
+            "message_entropy": 2.729463453384169
+          },
+          "size_1-8": {
+            "n": 4,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.5659722222222222,
+            "wire_bits": 24,
+            "distinct_messages": 2.3,
+            "message_entropy": 1.0561278124459132
+          },
+          "role_swap": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.383275462962963,
+            "wire_bits": 24,
+            "distinct_messages": 10.4,
+            "message_entropy": 2.673291476959446
+          },
+          "depth5": {
+            "n": 96,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.4296682098765433,
+            "wire_bits": 24,
+            "distinct_messages": 22.15,
+            "message_entropy": 3.7998322560769986
+          }
+        },
+        "pairs": {
+          "scope_reversal": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 348,
+            "cross_swapped_joint_exact": 0
+          },
+          "role_swap": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 217,
+            "cross_swapped_joint_exact": 0
+          }
+        },
+        "params_sender": 23680,
+        "params_receiver": 25077,
+        "N0_depth_reference": {
+          "depth4": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.40912037037037036,
+            "valid_parse": 0.99875,
+            "wire_bits": 24,
+            "distinct_messages": 23.25,
+            "message_entropy": 3.96607994102027
+          },
+          "depth5": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.4125925925925927,
+            "valid_parse": 0.999375,
+            "wire_bits": 24,
+            "distinct_messages": 23.05,
+            "message_entropy": 3.933379303684353
+          }
+        }
+      },
+      "attention": {
+        "primary": 0,
+        "per_seed_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_metrics": {
+          "all": {
+            "n": 192,
+            "valid_parse": 0.9820312500000001,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.4107711226851851,
+            "wire_bits": 24,
+            "distinct_messages": 104.2,
+            "message_entropy": 6.286207178690257
+          },
+          "depth4": {
+            "n": 96,
+            "valid_parse": 0.984375,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.41978202160493827,
+            "wire_bits": 24,
+            "distinct_messages": 63.85,
+            "message_entropy": 5.750955294174016
+          },
+          "repeat": {
+            "n": 48,
+            "valid_parse": 0.9770833333333332,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.3900366512345679,
+            "wire_bits": 24,
+            "distinct_messages": 37.35,
+            "message_entropy": 5.073962471488722
+          },
+          "size_17-25": {
+            "n": 113,
+            "valid_parse": 0.9796460176991151,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.3768682399213373,
+            "wire_bits": 24,
+            "distinct_messages": 72.55,
+            "message_entropy": 5.874363879404228
+          },
+          "type_I": {
+            "n": 72,
+            "valid_parse": 0.9805555555555557,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.3165316358024691,
+            "wire_bits": 24,
+            "distinct_messages": 41.35,
+            "message_entropy": 4.990971826693371
+          },
+          "size_9-16": {
+            "n": 75,
+            "valid_parse": 0.9846666666666669,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.4529814814814815,
+            "wire_bits": 24,
+            "distinct_messages": 50.8,
+            "message_entropy": 5.440772234415588
+          },
+          "type_B": {
+            "n": 120,
+            "valid_parse": 0.9829166666666665,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.46731481481481474,
+            "wire_bits": 24,
+            "distinct_messages": 66,
+            "message_entropy": 5.620834932476896
+          },
+          "novel_branch": {
+            "n": 48,
+            "valid_parse": 0.978125,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.37415123456790117,
+            "wire_bits": 24,
+            "distinct_messages": 39.55,
+            "message_entropy": 5.191248155425443
+          },
+          "scope_reversal": {
+            "n": 48,
+            "valid_parse": 0.9947916666666666,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.5202932098765432,
+            "wire_bits": 24,
+            "distinct_messages": 27.15,
+            "message_entropy": 4.337374694868709
+          },
+          "size_1-8": {
+            "n": 4,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.5770833333333332,
+            "wire_bits": 24,
+            "distinct_messages": 3.05,
+            "message_entropy": 1.5155639062229567
+          },
+          "role_swap": {
+            "n": 48,
+            "valid_parse": 0.978125,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.35860339506172834,
+            "wire_bits": 24,
+            "distinct_messages": 27.45,
+            "message_entropy": 4.489086405823954
+          },
+          "depth5": {
+            "n": 96,
+            "valid_parse": 0.9796875,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.40176022376543213,
+            "wire_bits": 24,
+            "distinct_messages": 63.75,
+            "message_entropy": 5.718952520091151
+          }
+        },
+        "pairs": {
+          "scope_reversal": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 448,
+            "cross_swapped_joint_exact": 0
+          },
+          "role_swap": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 284,
+            "cross_swapped_joint_exact": 0
+          }
+        },
+        "params_sender": 42048,
+        "params_receiver": 25077,
+        "N0_depth_reference": {
+          "depth4": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.3878587962962964,
+            "valid_parse": 0.9762500000000001,
+            "wire_bits": 24,
+            "distinct_messages": 58.45,
+            "message_entropy": 5.64111992384031
+          },
+          "depth5": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.3820023148148149,
+            "valid_parse": 0.9724999999999999,
+            "wire_bits": 24,
+            "distinct_messages": 59.95,
+            "message_entropy": 5.720571611184044
+          }
+        }
+      },
+      "tree": {
+        "primary": 0,
+        "per_seed_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_metrics": {
+          "all": {
+            "n": 192,
+            "valid_parse": 0.9723958333333332,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.4556712962962962,
+            "wire_bits": 24,
+            "distinct_messages": 135.25,
+            "message_entropy": 6.745705712173755
+          },
+          "depth4": {
+            "n": 96,
+            "valid_parse": 0.9729166666666667,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.45870949074074074,
+            "wire_bits": 24,
+            "distinct_messages": 74.3,
+            "message_entropy": 6.001392449568462
+          },
+          "repeat": {
+            "n": 48,
+            "valid_parse": 0.9791666666666666,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.43195408950617276,
+            "wire_bits": 24,
+            "distinct_messages": 43.9,
+            "message_entropy": 5.400422380412752
+          },
+          "size_17-25": {
+            "n": 113,
+            "valid_parse": 0.966371681415929,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.41858407079646015,
+            "wire_bits": 24,
+            "distinct_messages": 92.2,
+            "message_entropy": 6.382500080438637
+          },
+          "type_I": {
+            "n": 72,
+            "valid_parse": 0.95625,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.3206983024691358,
+            "wire_bits": 24,
+            "distinct_messages": 57.45,
+            "message_entropy": 5.689930093180777
+          },
+          "size_9-16": {
+            "n": 75,
+            "valid_parse": 0.9800000000000001,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.4990000000000001,
+            "wire_bits": 24,
+            "distinct_messages": 56,
+            "message_entropy": 5.547628473248869
+          },
+          "type_B": {
+            "n": 120,
+            "valid_parse": 0.9820833333333333,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.5366550925925926,
+            "wire_bits": 24,
+            "distinct_messages": 78.35,
+            "message_entropy": 5.864182713853124
+          },
+          "novel_branch": {
+            "n": 48,
+            "valid_parse": 0.96875,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.39178240740740733,
+            "wire_bits": 24,
+            "distinct_messages": 44.75,
+            "message_entropy": 5.444041446017885
+          },
+          "scope_reversal": {
+            "n": 48,
+            "valid_parse": 0.9958333333333333,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.6066550925925925,
+            "wire_bits": 24,
+            "distinct_messages": 23.3,
+            "message_entropy": 3.9483624850491417
+          },
+          "size_1-8": {
+            "n": 4,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.6909722222222221,
+            "wire_bits": 24,
+            "distinct_messages": 3.35,
+            "message_entropy": 1.675
+          },
+          "role_swap": {
+            "n": 48,
+            "valid_parse": 0.9458333333333334,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.39229359567901234,
+            "wire_bits": 24,
+            "distinct_messages": 38.7,
+            "message_entropy": 5.146943916909153
+          },
+          "depth5": {
+            "n": 96,
+            "valid_parse": 0.9718749999999998,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.4526331018518518,
+            "wire_bits": 24,
+            "distinct_messages": 77.75,
+            "message_entropy": 6.104413790426538
+          }
+        },
+        "pairs": {
+          "scope_reversal": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 471,
+            "cross_swapped_joint_exact": 0
+          },
+          "role_swap": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 438,
+            "cross_swapped_joint_exact": 0
+          }
+        },
+        "params_sender": 21376,
+        "params_receiver": 25077,
+        "N0_depth_reference": {
+          "depth4": {
+            "semantic_exact": 0.000625,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.4370833333333334,
+            "valid_parse": 0.9793749999999999,
+            "wire_bits": 24,
+            "distinct_messages": 69.25,
+            "message_entropy": 6.022842507089336
+          },
+          "depth5": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.4222511574074076,
+            "valid_parse": 0.9743750000000002,
+            "wire_bits": 24,
+            "distinct_messages": 69.05,
+            "message_entropy": 6.0147964605611435
+          }
+        }
+      },
+      "holistic": {
+        "primary": 0,
+        "per_seed_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_metrics": {
+          "all": {
+            "n": 192,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.20470679012345677,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "depth4": {
+            "n": 96,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.20352527006172835,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "repeat": {
+            "n": 48,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.19726080246913574,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "size_17-25": {
+            "n": 113,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.20085627663061292,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "type_I": {
+            "n": 72,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.17402906378600821,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "size_9-16": {
+            "n": 75,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.20962345679012345,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "type_B": {
+            "n": 120,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.22311342592592592,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "novel_branch": {
+            "n": 48,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.20020254629629627,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "scope_reversal": {
+            "n": 48,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.22623456790123458,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "size_1-8": {
+            "n": 4,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.22129629629629627,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "role_swap": {
+            "n": 48,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.19512924382716051,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "depth5": {
+            "n": 96,
+            "valid_parse": 0.95,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.20588831018518522,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          }
+        },
+        "pairs": {
+          "scope_reversal": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 0,
+            "cross_swapped_joint_exact": 0
+          },
+          "role_swap": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 0,
+            "cross_swapped_joint_exact": 0
+          }
+        },
+        "params_sender": 0,
+        "params_receiver": 25077,
+        "N0_depth_reference": {
+          "depth4": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.19730324074074077,
+            "valid_parse": 0.95,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "depth5": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.19706597222222227,
+            "valid_parse": 0.95,
+            "wire_bits": 24,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          }
+        }
+      },
+      "random": {
+        "primary": 0,
+        "per_seed_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_metrics": {
+          "all": {
+            "n": 192,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.1650245949074074,
+            "wire_bits": 24,
+            "distinct_messages": 192,
+            "message_entropy": 7.584962500721181
+          },
+          "depth4": {
+            "n": 96,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.16684992283950617,
+            "wire_bits": 24,
+            "distinct_messages": 96,
+            "message_entropy": 6.58496250072116
+          },
+          "repeat": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.18614969135802467,
+            "wire_bits": 24,
+            "distinct_messages": 48,
+            "message_entropy": 5.5849625007211605
+          },
+          "size_17-25": {
+            "n": 113,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.17960095050803015,
+            "wire_bits": 24,
+            "distinct_messages": 113,
+            "message_entropy": 6.820178962415207
+          },
+          "type_I": {
+            "n": 72,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.27469778806584366,
+            "wire_bits": 24,
+            "distinct_messages": 72,
+            "message_entropy": 6.169925001442318
+          },
+          "size_9-16": {
+            "n": 75,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.1462716049382716,
+            "wire_bits": 24,
+            "distinct_messages": 75,
+            "message_entropy": 6.22881869049589
+          },
+          "type_B": {
+            "n": 120,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.09922067901234567,
+            "wire_bits": 24,
+            "distinct_messages": 120,
+            "message_entropy": 6.906890595608535
+          },
+          "novel_branch": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.19204282407407408,
+            "wire_bits": 24,
+            "distinct_messages": 48,
+            "message_entropy": 5.5849625007211605
+          },
+          "scope_reversal": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.10365547839506173,
+            "wire_bits": 24,
+            "distinct_messages": 48,
+            "message_entropy": 5.5849625007211605
+          },
+          "size_1-8": {
+            "n": 4,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.10486111111111111,
+            "wire_bits": 24,
+            "distinct_messages": 4,
+            "message_entropy": 2
+          },
+          "role_swap": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.17825038580246913,
+            "wire_bits": 24,
+            "distinct_messages": 48,
+            "message_entropy": 5.5849625007211605
+          },
+          "depth5": {
+            "n": 96,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.16319926697530862,
+            "wire_bits": 24,
+            "distinct_messages": 96,
+            "message_entropy": 6.58496250072116
+          }
+        },
+        "pairs": {
+          "scope_reversal": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 480,
+            "cross_swapped_joint_exact": 0
+          },
+          "role_swap": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 480,
+            "cross_swapped_joint_exact": 0
+          }
+        },
+        "params_sender": 0,
+        "params_receiver": 25077,
+        "N0_depth_reference": {
+          "depth4": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.18254629629629632,
+            "valid_parse": 1,
+            "wire_bits": 24,
+            "distinct_messages": 80,
+            "message_entropy": 6.321928094887356
+          },
+          "depth5": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.1847569444444445,
+            "valid_parse": 1,
+            "wire_bits": 24,
+            "distinct_messages": 80,
+            "message_entropy": 6.321928094887356
+          }
+        }
+      },
+      "no_channel": {
+        "primary": 0,
+        "per_seed_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_metrics": {
+          "all": {
+            "n": 192,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.15592447916666663,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "depth4": {
+            "n": 96,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.1609423225308642,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "repeat": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.18247492283950617,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "size_17-25": {
+            "n": 113,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.1758030154047853,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "type_I": {
+            "n": 72,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.2959490740740741,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "size_9-16": {
+            "n": 75,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.1302901234567901,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "type_B": {
+            "n": 120,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.07190972222222222,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "novel_branch": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.18961226851851848,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "scope_reversal": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.07586805555555556,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "size_1-8": {
+            "n": 4,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.075,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "role_swap": {
+            "n": 48,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.1757426697530864,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "depth5": {
+            "n": 96,
+            "valid_parse": 1,
+            "canonical_exact": 0,
+            "semantic_exact": 0,
+            "semantic_count": 0,
+            "semantic_agreement": 0.15090663580246913,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          }
+        },
+        "pairs": {
+          "scope_reversal": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 0,
+            "cross_swapped_joint_exact": 0
+          },
+          "role_swap": {
+            "pairs": 480,
+            "joint_exact": 0,
+            "message_discrimination": 0,
+            "cross_swapped_joint_exact": 0
+          }
+        },
+        "params_sender": 0,
+        "params_receiver": 25077,
+        "N0_depth_reference": {
+          "depth4": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.1806539351851852,
+            "valid_parse": 1,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          },
+          "depth5": {
+            "semantic_exact": 0,
+            "canonical_exact": 0,
+            "semantic_agreement": 0.18064236111111115,
+            "valid_parse": 1,
+            "wire_bits": 0,
+            "distinct_messages": 1,
+            "message_entropy": 0
+          }
+        }
+      }
+    },
+    "contrasts": [
+      {
+        "arm": "recurrent",
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "seed_count_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "holm_p": 1,
+        "supported_numeric": false
+      },
+      {
+        "arm": "attention",
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "seed_count_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "holm_p": 1,
+        "supported_numeric": false
+      },
+      {
+        "arm": "tree",
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "seed_count_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "holm_p": 1,
+        "supported_numeric": false
+      }
+    ],
+    "scope": "finite depth 4/5; model-assisted N2 frozen weights; numerical support alone is insufficient for productive causal reuse"
+  },
+  "local_audit": {
+    "result": "PASS",
+    "archive_sha256": "a2a9477a7499ac23b13544f8fcb7eb1ae9ec6903cb9081e40b167489a433e734",
+    "manifest_entries": 129,
+    "dataset_sha256": "490cf056e1cfabc115a92134c553a43c5eafa3426d1fc702fe18332b9ec34dfe",
+    "rows": 192,
+    "pairs": 48,
+    "cases": 120,
+    "independent_sender_replays": 11520,
+    "independent_receiver_replays": 23040,
+    "sender_mismatches": 0,
+    "receiver_mismatches": 0,
+    "metric_groups": 1440,
+    "independent_exact_signflip_p": [
+      1,
+      1,
+      1
+    ],
+    "torch": "2.10.0+cpu",
+    "scope": "Same weights, separate local vector semantics and explicit GRU/attention/bottom-up tree computation; not independent training or externally attested provider."
+  },
+  "artifacts": [
+    {
+      "id": 16297634626,
+      "name": "neura-n3-evidence",
+      "digest": "sha256:a2a9477a7499ac23b13544f8fcb7eb1ae9ec6903cb9081e40b167489a433e734",
+      "size_in_bytes": 228082,
+      "expires_at": "2027-03-09T14:58:50Z"
+    }
+  ],
+  "scope": "N3 verified execution with negative result for bounded deeper recursive productivity; no new fitting. All six arms zero exact semantic accuracy, no joint scope/role pair success."
+}

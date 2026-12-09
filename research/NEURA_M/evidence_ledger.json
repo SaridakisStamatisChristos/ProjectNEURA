@@ -336,8 +336,8 @@
       "gate_id": "N3",
       "predecessor_gate": "N2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Frozen learned N2 messages show bounded recursive productivity beyond strongest noncompositional controls on new depth 4–5 trees."
       ],
@@ -349,14 +349,21 @@
       "evidence": [
         "research/NEURA_N/n3_recursive.py",
         "research/NEURA_N/verify_n3.py",
-        ".github/workflows/neura-n3.yml"
+        ".github/workflows/neura-n3.yml",
+        "research/NEURA_N/n3_evidence.json"
       ],
       "verification": [
-        "Protocol preregistered; no N3 dataset or inference yet."
+        "Scoped CI success; frozen input generation deterministic and disjoint from all N0 records/aliases; independent truth-table and pair checks",
+        "120 frozen cases, 23,040 predictions, 0 new training events; independent local 11,520 sender and 23,040 receiver replays, zero mismatches; exact sign-flip p=1 for all three contrasts"
       ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Reconcile scoped N3 workflow; validate dataset and frozen case evidence, independent local replay, then qualify N3."
+      "limitations": [
+        "Finite depth 4/5 only, supplied AST/task grammar, N2 model-assisted training",
+        "Unequal architecture parameter counts; fixed within-arm capacity/context, low N2 shallow training accuracy",
+        "Message discrimination alone not semantic productivity; all pair joint exact counts zero",
+        "Same weights in independent local replay; external scientific independence not established"
+      ],
+      "next_action": "N4 observer grammar induction, fit independent observers on training messages only."
     },
     {
       "gate_id": "N4",
