@@ -376,8 +376,10 @@
         "Training-only semantic observer generalizes denotations and causal message reuse beyond memorization and shuffled controls"
       ],
       "preregistration_ref": "research/NEURA_N/n4_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
+      "source_commit": "a687afd9ab077589578ed93440cdcc0e9e6afc7b",
+      "run_ids": [
+        48332187625
+      ],
       "evidence": [
         "research/NEURA_N/n4_protocol.json",
         "research/NEURA_N/n4_observer.py",

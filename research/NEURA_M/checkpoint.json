@@ -207,9 +207,11 @@
       "gate": "N4",
       "status": "PARTIAL",
       "outcome": "NOT_TESTED",
-      "source_commit": null,
+      "source_commit": "a687afd9ab077589578ed93440cdcc0e9e6afc7b",
       "preregistration": "research/NEURA_N/n4_protocol.json",
-      "run_ids": [],
+      "run_ids": [
+        48332187625
+      ],
       "evidence": [
         "research/NEURA_N/n4_protocol.json",
         "research/NEURA_N/n4_observer.py",
@@ -629,7 +631,9 @@
     "gate": "N4",
     "kind": "scoped_ci",
     "workflow": ".github/workflows/neura-n4.yml",
-    "status": "PUSH_PENDING_RUN_RECONCILIATION",
+    "status": "QUEUED_OBSERVED",
+    "source_commit": "a687afd9ab077589578ed93440cdcc0e9e6afc7b",
+    "run_id": 48332187625,
     "expected_cases": 120
   }
 }
