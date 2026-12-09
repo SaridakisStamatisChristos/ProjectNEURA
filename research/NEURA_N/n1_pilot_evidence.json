@@ -1,0 +1,409 @@
+{
+  "run_id": 48196414842,
+  "job_id": 147937282225,
+  "source_commit": "d05a6ead26ac0fb400a471485dfec359ca67893b",
+  "training": {
+    "cases": 30,
+    "eval_events": 24300,
+    "phase": "pilot",
+    "train_events": 92160
+  },
+  "verification": {
+    "cases": 30,
+    "checks": {
+      "frozen_wire_audits": 24300,
+      "metric_comparisons": 1890,
+      "receiver_frozen_replays": 24300,
+      "sender_frozen_replays": 16200,
+      "training_wire_audits": 92160
+    },
+    "inference": {
+      "arm_heldout": {
+        "fixed_assisted": {
+          "aligned": 0.04456858410479923,
+          "canonical_exact": 0,
+          "mean_bits": 24,
+          "message_entropy_bits": 2.132595478573205,
+          "per_split_semantic": {
+            "alias_diagnostic": 0,
+            "composition": 0,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0.0010526315789473684
+          },
+          "semantic_agreement": 0.21505208333333337,
+          "semantic_exact": 0,
+          "valid_parse": 1
+        },
+        "fixed_reward": {
+          "aligned": 0.029380225189332025,
+          "canonical_exact": 0,
+          "mean_bits": 24,
+          "message_entropy_bits": 1.3626265849013721,
+          "per_split_semantic": {
+            "alias_diagnostic": 0,
+            "composition": 0,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0
+          },
+          "semantic_agreement": 0,
+          "semantic_exact": 0,
+          "valid_parse": 0
+        },
+        "no_channel_assisted": {
+          "aligned": 0.03464184695441615,
+          "canonical_exact": 0,
+          "mean_bits": 0,
+          "message_entropy_bits": 0,
+          "per_split_semantic": {
+            "alias_diagnostic": 0,
+            "composition": 0,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0.002105263157894737
+          },
+          "semantic_agreement": 0.22549768518518518,
+          "semantic_exact": 0,
+          "valid_parse": 1
+        },
+        "random_fixed_assisted": {
+          "aligned": 0.04106044461224078,
+          "canonical_exact": 0,
+          "mean_bits": 24,
+          "message_entropy_bits": 6.321928094887356,
+          "per_split_semantic": {
+            "alias_diagnostic": 0,
+            "composition": 0,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0.0010526315789473684
+          },
+          "semantic_agreement": 0.22159722222222217,
+          "semantic_exact": 0,
+          "valid_parse": 1
+        },
+        "variable_assisted": {
+          "aligned": 0.04456858410479923,
+          "canonical_exact": 0,
+          "mean_bits": 22.766250000000003,
+          "message_entropy_bits": 1.208118262728106,
+          "per_split_semantic": {
+            "alias_diagnostic": 0,
+            "composition": 0,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0.0010526315789473684
+          },
+          "semantic_agreement": 0.21505208333333337,
+          "semantic_exact": 0,
+          "valid_parse": 1
+        },
+        "variable_reward": {
+          "aligned": 0.04847476112799738,
+          "canonical_exact": 0,
+          "mean_bits": 22.66875,
+          "message_entropy_bits": 1.292444256766651,
+          "per_split_semantic": {
+            "alias_diagnostic": 0,
+            "composition": 0,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0
+          },
+          "semantic_agreement": 0,
+          "semantic_exact": 0,
+          "valid_parse": 0
+        }
+      },
+      "primary_contrasts": [
+        {
+          "a": "variable_reward",
+          "b": "fixed_reward",
+          "ci_pp": [
+            0,
+            0
+          ],
+          "delta_pp": 0,
+          "holm_p": 1,
+          "p": 1,
+          "seed_deltas_pp": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supported": false
+        },
+        {
+          "a": "variable_assisted",
+          "b": "fixed_assisted",
+          "ci_pp": [
+            0,
+            0
+          ],
+          "delta_pp": 0,
+          "holm_p": 1,
+          "p": 1,
+          "seed_deltas_pp": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supported": false
+        }
+      ]
+    },
+    "malformed_wire_rejections": 7,
+    "phase": "pilot",
+    "result": "PASS",
+    "scope": "independent NumPy GRU frozen greedy replay, independent prefix stack semantics and reward/wire accounting; not independent full optimizer trajectory, process sandbox or external replication"
+  },
+  "case_primary": [
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 21.084375,
+      "seconds": 1.6728414309999948,
+      "seed": 6201
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.2152681829999992,
+      "seed": 6201
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 17.831249999999997,
+      "seconds": 0.8300484580000003,
+      "seed": 6201
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.8336518159999997,
+      "seed": 6201
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.3668585369999988,
+      "seed": 6201
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.29514868900000124,
+      "seed": 6201
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.2219090359999996,
+      "seed": 6202
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.230367452000003,
+      "seed": 6202
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.8349602810000007,
+      "seed": 6202
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.8413039320000024,
+      "seed": 6202
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.3668203910000045,
+      "seed": 6202
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.2770940500000023,
+      "seed": 6202
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.2180355489999997,
+      "seed": 6203
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.208584107,
+      "seed": 6203
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.8344837490000003,
+      "seed": 6203
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.8381943400000011,
+      "seed": 6203
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.36702684499999805,
+      "seed": 6203
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.2820589829999989,
+      "seed": 6203
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 20.259375,
+      "seconds": 1.2361110770000039,
+      "seed": 6204
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.2392026409999986,
+      "seed": 6204
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.8392320840000025,
+      "seed": 6204
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.9026208579999988,
+      "seed": 6204
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.3609455699999984,
+      "seed": 6204
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.27714303699999476,
+      "seed": 6204
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.2126235410000064,
+      "seed": 6205
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.2163613860000027,
+      "seed": 6205
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.834504686999999,
+      "seed": 6205
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.8423858449999955,
+      "seed": 6205
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.37267267899999723,
+      "seed": 6205
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.2884141999999983,
+      "seed": 6205
+    }
+  ],
+  "artifact": {
+    "id": 16233892865,
+    "name": "neura-n1-pilot-evidence",
+    "size_in_bytes": 5841300,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16233892865",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16233892865/zip",
+    "expired": false,
+    "created_at": "2026-12-09T00:30:01Z",
+    "expires_at": "2027-03-09T00:29:06Z",
+    "updated_at": "2026-12-09T00:30:01Z",
+    "digest": "sha256:3d634fd85d5129fe034f44399b9ed41e5601a02bb1f473b0ee766db8e57e0b83",
+    "workflow_run": {
+      "id": 48196414842,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "d05a6ead26ac0fb400a471485dfec359ca67893b"
+    }
+  },
+  "scope": "Five-seed exploratory pilot; no confirmatory claim. Frozen protocol and seed ranges unchanged."
+}
