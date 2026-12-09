@@ -502,7 +502,10 @@
         "research/NEURA_O/o1_protocol.json",
         "research/NEURA_O/o1_adversarial.py",
         "research/NEURA_O/o1_qualification.json",
-        "research/NEURA_O/o1_confirm_protocol.json"
+        "research/NEURA_O/o1_confirm_protocol.json",
+        "research/NEURA_O/o1_confirm.py",
+        "research/NEURA_O/verify_o1_confirm.py",
+        ".github/workflows/neura-o1-confirm.yml"
       ],
       "verification": [
         "25 local CPU runs",
@@ -512,7 +515,8 @@
         "Scoped CI passed; 10 SHA256SUMS entries and archive digest checked; 172/172 logical arrays bit-identical to local runs; independent replay matched all metrics exactly.",
         "Poisoned observer values and held-out targets; identical predictions and representations in three discovery arms for seed 7101.",
         "Predictive and intervention error advantages persisted in every paired seed against both primary and wider controls; no significance claim.",
-        "Prior bounded O1 execution qualified at 6b3e904c34286adb468bab8c43398c62baa06f5f; full §4.3 seed confirmation opened prospectively without changing the historical outcome."
+        "Prior bounded O1 execution qualified at 6b3e904c34286adb468bab8c43398c62baa06f5f; full §4.3 seed confirmation opened prospectively without changing the historical outcome.",
+        "Confirmation verifier locally exercised against complete existing pilot outputs (40 models / 172 arrays), replay PASS; this is a code check, not new confirmation evidence."
       ],
       "failures": [
         "Preregistered factor probe criterion vs PCA failed",
@@ -532,8 +536,8 @@
         "Capacity sensitivity uses same data and seeds; 0.55% trainable parameter difference, different architecture.",
         "CI raw artifact expires 2027-03-09; retain/download or durably archive before expiry. All source, preregistration, compact results and checksums committed."
       ],
-      "next_action": "Execute 20 disjoint paired confirmation seeds with original fixed protocols and retain raw outputs, then reconcile O1 before O2.",
-      "confirmation_status": "PREREGISTERED"
+      "next_action": "Observe exact-head O1 confirmation workflow, verify all raw arrays and paired inference; qualify O1 before O2.",
+      "confirmation_status": "CI_PENDING"
     },
     {
       "gate_id": "O2",

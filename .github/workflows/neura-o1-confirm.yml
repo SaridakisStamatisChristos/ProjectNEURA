@@ -1,0 +1,51 @@
+name: NEURA O1 disjoint seed confirmation
+on:
+  push:
+    branches: [research/campaign-m-t]
+    paths:
+      - '.github/workflows/neura-o1-confirm.yml'
+      - 'research/NEURA_O/o1_confirm.py'
+      - 'research/NEURA_O/verify_o1_confirm.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  confirm:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: Recover immutable O0 artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p o0-data o1-confirm
+          gh run download 48335894411 --repo "$GITHUB_REPOSITORY" --name neura-o0-world --dir o0-data
+          (cd o0-data && sha256sum -c SHA256SUMS)
+      - name: Execute disjoint seed confirmation and independent replay
+        run: |
+          python -m pip install --only-binary=:all: torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --only-binary=:all: numpy==2.3.5
+          git rev-parse HEAD > o1-confirm/runtime.txt
+          python --version >> o1-confirm/runtime.txt
+          python -m pip freeze > o1-confirm/environment.txt
+          cp research/NEURA_O/o1_confirm_protocol.json o1-confirm/
+          python research/NEURA_O/o1_confirm.py --protocol o1-confirm/o1_confirm_protocol.json --data o0-data --out o1-confirm/primary --arm-group primary
+          python research/NEURA_O/o1_confirm.py --protocol o1-confirm/o1_confirm_protocol.json --data o0-data --out o1-confirm/capacity --arm-group capacity
+          python research/NEURA_O/verify_o1_confirm.py --protocol o1-confirm/o1_confirm_protocol.json --data o0-data --root o1-confirm
+          (cd o1-confirm && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: neura-o1-disjoint-confirmation
+          path: o1-confirm/
+          retention-days: 90
