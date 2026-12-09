@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "gate": "O5",
+  "predecessor": "d16581c9eb74647900a00dfa42fe0df5ba3e282c",
+  "scope": "Qualification of the bounded O3/O4 reciprocal coupling abstraction, independent new data streams and a separately coded scalar environment reference. No new claim of language, ontology or human conceptual understanding. Explicit non-identifiability theorem for balanced observational aliases only.",
+  "inputs": {
+    "o3": {
+      "id": 16310528421,
+      "sha256": "64b3f8ed732af7a1ea3190cfa735b9814074f81b5533cf0cd961c3bad973ae93"
+    },
+    "o4": {
+      "id": 16311784751,
+      "sha256": "7355043c292568d2bf967195d220158c7caf02d0444906dfcbe38e2b474031d3"
+    }
+  },
+  "pilot_seeds": [
+    7501,
+    7502,
+    7503,
+    7504,
+    7505
+  ],
+  "confirm_seeds": [
+    7511,
+    7512,
+    7513,
+    7514,
+    7515,
+    7516,
+    7517,
+    7518,
+    7519,
+    7520,
+    7521,
+    7522,
+    7523,
+    7524,
+    7525,
+    7526,
+    7527,
+    7528,
+    7529,
+    7530
+  ],
+  "paired_prior_offsets": {
+    "o3": -200,
+    "o4": -100
+  },
+  "data": "Fresh RNG streams per seed/split. Train 256, test 128 each in iid, reversal, independent, extrapolation, alias_base. Train and iid mass classes LL,LH,HL, reversal/independent/extrapolation/alias HH. Coupling magnitude .2-.6 except extrapolation .7-.9; balanced random signs. Sensor uses same opaque Hadamard matrix, noise SD .08 (four times O3/O4), nuisance2 normal. Train/iid nuisance1=3*c+N(0,.03), reversal nuisance1=-3*c+N(0,.03), independent/extrapolation/alias nuisance1 independent normal SD1.3. Test query uniform[-1,1]^2; independent context q ±1, bias [-.5,.5], scale [.5,1.5].",
+  "training": "Two capacity matched full 14x2 ridge predictors lambda=.1. Spurious fit train data as observed; deconfounded fit identical training states, outcomes and calibration with nuisance1 deterministically permuted using seed [seed,7598], preserving marginal but breaking association. No held-out adaptation. Frozen O3 W+C128 predicts from raw stress observations. Frozen O4 learned direction and budget32 class and energy heads reused without any retraining. No-coupling analytic oracle sees true m,n but not c. No-channel constant energy baseline is mean O4 training energy (not O5 test).",
+  "alias": "For 128 fresh HH base scenes mask off-diagonal coupling at calibration (replace c by zero in both mixed sensor channels, preserve same noise and independent nuisance). Construct exact +c/-c pairs with identical observations, public query and context, distinct outcomes. Independent evaluator proves and tests per-pair average squared prediction error per output >= c^2*(u0^2+u1^2)/2, equality for no-coupling oracle. Binary sign under unit cross-action has exact balanced 50% ceiling for any identical-input deterministic prediction; stochastic independent predictions have same expected bound. Verify all pairs and predictions, preserve explicit witness arrays.",
+  "hypotheses": [
+    "Deconfounded vs spurious on reversal prediction MSE >=10% reduction.",
+    "Deconfounded vs spurious on independent nuisance prediction MSE >=10% reduction.",
+    "Frozen O3 predictor reduces MSE >=10% versus no-coupling oracle on extrapolation.",
+    "Frozen O4 classification on reversal >.80 accuracy.",
+    "Frozen O4 energy prediction on reversal reduces MSE >=10% vs constant baseline."
+  ],
+  "inference": "Five paired margins .9*spurious_mse-deconfounded_mse (reversal, independent); .9*no_coupling_mse-frozen_mse (extrapolation); reversal class accuracy-.8; .9*constant_energy_mse-frozen_energy_mse (reversal). 20 confirm seeds; exact sign test; 10000 paired bootstrap draws seed7599; Holm 5. Each supported iff median margin>0, 95% CI lower>0, adjusted p<.05. Joint outcome supported only if all five; alias theorem reported separately regardless of results. Pilot descriptive; no tuning. IID, correlation coefficients, other splits, alias model losses descriptive.",
+  "verification": "Verify predecessor archives and manifest; source hashes, full datasets/weights/predictions, scalar independently coded environment and feature evaluator, ridge normal equation replay, frozen head replay, split and state identity disjointness with O3/O4, poisoning checks and paired inference; exact input alias witness and bound/equality tests. Same-host local reexecution, external independence not claimed.",
+  "next_gate": "P0 only after O5 verified and Campaign O closure committed."
+}

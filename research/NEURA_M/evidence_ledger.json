@@ -656,17 +656,25 @@
       "gate_id": "O5",
       "predecessor_gate": "O4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "RUNNING",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
+      "hypotheses": [
+        "Deconfounded vs spurious on reversal prediction MSE >=10% reduction.",
+        "Deconfounded vs spurious on independent nuisance prediction MSE >=10% reduction.",
+        "Frozen O3 predictor reduces MSE >=10% versus no-coupling oracle on extrapolation.",
+        "Frozen O4 classification on reversal >.80 accuracy.",
+        "Frozen O4 energy prediction on reversal reduces MSE >=10% vs constant baseline."
+      ],
+      "preregistration_ref": "research/NEURA_O/o5_protocol.json",
       "source_commit": null,
       "run_ids": [],
-      "evidence": [],
+      "evidence": [
+        "research/NEURA_O/o5_protocol.json"
+      ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Execute preregistered stress tests and observational alias witnesses; verify."
     },
     {
       "gate_id": "P0",
