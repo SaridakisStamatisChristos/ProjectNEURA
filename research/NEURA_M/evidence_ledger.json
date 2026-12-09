@@ -415,12 +415,15 @@
       "source_commit": null,
       "run_ids": [],
       "evidence": [
-        "research/NEURA_N/n5_protocol.json"
+        "research/NEURA_N/n5_protocol.json",
+        "research/NEURA_N/n5_qualification.py",
+        "research/NEURA_N/n5_adversarial.py",
+        ".github/workflows/neura-n5.yml"
       ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Implement cross-gate semantic replay, split confounds, alias invariance, fixed grammar and exhaustive bounded adversarial substitutions."
+      "next_action": "Reconcile scoped N5 crossgate and adversarial jobs, validate artifacts and qualify Campaign N."
     },
     {
       "gate_id": "O0",
