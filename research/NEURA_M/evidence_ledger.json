@@ -344,13 +344,17 @@
       "preregistration_ref": "research/NEURA_N/n3_protocol.json",
       "source_commit": null,
       "run_ids": [],
-      "evidence": [],
+      "evidence": [
+        "research/NEURA_N/n3_recursive.py",
+        "research/NEURA_N/verify_n3.py",
+        ".github/workflows/neura-n3.yml"
+      ],
       "verification": [
         "Protocol preregistered; no N3 dataset or inference yet."
       ],
       "failures": [],
       "limitations": [],
-      "next_action": "Implement deterministic stress dataset and verifier, freeze data before all 120 frozen model replays."
+      "next_action": "Reconcile scoped N3 workflow; validate dataset and frozen case evidence, independent local replay, then qualify N3."
     },
     {
       "gate_id": "N4",
