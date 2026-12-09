@@ -305,7 +305,7 @@
       ],
       "failures": [],
       "limitations": [],
-      "next_action": "Implement N2 runner and separate verifier; execute five-seed pilot, then frozen 20-seed confirmation."
+      "next_action": "Reconcile scoped N2 pilot workflow from the implementation commit; inspect all five seed jobs, artifacts, frozen replay and semantic checks. Do not start confirmation before pilot verification."
     },
     {
       "gate_id": "N3",

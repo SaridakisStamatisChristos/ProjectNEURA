@@ -339,7 +339,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Implement N2 runner and separate verifier; execute five-seed pilot, then frozen 20-seed confirmation.",
+  "next_action": "Reconcile scoped N2 pilot workflow from the implementation commit; inspect all five seed jobs, artifacts, frozen replay and semantic checks. Do not start confirmation before pilot verification.",
   "governing_specification": "Project_NEURA_Master_Research_Continuation_Specification_v2.0.md (user Library; §6 and §4)",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -351,5 +351,19 @@
     "historical_release_digest": "metadata matches, raw bytes not redownloaded this session",
     "local_git": "DNS failure; connector available",
     "external_independence": "not established"
+  },
+  "pending_operation": {
+    "kind": "scoped_ci",
+    "workflow": ".github/workflows/neura-n2-pilot.yml",
+    "trigger": "push of N2 source and workflow",
+    "expected_seeds": [
+      6501,
+      6502,
+      6503,
+      6504,
+      6505
+    ],
+    "status": "PENDING_RECONCILIATION",
+    "note": "source commit is this checkpoint's commit; recover actual run ID by head SHA"
   }
 }
