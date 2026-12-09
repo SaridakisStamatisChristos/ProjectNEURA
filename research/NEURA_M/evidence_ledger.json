@@ -588,17 +588,22 @@
       "gate_id": "O3",
       "predecessor_gate": "O2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "RUNNING",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
+      "hypotheses": [
+        "At budget128 on HH new_test, continual MSE <= 90% frozen MSE.",
+        "At budget128 on old_test, continual MSE <= frozen MSE + .001 (absolute units)."
+      ],
+      "preregistration_ref": "research/NEURA_O/o3_protocol.json",
       "source_commit": null,
       "run_ids": [],
-      "evidence": [],
+      "evidence": [
+        "research/NEURA_O/o3_protocol.json"
+      ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Implement and execute frozen O3 protocol; verify actual outputs."
     },
     {
       "gate_id": "O4",

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "gate": "O3",
+  "predecessor": "da8a55697559c7c79eae1593cae6e2564757847c",
+  "scope": "New controlled two-object kinematic extension inspired by O0; not reuse or retraining of O1/O2 neural weights. New reciprocal cross-object coupling absent from baseline, distinct from a new numeric mass value. Opaque mixed noisy calibration observations; predictive regression only, no concept labels as inputs except explicit oracle. Fixed action-feature factorization is an inductive bias. No communication or strict reward-only claim.",
+  "pilot_seeds": [
+    7301,
+    7302,
+    7303,
+    7304,
+    7305
+  ],
+  "confirm_seeds": [
+    7311,
+    7312,
+    7313,
+    7314,
+    7315,
+    7316,
+    7317,
+    7318,
+    7319,
+    7320,
+    7321,
+    7322,
+    7323,
+    7324,
+    7325,
+    7326,
+    7327,
+    7328,
+    7329,
+    7330
+  ],
+  "split": {
+    "old_train": 256,
+    "old_test": 128,
+    "new_train": 128,
+    "new_test": 128,
+    "new_shift": 128,
+    "value_shift": 128,
+    "description": "Independent RNG streams by seed and split; old coupling zero, new coupling sign uniform and magnitude .2-.6. Train mass inverse-response class combinations LL,LH,HL; new_test and new_shift HH; new_shift magnitude .7-.9; value_shift novel numeric own response range 1.5-1.8 with coupling zero. Independent continuous draws; observer checks exact identity disjointness. Nuisance independent normal; calibration noise normal .02."
+  },
+  "generator": "Two objects with own response coefficients a,b; hidden coupling c; velocity response y=(a*u0+c*u1,c*u0+b*u1); random uniform query actions [-1,1]. Observed four calibration components of the response matrix mixed by a fixed orthogonal 4x4 Hadamard matrix plus Gaussian noise, append two nuisance features. No labels or factors in learned input.",
+  "budgets": [
+    8,
+    32,
+    128
+  ],
+  "arms": [
+    "frozen",
+    "limited",
+    "continual",
+    "oracle"
+  ],
+  "training": "Ridge lambda=.1, features [u0,u1,outer(u,x)]; frozen train old only. Limited residual head in fixed rank-two left singular subspace of baseline sensor coefficient matrix. Continual residual full features, paired new examples and equal old replay prefix; limited receives identical replay. Oracle noiseless analytic factor access. No validation/test tuning. Keep raw observed features, actions, outcomes, observer factors, weights and predictions. Compare parameter counts (28 full, 12 limited residual, no free oracle parameters).",
+  "hypotheses": [
+    "At budget128 on HH new_test, continual MSE <= 90% frozen MSE.",
+    "At budget128 on old_test, continual MSE <= frozen MSE + .001 (absolute units)."
+  ],
+  "inference": "Two paired margins .9*frozen_mse-continual_mse and .001+frozen_old_mse-continual_old_mse. For each 20 confirm seeds, exact one-sided sign test, 10000 bootstrap draws seed7399, Holm across 2. Support iff median margin>0, 95% CI lower>0, adjusted p<.05 for both. Pilot descriptive only; confirm fixed prospectively and disjoint. Limited, oracle, value shift and extrapolation secondary; report all budgets and splits.",
+  "verification": "Independent scalar physics evaluator, regenerate identities from raw latent arrays, exact split rules, ridge residual normal-equation replay for all fits, predictions and MSE separately checked, held-out outcome poisoning must not change fitted coefficients. Archive manifest, source commit, dependency/platform and runtime. No external replication.",
+  "next_gate": "O4 only after O3 artifact and checks pass."
+}

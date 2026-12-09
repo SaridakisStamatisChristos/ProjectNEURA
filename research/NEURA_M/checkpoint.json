@@ -7,9 +7,9 @@
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
   "verified_count": 15,
-  "partial_count": 0,
+  "partial_count": 1,
   "blocked_count": 0,
-  "pending_count": 33,
+  "pending_count": 32,
   "last_verified": "O2",
   "next_gate": "O3",
   "ledger": "research/NEURA_M/evidence_ledger.json",
@@ -321,6 +321,16 @@
       ],
       "source_commit": "bac4eff3c7d0a92da191454f463c56afa2467cea",
       "confirmation_status": "VERIFIED"
+    },
+    {
+      "gate": "O3",
+      "status": "RUNNING",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_O/o3_protocol.json",
+      "evidence": [
+        "research/NEURA_O/o3_protocol.json"
+      ],
+      "run_ids": []
     }
   ],
   "artifacts": [
@@ -844,7 +854,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "O3: recover the governing O3 novel concept exposure requirements, preregister a prospective protocol, introduce a genuinely new factor, relation or affordance after baseline training, and compare frozen, limited-adaptation, continual learning and oracle controls on unused combinations with no test leakage.",
+  "next_action": "Implement and execute frozen O3 protocol; verify actual outputs.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -866,7 +876,10 @@
     "manifest_entries": 33,
     "location": "Downloadable chat artifact, not committed to repository and not a release. Local audit scripts/results included. GitHub raw artifact expiry remains unresolved unless bundle independently retained."
   },
-  "current_operation": null,
+  "current_operation": {
+    "gate": "O3",
+    "phase": "preregistered"
+  },
   "campaign_o1_downloadable_archive": {
     "name": "NEURA_O1_qualified_evidence.zip",
     "sha256": "5174c659e7e4ec8ca58f3c5bb3867932ecdfcbdf69f38b7b1d186995848cdbed"
