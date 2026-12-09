@@ -219,17 +219,33 @@
       "gate_id": "N0",
       "predecessor_gate": "M5",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
-      "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "hypotheses": [
+        "N0 defines the environment; no learned-language hypothesis tested."
+      ],
+      "preregistration_ref": "research/NEURA_N/n0_protocol.json",
+      "source_commit": "482e66323c9226cca4b63700898f9c088d18f2fd",
+      "run_ids": [
+        48195385163,
+        48195514019
+      ],
+      "evidence": [
+        "research/NEURA_N/n0_evidence.json",
+        "research/NEURA_N/n0_failed_generation_v1.json",
+        "research/NEURA_N/n0_environment.py",
+        "research/NEURA_N/verify_n0.py"
+      ],
+      "verification": [
+        "770 globally distinct canonical and semantic primary states; 40 excluded equivalence diagnostics; 87,480 exact truth-table comparisons; 22 strata; 8 invalid syntax rejections and 7 role/equivalence witnesses; deterministic byte regeneration."
+      ],
+      "failures": [
+        "V1 generation exhausted shallow Boolean composition quota; revised operator holdouts and quotas prospectively before learning. Original failure retained."
+      ],
+      "limitations": [
+        "Fixed finite task algebra, deliberately restricted chain-shaped shallow train trees. Semantic deduplication creates a selected, nonuniform dataset. Same-provider independent reference, no external replication. Raw artifact expires unless separately archived."
+      ],
+      "next_action": "N1 autoregressive learned sender/receiver; freeze budgets, pilot and confirmatory seed policy and reward-only/model-assisted controls."
     },
     {
       "gate_id": "N1",
