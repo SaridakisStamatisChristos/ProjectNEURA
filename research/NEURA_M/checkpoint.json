@@ -2,16 +2,16 @@
   "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "5371bb1f6a6d50079ae88d0aefeee687b26750f0",
+  "verified_evidence_parent": "c06d3f291a4633f282ea68b3274a24c378ae7122",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 17,
-  "partial_count": 1,
+  "verified_count": 18,
+  "partial_count": 0,
   "blocked_count": 0,
   "pending_count": 30,
-  "last_verified": "O4",
-  "next_gate": "O5",
+  "last_verified": "O5",
+  "next_gate": "P0",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -358,13 +358,22 @@
     },
     {
       "gate": "O5",
-      "status": "RUNNING",
-      "outcome": "NOT_TESTED",
+      "status": "VERIFIED",
+      "outcome": "SUPPORTED_BOUNDED",
       "preregistration": "research/NEURA_O/o5_protocol.json",
       "evidence": [
-        "research/NEURA_O/o5_protocol.json"
+        "research/NEURA_O/o5_protocol.json",
+        "research/NEURA_O/o5_stress.py",
+        "research/NEURA_O/verify_o5.py",
+        "research/NEURA_O/o5_alias_theorem.md",
+        ".github/workflows/neura-o5.yml",
+        "research/NEURA_O/o5_evidence.json",
+        "research/NEURA_O/CAMPAIGN_O_QUALIFICATION.md"
       ],
-      "run_ids": []
+      "run_ids": [
+        48361404035
+      ],
+      "source_commit": "c06d3f291a4633f282ea68b3274a24c378ae7122"
     }
   ],
   "artifacts": [
@@ -897,16 +906,25 @@
       "sha256": "7355043c292568d2bf967195d220158c7caf02d0444906dfcbe38e2b474031d3",
       "expires_at": "2027-03-09T17:20:07Z",
       "source_commit": "5371bb1f6a6d50079ae88d0aefeee687b26750f0"
+    },
+    {
+      "gate": "O5",
+      "run_id": 48361404035,
+      "artifact_id": 16314085724,
+      "name": "neura-o5-qualification",
+      "sha256": "35eca96a6edc4a7f342e9e06f177dc4f183a5df6930c8d46a87a22fafb98045b",
+      "expires_at": "2027-03-09T17:25:16Z",
+      "source_commit": "c06d3f291a4633f282ea68b3274a24c378ae7122"
     }
   ],
-  "scope": "M0–O4 execution-qualified (17/48); O4 bounded frozen abstraction transfer supported.",
+  "scope": "M0–O5 execution-qualified (18/48); all six Campaign O gates closed. O3–O5 bounded physical abstraction results supported, O2 communication negative and restricted alias non-identifiability proved.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Raw GitHub Actions artifacts expire March 2027; retain/download or archive durably before expiration. Curated case data, manifests, code, statistical results and proof committed.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Execute preregistered stress tests and observational alias witnesses; verify.",
+  "next_action": "P0: recover Campaign P requirements from the governing master specification, freeze population experiment protocol and proceed only on a separate research branch; Campaign O complete. Do not start P without continuation scope.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -928,12 +946,16 @@
     "manifest_entries": 33,
     "location": "Downloadable chat artifact, not committed to repository and not a release. Local audit scripts/results included. GitHub raw artifact expiry remains unresolved unless bundle independently retained."
   },
-  "current_operation": {
-    "gate": "O5",
-    "phase": "preregistered"
-  },
+  "current_operation": null,
   "campaign_o1_downloadable_archive": {
     "name": "NEURA_O1_qualified_evidence.zip",
     "sha256": "5174c659e7e4ec8ca58f3c5bb3867932ecdfcbdf69f38b7b1d186995848cdbed"
+  },
+  "campaign_o_downloadable_archive": {
+    "filename": "NEURA_Campaign_O_evidence.zip",
+    "sha256": "312b41bb8b9eec5bdc222df3dd55c5ed1bd0fb7b5962fc1334b3d6e9c1105a9f",
+    "bytes": 119781459,
+    "scope": "Eight original successful Campaign O CI ZIPs, O3–O5 summaries and report, 15 manifest entries",
+    "status": "LOCAL_DOWNLOADABLE_CANDIDATE_NOT_REMOTE_RELEASE"
   }
 }

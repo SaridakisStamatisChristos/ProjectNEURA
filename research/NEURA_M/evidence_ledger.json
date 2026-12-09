@@ -656,8 +656,8 @@
       "gate_id": "O5",
       "predecessor_gate": "O4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "RUNNING",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
       "hypotheses": [
         "Deconfounded vs spurious on reversal prediction MSE >=10% reduction.",
         "Deconfounded vs spurious on independent nuisance prediction MSE >=10% reduction.",
@@ -666,15 +666,29 @@
         "Frozen O4 energy prediction on reversal reduces MSE >=10% vs constant baseline."
       ],
       "preregistration_ref": "research/NEURA_O/o5_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [
-        "research/NEURA_O/o5_protocol.json"
+      "source_commit": "c06d3f291a4633f282ea68b3274a24c378ae7122",
+      "run_ids": [
+        48361404035
       ],
-      "verification": [],
+      "evidence": [
+        "research/NEURA_O/o5_protocol.json",
+        "research/NEURA_O/o5_stress.py",
+        "research/NEURA_O/verify_o5.py",
+        "research/NEURA_O/o5_alias_theorem.md",
+        ".github/workflows/neura-o5.yml",
+        "research/NEURA_O/o5_evidence.json",
+        "research/NEURA_O/CAMPAIGN_O_QUALIFICATION.md"
+      ],
+      "verification": [
+        "Exact-source scoped CI PASS; predecessor O3/O4 archive digests and manifest verified; artifact digest, 31 manifest entries and exact source blobs locally checked.",
+        "Independent scalar evaluator 547755 checks; 22400 new latent states disjoint from 35200 prior states; 3200 exact aliases and midpoint lower bound/equality PASS.",
+        "Full local producer replay 3150/3150 arrays bit exact, 50 poisoning repeats passed. All five preregistered stress contrasts supported across all 20 confirmation seeds."
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Execute preregistered stress tests and observational alias witnesses; verify."
+      "limitations": [
+        "Fourfold sensor-noise stress in same controlled linear world. Nuisance reversal also shifts mass composition relative to IID; matched within-split comparisons isolate train-control effect, not pure reversal effect relative to IID. Permutation preserves nuisance marginal but does not guarantee sample independence. O3/O4 weights frozen, O5 fresh data but paired prior model lineages. Exact alias theorem conditional on balanced opposite signs and no extra correlated information; does not prohibit learning with additional observations. No unrestricted concept or language claim, novelty unchecked, no proof-assistant certificate or external provider independence. CI artifacts expire March 2027."
+      ],
+      "next_action": "P0: recover Campaign P requirements from the governing master specification, freeze population experiment protocol and proceed only on a separate research branch; Campaign O complete. Do not start P without continuation scope."
     },
     {
       "gate_id": "P0",
