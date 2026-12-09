@@ -553,8 +553,10 @@
         "On combined split pixel arm in view1 improves reconstruction at least 10%, reference/affordance at least 0.05 absolute vs shuffled-pixel and silent controls, and exact three-symbol cross-view agreement at least 0.8. Report intervention delta error, not proof of concept semantics."
       ],
       "preregistration_ref": "research/NEURA_O/o2_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
+      "source_commit": "905e6b6352dda92059211e2f1670fb1e035501bd",
+      "run_ids": [
+        48349736703
+      ],
       "evidence": [
         "research/NEURA_O/o2_communicate.py",
         "research/NEURA_O/verify_o2.py",
@@ -563,7 +565,7 @@
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Observe scoped O2 pilot CI, recover immutable output, independently replay metrics and conduct adversarial checks before disjoint confirmation."
+      "next_action": "Recover exact O2 pilot run 48349736703 from source 905e6b6352dda92059211e2f1670fb1e035501bd; inspect conclusion, download artifact, verify manifests and independently replay results. Then address adversarial model replay and disjoint seed confirmation."
     },
     {
       "gate_id": "O3",
