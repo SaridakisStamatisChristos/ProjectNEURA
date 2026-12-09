@@ -315,9 +315,10 @@
         ".github/workflows/neura-o2-confirm.yml"
       ],
       "run_ids": [
-        48349736703
+        48349736703,
+        48350779761
       ],
-      "source_commit": "905e6b6352dda92059211e2f1670fb1e035501bd"
+      "source_commit": "bac4eff3c7d0a92da191454f463c56afa2467cea"
     }
   ],
   "artifacts": [
@@ -832,7 +833,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Observe exact-head O2 confirmation run, verify artifacts/model replay/poisoning and paired inference; qualify only if verification gates pass.",
+  "next_action": "Recover O2 confirmation run 48350779761 from exact source bac4eff3c7d0a92da191454f463c56afa2467cea; inspect conclusion, verify raw artifact, replay model/metrics and inference; preserve any failures and qualify only after all checks. Next O3 only after O2 qualification.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -847,10 +848,10 @@
   },
   "pending_operation": {
     "gate": "O2",
-    "status": "CONFIRMATION_CI_PENDING",
-    "workflow": ".github/workflows/neura-o2-confirm.yml",
-    "preregistration_commit": "265447f542161dc0c260d948f76db5f4200d9f19",
-    "next_action": "Observe exact-head O2 confirmation run, verify artifacts/model replay/poisoning and paired inference; qualify only if verification gates pass."
+    "status": "CONFIRMATION_CI_IN_PROGRESS",
+    "run_id": 48350779761,
+    "source_commit": "bac4eff3c7d0a92da191454f463c56afa2467cea",
+    "next_action": "Recover O2 confirmation run 48350779761 from exact source bac4eff3c7d0a92da191454f463c56afa2467cea; inspect conclusion, verify raw artifact, replay model/metrics and inference; preserve any failures and qualify only after all checks. Next O3 only after O2 qualification."
   },
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
@@ -862,7 +863,9 @@
   },
   "current_operation": {
     "gate": "O2",
-    "status": "CONFIRMATION_CI_PENDING"
+    "status": "CONFIRMATION_CI_IN_PROGRESS",
+    "run_id": 48350779761,
+    "source_commit": "bac4eff3c7d0a92da191454f463c56afa2467cea"
   },
   "campaign_o1_downloadable_archive": {
     "name": "NEURA_O1_qualified_evidence.zip",

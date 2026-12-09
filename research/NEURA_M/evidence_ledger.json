@@ -553,9 +553,10 @@
         "On combined split pixel arm in view1 improves reconstruction at least 10%, reference/affordance at least 0.05 absolute vs shuffled-pixel and silent controls, and exact three-symbol cross-view agreement at least 0.8. Report intervention delta error, not proof of concept semantics."
       ],
       "preregistration_ref": "research/NEURA_O/o2_protocol.json",
-      "source_commit": "905e6b6352dda92059211e2f1670fb1e035501bd",
+      "source_commit": "bac4eff3c7d0a92da191454f463c56afa2467cea",
       "run_ids": [
-        48349736703
+        48349736703,
+        48350779761
       ],
       "evidence": [
         "research/NEURA_O/o2_communicate.py",
@@ -576,7 +577,7 @@
         "Pilot screens fail. Learned kinematic representations are duplicated across views and their 1.0 agreement is not a visual invariance result. Silent control has strong shared context. Joint training not reward-only or independent model provider. Model-weight replay and confirmation pending.",
         "Artifact expires March 2027."
       ],
-      "next_action": "Observe exact-head O2 confirmation run, verify artifacts/model replay/poisoning and paired inference; qualify only if verification gates pass."
+      "next_action": "Recover O2 confirmation run 48350779761 from exact source bac4eff3c7d0a92da191454f463c56afa2467cea; inspect conclusion, verify raw artifact, replay model/metrics and inference; preserve any failures and qualify only after all checks. Next O3 only after O2 qualification."
     },
     {
       "gate_id": "O3",
