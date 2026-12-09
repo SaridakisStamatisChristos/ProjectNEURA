@@ -492,7 +492,8 @@
         "research/NEURA_O/o1_capacity_protocol.json",
         "research/NEURA_O/o1_capacity.py",
         "research/NEURA_O/verify_o1_capacity.py",
-        "research/NEURA_O/o1_capacity_evidence.json"
+        "research/NEURA_O/o1_capacity_evidence.json",
+        ".github/workflows/neura-o1.yml"
       ],
       "verification": [
         "25 local CPU runs",
@@ -508,7 +509,7 @@
         "Raw archive local, not repository durable; scoped CI pending",
         "Near-matched parameter count but different architecture; no external independent replication"
       ],
-      "next_action": "Run single scoped O1 CI reproduction from immutable O0 artifact with pinned versions; download and independently replay resulting raw artifact; qualify O1 before O2."
+      "next_action": "Observe scoped O1 CI reproduction on this commit; download and verify raw artifact, reconcile metrics with local run; then qualify O1 before O2."
     },
     {
       "gate_id": "O2",

@@ -749,7 +749,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Run single scoped O1 CI reproduction from immutable O0 artifact with pinned versions; download and independently replay resulting raw artifact; qualify O1 before O2.",
+  "next_action": "Observe scoped O1 CI reproduction on this commit; download and verify raw artifact, reconcile metrics with local run; then qualify O1 before O2.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -764,8 +764,9 @@
   },
   "pending_operation": {
     "gate": "O1",
-    "status": "LOCAL_EXECUTED_CI_PENDING",
-    "next_action": "Run single scoped O1 CI reproduction from immutable O0 artifact with pinned versions; download and independently replay resulting raw artifact; qualify O1 before O2."
+    "status": "CI_TRIGGER_PENDING_OBSERVATION",
+    "workflow": ".github/workflows/neura-o1.yml",
+    "next_action": "Observe scoped O1 CI reproduction on this commit; download and verify raw artifact, reconcile metrics with local run; then qualify O1 before O2."
   },
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
@@ -777,7 +778,8 @@
   },
   "current_operation": {
     "gate": "O1",
-    "status": "LOCAL_EXECUTED_CI_PENDING",
-    "next_action": "Run single scoped O1 CI reproduction from immutable O0 artifact with pinned versions; download and independently replay resulting raw artifact; qualify O1 before O2."
+    "status": "CI_TRIGGER_PENDING_OBSERVATION",
+    "workflow": ".github/workflows/neura-o1.yml",
+    "next_action": "Observe scoped O1 CI reproduction on this commit; download and verify raw artifact, reconcile metrics with local run; then qualify O1 before O2."
   }
 }
