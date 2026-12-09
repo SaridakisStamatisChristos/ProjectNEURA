@@ -291,17 +291,21 @@
       "gate_id": "N2",
       "predecessor_gate": "N1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "PARTIAL",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
+      "hypotheses": [
+        "Tree structural inductive bias improves held-out exact denotation relative to recurrent, attention and holistic at matched wire cap."
+      ],
+      "preregistration_ref": "research/NEURA_N/n2_protocol.json",
       "source_commit": null,
       "run_ids": [],
       "evidence": [],
-      "verification": [],
+      "verification": [
+        "Prospective protocol frozen before N2 learning; no results yet."
+      ],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Implement N2 runner and separate verifier; execute five-seed pilot, then frozen 20-seed confirmation."
     },
     {
       "gate_id": "N3",

@@ -1,17 +1,17 @@
 {
-  "schema": "NEURA-continuation-v2.0",
+  "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "48171f10815f09d3df696c407cb8c3c519603205",
+  "verified_evidence_parent": "df53f050e6235652107b104eff198a3cab911a2a",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 6,
-  "partial_count": 0,
+  "verified_count": 8,
+  "partial_count": 1,
   "blocked_count": 0,
-  "pending_count": 42,
-  "last_verified": "M5",
-  "next_gate": "N0",
+  "pending_count": 39,
+  "last_verified": "N1",
+  "next_gate": "N2",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -126,6 +126,52 @@
         "research/NEURA_M/m5_replay_evidence.json",
         "research/NEURA_M/m5_zero_evidence.json"
       ]
+    },
+    {
+      "gate": "N0",
+      "status": "VERIFIED",
+      "outcome": "NOT_TESTED",
+      "source_commit": "482e66323c9226cca4b63700898f9c088d18f2fd",
+      "preregistration": "research/NEURA_N/n0_protocol.json",
+      "run_ids": [
+        48195385163,
+        48195502278,
+        48195508486,
+        48195514019
+      ],
+      "evidence": [
+        "research/NEURA_N/n0_evidence.json",
+        "research/NEURA_N/n0_failed_generation_v1.json",
+        "research/NEURA_N/n0_environment.py",
+        "research/NEURA_N/verify_n0.py",
+        "research/NEURA_N/n0_intermediate_runs.json"
+      ]
+    },
+    {
+      "gate": "N1",
+      "status": "VERIFIED",
+      "outcome": "NOT_SUPPORTED",
+      "source_commit": "715fd9c2d4b6a12ed368ee360e4f94634de3de77",
+      "preregistration": "research/NEURA_N/n1_protocol.json",
+      "run_ids": [
+        48196414842,
+        48196656909
+      ],
+      "evidence": [
+        "research/NEURA_N/n1_autoregressive.py",
+        "research/NEURA_N/verify_n1.py",
+        "research/NEURA_N/n1_pilot_evidence.json",
+        "research/NEURA_N/n1_confirm_evidence.json"
+      ]
+    },
+    {
+      "gate": "N2",
+      "status": "PARTIAL",
+      "outcome": "NOT_TESTED",
+      "source_commit": null,
+      "preregistration": "research/NEURA_N/n2_protocol.json",
+      "run_ids": [],
+      "evidence": []
     }
   ],
   "artifacts": [
@@ -227,14 +273,83 @@
       "expired": false,
       "expires_at": "2027-03-08T22:33:07Z",
       "size_in_bytes": 413
+    },
+    {
+      "id": 16232822243,
+      "name": "neura-n0-evidence",
+      "size_in_bytes": 96573,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16232822243",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16232822243/zip",
+      "expired": false,
+      "created_at": "2026-12-09T00:23:12Z",
+      "expires_at": "2027-03-09T00:23:02Z",
+      "updated_at": "2026-12-09T00:23:12Z",
+      "digest": "sha256:ec1255631437dad971c5611a3ab59f90530a4976793f463d0b902dd9ea02fbde",
+      "workflow_run": {
+        "id": 48195514019,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "482e66323c9226cca4b63700898f9c088d18f2fd"
+      }
+    },
+    {
+      "id": 16233892865,
+      "name": "neura-n1-pilot-evidence",
+      "size_in_bytes": 5841300,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16233892865",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16233892865/zip",
+      "expired": false,
+      "created_at": "2026-12-09T00:30:01Z",
+      "expires_at": "2027-03-09T00:29:06Z",
+      "updated_at": "2026-12-09T00:30:01Z",
+      "digest": "sha256:3d634fd85d5129fe034f44399b9ed41e5601a02bb1f473b0ee766db8e57e0b83",
+      "workflow_run": {
+        "id": 48196414842,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "d05a6ead26ac0fb400a471485dfec359ca67893b"
+      }
+    },
+    {
+      "id": 16234845613,
+      "name": "neura-n1-confirm-evidence",
+      "size_in_bytes": 23330461,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16234845613",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16234845613/zip",
+      "expired": false,
+      "created_at": "2026-12-09T00:35:22Z",
+      "expires_at": "2027-03-09T00:30:40Z",
+      "updated_at": "2026-12-09T00:35:22Z",
+      "digest": "sha256:d5450390ae704fd1022e5e9855b1818945ba1cff31ba6401108b95de091fd8f3",
+      "workflow_run": {
+        "id": 48196656909,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "715fd9c2d4b6a12ed368ee360e4f94634de3de77"
+      }
     }
   ],
-  "scope": "Execution qualification of Campaign M only. All later gates pending.",
+  "scope": "M0–N1 recorded verified execution; N2 protocol only. No N2 execution.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Raw GitHub Actions artifacts expire March 2027; retain/download or archive durably before expiration. Curated case data, manifests, code, statistical results and proof committed.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Read uploaded master specification v2.0 §6, confirm baseline ancestry and ledger M5 VERIFIED, preregister N0 typed expression grammar/evaluator, canonical splits by composition, tree shape, operator pairing and depths 1–3 vs 4–5, and independently verify semantics/disjointness. Do not prescribe message grammar in emergence arms."
+  "next_action": "Implement N2 runner and separate verifier; execute five-seed pilot, then frozen 20-seed confirmation.",
+  "governing_specification": "Project_NEURA_Master_Research_Continuation_Specification_v2.0.md (user Library; §6 and §4)",
+  "recovery": {
+    "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
+    "branch_head_before_checkpoint": "df53f050e6235652107b104eff198a3cab911a2a",
+    "ahead": 118,
+    "behind": 0,
+    "n1_confirmation_run": 48196656909,
+    "n1_confirmation_conclusion": "success",
+    "historical_release_digest": "metadata matches, raw bytes not redownloaded this session",
+    "local_git": "DNS failure; connector available",
+    "external_independence": "not established"
+  }
 }
