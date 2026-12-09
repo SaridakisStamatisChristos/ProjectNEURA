@@ -85,6 +85,17 @@ def tensors(rows):
 def lists(x,length):
     return [v[:n] for v,n in zip(x.detach().tolist(),length.tolist())]
 
+def validate_wire(wire,arm):
+    for seq in wire:
+        assert all(type(x) is int and 0<=x<8 for x in seq)
+        if arm.startswith("variable"):
+            assert 1<=len(seq)<=CAP
+            assert 0 not in seq[:-1] and (seq[-1]==0 or len(seq)==CAP)
+        elif arm.startswith("no_channel"):
+            assert not seq
+        else:
+            assert len(seq)==CAP
+
 def quantize(x):
     return (x.detach().clamp(0,1)*255).round().to(torch.int64)
 
@@ -189,8 +200,9 @@ def train_case(rows,seed,arm,out):
             else:
                 msg=torch.full((len(idx),1),WIRE_PAD,dtype=torch.long)
                 ml=torch.zeros(len(idx),dtype=torch.long)
-            msg=msg.detach();ml=ml.detach()
+            msg=msg.detach().clone();ml=ml.detach().clone()
             wire=lists(msg,ml)
+            validate_wire(wire,arm)
             bits+=3*sum(map(len,wire))
             if assisted:
                 ce=receiver.teacher(msg,ml,y)
@@ -230,6 +242,7 @@ def train_case(rows,seed,arm,out):
                 msg=torch.randint(8,(n,CAP),generator=evalrng);ml=torch.full((n,),CAP,dtype=torch.long)
             else:
                 msg=torch.full((n,1),WIRE_PAD,dtype=torch.long);ml=torch.zeros(n,dtype=torch.long)
+            validate_wire(lists(msg,ml),arm)
             pred,pl,_=receiver.rollout(msg,ml,OUT_CAP,EOS)
             events.extend([k,m,p] for k,m,p in zip(range(i,j),lists(msg,ml),lists(pred,pl)))
     with gzip.open(out/(stem+"_eval.jsonl.gz"),"wt",encoding="utf-8") as f:
