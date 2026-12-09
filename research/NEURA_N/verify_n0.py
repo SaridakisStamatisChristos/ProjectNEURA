@@ -58,7 +58,7 @@ def parse(tokens):
         trees=[c[0] for c in cs]
         if tok in COMM: trees.sort(key=serial)
         direct=[x[0] for x in trees if isinstance(x,list)]
-        comp=(tok=="sub" and "mul" in direct) or (tok=="and" and "not" in direct)
+        comp=(tok in ("sub","if") and "mul" in direct) or (tok in ("eq","lt") and any(z in direct for z in ("add","mul")))
         stack.append(([tok,*trees],k,1+max(x[2] for x in cs),
                       1+sum(x[3] for x in cs),
                       comp or any(x[4] for x in cs),
