@@ -211,7 +211,10 @@
       "preregistration": "research/NEURA_N/n4_protocol.json",
       "run_ids": [],
       "evidence": [
-        "research/NEURA_N/n4_protocol.json"
+        "research/NEURA_N/n4_protocol.json",
+        "research/NEURA_N/n4_observer.py",
+        "research/NEURA_N/verify_n4.py",
+        ".github/workflows/neura-n4.yml"
       ]
     }
   ],
@@ -609,7 +612,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Implement, execute and independently verify training-only N4 statistical observers.",
+  "next_action": "Reconcile scoped N4 execution, verify observer evidence and inference, then qualify N4.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -622,5 +625,11 @@
     "local_git": "DNS failure; connector available",
     "external_independence": "not established"
   },
-  "pending_operation": null
+  "pending_operation": {
+    "gate": "N4",
+    "kind": "scoped_ci",
+    "workflow": ".github/workflows/neura-n4.yml",
+    "status": "PUSH_PENDING_RUN_RECONCILIATION",
+    "expected_cases": 120
+  }
 }

@@ -379,12 +379,15 @@
       "source_commit": null,
       "run_ids": [],
       "evidence": [
-        "research/NEURA_N/n4_protocol.json"
+        "research/NEURA_N/n4_protocol.json",
+        "research/NEURA_N/n4_observer.py",
+        "research/NEURA_N/verify_n4.py",
+        ".github/workflows/neura-n4.yml"
       ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Implement, execute and independently verify training-only N4 statistical observers."
+      "next_action": "Reconcile scoped N4 execution, verify observer evidence and inference, then qualify N4."
     },
     {
       "gate_id": "N5",
