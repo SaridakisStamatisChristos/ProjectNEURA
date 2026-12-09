@@ -546,8 +546,8 @@
       "gate_id": "O2",
       "predecessor_gate": "O1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
-      "scientific_outcome": "PILOT_NOT_SUPPORTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "On combined split learned representation improves reconstruction at least 10% and reference/affordance accuracies at least 0.05 absolute vs silent; report comparison with raw PCA without asserting superiority.",
         "On combined split pixel arm in view1 improves reconstruction at least 10%, reference/affordance at least 0.05 absolute vs shuffled-pixel and silent controls, and exact three-symbol cross-view agreement at least 0.8. Report intervention delta error, not proof of concept semantics."
@@ -567,17 +567,22 @@
         "research/NEURA_O/o2_confirm_protocol.json",
         "research/NEURA_O/o2_confirm.py",
         "research/NEURA_O/verify_o2_confirm.py",
-        ".github/workflows/neura-o2-confirm.yml"
+        ".github/workflows/neura-o2-confirm.yml",
+        "research/NEURA_O/o2_confirm_evidence.json"
       ],
       "verification": [
-        "Pilot exact-source CI success, 25 fits, 276 arrays. Archive SHA256 and six manifest entries verified; local independent metric audit 3185 comparisons (400 entropy), max error 8.88e-16."
+        "Pilot exact-source CI success, 25 fits, 276 arrays. Archive SHA256 and six manifest entries verified; local independent metric audit 3185 comparisons (400 entropy), max error 8.88e-16.",
+        "Confirmation exact-source CI success: 20 seeds, 100 fits, two held-out target poisoning checks; archive digest, eight manifest entries and all 1989 logical arrays locally verified.",
+        "Independent local NumPy model replay: 844800 exact symbols, 563200 receiver rows, max abs error 4.3238651468158196e-6; all 12635 metric comparisons and 10 paired inference contrasts reproduced. Independent metric report byte-identical.",
+        "Both preregistered hypotheses fail; all ten confirmation contrasts unsupported. Valid negative scientific result, not a workflow failure."
       ],
       "failures": [],
       "limitations": [
-        "Pilot screens fail. Learned kinematic representations are duplicated across views and their 1.0 agreement is not a visual invariance result. Silent control has strong shared context. Joint training not reward-only or independent model provider. Model-weight replay and confirmation pending.",
-        "Artifact expires March 2027."
+        "Negative result in the preregistered joint straight-through task with strong receiver context and shared frozen world; no general communication impossibility result. Duplicated kinematic input is not visual invariance. Poison tests executed in CI; local replay independently checked preserved model outputs, metrics and inference. No external independence.",
+        "Raw CI artifact expires March 2027 unless independently retained."
       ],
-      "next_action": "Recover O2 confirmation run 48350779761 from exact source bac4eff3c7d0a92da191454f463c56afa2467cea; inspect conclusion, verify raw artifact, replay model/metrics and inference; preserve any failures and qualify only after all checks. Next O3 only after O2 qualification."
+      "next_action": "O3: recover the governing O3 novel concept exposure requirements, preregister a prospective protocol, introduce a genuinely new factor, relation or affordance after baseline training, and compare frozen, limited-adaptation, continual learning and oracle controls on unused combinations with no test leakage.",
+      "confirmation_status": "VERIFIED"
     },
     {
       "gate_id": "O3",
