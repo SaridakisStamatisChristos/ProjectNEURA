@@ -2,16 +2,16 @@
   "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "df53f050e6235652107b104eff198a3cab911a2a",
+  "verified_evidence_parent": "8420afc51a25af268d6c5c652e6fa247956805bd",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 8,
-  "partial_count": 1,
+  "verified_count": 9,
+  "partial_count": 0,
   "blocked_count": 0,
   "pending_count": 39,
-  "last_verified": "N1",
-  "next_gate": "N2",
+  "last_verified": "N2",
+  "next_gate": "N3",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -166,9 +166,9 @@
     },
     {
       "gate": "N2",
-      "status": "PARTIAL",
-      "outcome": "NOT_TESTED",
-      "source_commit": "e09765d03988fdc723e343b49fd6d6f36289ca43",
+      "status": "VERIFIED",
+      "outcome": "NOT_SUPPORTED",
+      "source_commit": "2e505e702a747f6f1e5f98fc464e2525539a5dfe",
       "preregistration": "research/NEURA_N/n2_protocol.json",
       "run_ids": [
         48326593095,
@@ -182,7 +182,9 @@
         "research/NEURA_N/n2_pilot_evidence.json",
         "research/NEURA_N/n2_erasure.py",
         "research/NEURA_N/n2_inference.py",
-        ".github/workflows/neura-n2-confirm.yml"
+        ".github/workflows/neura-n2-confirm.yml",
+        "research/NEURA_N/n2_confirm_evidence.json",
+        "research/NEURA_N/n2_local_audit_summary.json"
       ]
     }
   ],
@@ -442,16 +444,136 @@
         "head_branch": "research/campaign-m-t",
         "head_sha": "e09765d03988fdc723e343b49fd6d6f36289ca43"
       }
+    },
+    {
+      "id": 16297671757,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NzY3MTc1Nw==",
+      "name": "neura-n2-confirm-inference",
+      "size_in_bytes": 2617,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16297671757",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16297671757/zip",
+      "expired": false,
+      "digest": "sha256:c649c9897d1f2d2841e4f6bfbb0bc9b808f23901ce4c0dd1a3c4a40679f56a73",
+      "created_at": "2026-12-09T14:49:16Z",
+      "updated_at": "2026-12-09T14:49:16Z",
+      "expires_at": "2027-03-09T14:43:44Z",
+      "workflow_run": {
+        "id": 48327400833,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "2e505e702a747f6f1e5f98fc464e2525539a5dfe"
+      }
+    },
+    {
+      "id": 16296014083,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NjAxNDA4Mw==",
+      "name": "neura-n2-confirm-6609",
+      "size_in_bytes": 6024077,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16296014083",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16296014083/zip",
+      "expired": false,
+      "digest": "sha256:64bb5db435e8d68047e64e3b6cdf80c46342a236130872c164664bece9c64027",
+      "created_at": "2026-12-09T14:47:25Z",
+      "updated_at": "2026-12-09T14:47:25Z",
+      "expires_at": "2027-03-09T14:43:44Z",
+      "workflow_run": {
+        "id": 48327400833,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "2e505e702a747f6f1e5f98fc464e2525539a5dfe"
+      }
+    },
+    {
+      "id": 16295599234,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NTU5OTIzNA==",
+      "name": "neura-n2-confirm-6605",
+      "size_in_bytes": 6007426,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16295599234",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16295599234/zip",
+      "expired": false,
+      "digest": "sha256:0fe23bf86d3052a6e3cfaab9bf09a4fedb5c3767aa8c4bc7b4f6bfd66477af9e",
+      "created_at": "2026-12-09T14:47:32Z",
+      "updated_at": "2026-12-09T14:47:32Z",
+      "expires_at": "2027-03-09T14:43:44Z",
+      "workflow_run": {
+        "id": 48327400833,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "2e505e702a747f6f1e5f98fc464e2525539a5dfe"
+      }
+    },
+    {
+      "id": 16295273717,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NTI3MzcxNw==",
+      "name": "neura-n2-confirm-6601",
+      "size_in_bytes": 5999229,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16295273717",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16295273717/zip",
+      "expired": false,
+      "digest": "sha256:eb6b8ea269ff1ab6429676b650ece62f232f16d9b5dd1168815a02d0c09e644c",
+      "created_at": "2026-12-09T14:47:41Z",
+      "updated_at": "2026-12-09T14:47:41Z",
+      "expires_at": "2027-03-09T14:43:44Z",
+      "workflow_run": {
+        "id": 48327400833,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "2e505e702a747f6f1e5f98fc464e2525539a5dfe"
+      }
+    },
+    {
+      "id": 16294969373,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NDk2OTM3Mw==",
+      "name": "neura-n2-confirm-6613",
+      "size_in_bytes": 6049365,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16294969373",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16294969373/zip",
+      "expired": false,
+      "digest": "sha256:9b0d02567097e1fec83ab1c59829671160ab1b9a6ef6d9500eb90dc4a07e03b3",
+      "created_at": "2026-12-09T14:48:45Z",
+      "updated_at": "2026-12-09T14:48:45Z",
+      "expires_at": "2027-03-09T14:43:44Z",
+      "workflow_run": {
+        "id": 48327400833,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "2e505e702a747f6f1e5f98fc464e2525539a5dfe"
+      }
+    },
+    {
+      "id": 16294919026,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NDkxOTAyNg==",
+      "name": "neura-n2-confirm-6617",
+      "size_in_bytes": 6037500,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16294919026",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16294919026/zip",
+      "expired": false,
+      "digest": "sha256:cd348d6734ec2d5fca3f99e2f616b19fd116bd588eb2e637e282be008e63186a",
+      "created_at": "2026-12-09T14:46:42Z",
+      "updated_at": "2026-12-09T14:46:42Z",
+      "expires_at": "2027-03-09T14:43:44Z",
+      "workflow_run": {
+        "id": 48327400833,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "2e505e702a747f6f1e5f98fc464e2525539a5dfe"
+      }
     }
   ],
-  "scope": "M0–N1 recorded verified execution; N2 protocol only. No N2 execution.",
+  "scope": "M0–N2 execution qualified with explicit scientific outcome boundaries; N3–T5 pending.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Raw GitHub Actions artifacts expire March 2027; retain/download or archive durably before expiration. Curated case data, manifests, code, statistical results and proof committed.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Reconcile run 48327400833, verify all 20 seeds, artifact hashes and aggregate; then classify N2 and enter N3.",
+  "next_action": "N3: frozen N2 networks, shallow-train provenance, new disjoint deeper expression stress cases with repeat operators, role swaps and scope reversals, no fitting; report depth and size, pair witnesses, matched within-arm context.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -464,66 +586,5 @@
     "local_git": "DNS failure; connector available",
     "external_independence": "not established"
   },
-  "pending_operation": {
-    "kind": "scoped_ci",
-    "workflow": ".github/workflows/neura-n2-confirm.yml",
-    "status": "IN_PROGRESS_OBSERVED",
-    "expected_seeds": [
-      6601,
-      6602,
-      6603,
-      6604,
-      6605,
-      6606,
-      6607,
-      6608,
-      6609,
-      6610,
-      6611,
-      6612,
-      6613,
-      6614,
-      6615,
-      6616,
-      6617,
-      6618,
-      6619,
-      6620
-    ],
-    "pilot_run": 48326593095,
-    "source_commit": "2e505e702a747f6f1e5f98fc464e2525539a5dfe",
-    "run_id": 48327400833,
-    "jobs": [
-      {
-        "id": 148386172983,
-        "name": "confirm (6601)",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 148386173383,
-        "name": "confirm (6609)",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 148386173417,
-        "name": "confirm (6617)",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 148386173543,
-        "name": "confirm (6613)",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 148386173580,
-        "name": "confirm (6605)",
-        "status": "in_progress",
-        "conclusion": null
-      }
-    ]
-  }
+  "pending_operation": null
 }

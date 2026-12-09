@@ -291,13 +291,13 @@
       "gate_id": "N2",
       "predecessor_gate": "N1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Tree structural inductive bias improves held-out exact denotation relative to recurrent, attention and holistic at matched wire cap."
       ],
       "preregistration_ref": "research/NEURA_N/n2_protocol.json",
-      "source_commit": "e09765d03988fdc723e343b49fd6d6f36289ca43",
+      "source_commit": "2e505e702a747f6f1e5f98fc464e2525539a5dfe",
       "run_ids": [
         48326593095,
         48327400833
@@ -310,19 +310,27 @@
         "research/NEURA_N/n2_pilot_evidence.json",
         "research/NEURA_N/n2_erasure.py",
         "research/NEURA_N/n2_inference.py",
-        ".github/workflows/neura-n2-confirm.yml"
+        ".github/workflows/neura-n2-confirm.yml",
+        "research/NEURA_N/n2_confirm_evidence.json",
+        "research/NEURA_N/n2_local_audit_summary.json"
       ],
       "verification": [
         "Prospective protocol frozen before N2 learning; no results yet.",
         "Observed five scoped CI jobs with N0 retrieval/verification successful; training in progress. No N2 gate pass.",
         "Pilot 30/30 frozen model and independent semantic audits PASS; 460800 training exposures, 24300 frozen replays, 72000 perturbation/substitution replays; five artifact digests observed. Pilot scientific outcome descriptive, weak. All seeds retained.",
-        "Confirmation run ID 48327400833 observed; execution not yet qualified."
+        "Confirmation run ID 48327400833 observed; execution not yet qualified.",
+        "Confirmation 120 cases, 1843200 training events, 97200 frozen replays, 288000 intervention replays, 256000 fixed-position erasures, all CI jobs and exact aggregate PASS.",
+        "Local downloaded ZIP CRC and manifests, independent vector-stack semantic oracle, explicit GRU/attention/bottom-up tree frozen inference: 150 cases, 60750 sender and 121500 receiver replays, zero mismatches; independent exact sign-flip p-values agree."
       ],
-      "failures": [],
+      "failures": [
+        "No preregistered contrast supported: tree vs recurrent -0.09375 pp Holm p=1; tree vs attention -0.21875 pp Holm p=.1875; tree vs holistic +0.03125 pp Holm p=1. Learned tree primary 0.03125%; all tested arms near zero. No causal productivity claim.",
+        "Independent NumPy arithmetic initially used unsigned 8-bit subtraction/negation, failing N0 reference row check. Cast operands to signed int16 before modular arithmetic; full rerun passed. This was an audit implementation bug, not a production defect."
+      ],
       "limitations": [
-        "Pilot +1 symbol perturbation is invertible, not information erasure; confirmation adds fixed-zero ablation on frozen weights, without tuning training, thresholds or hypotheses."
+        "Pilot +1 symbol perturbation is invertible, not information erasure; confirmation adds fixed-zero ablation on frozen weights, without tuning training, thresholds or hypotheses.",
+        "Train accuracy remains low; fixed 480-step model-assisted setting and unequal parameter counts; negative result does not establish impossibility. Raw artifacts expire; local nested archive offered but no release authorized."
       ],
-      "next_action": "Reconcile confirmation CI initiated by this commit; all 20 declared seeds x six arms, constant-position erasure and aggregate analysis; verify artifacts and classify N2 before N3."
+      "next_action": "N3: frozen N2 networks, shallow-train provenance, new disjoint deeper expression stress cases with repeat operators, role swaps and scope reversals, no fitting; report depth and size, pair witnesses, matched within-arm context."
     },
     {
       "gate_id": "N3",

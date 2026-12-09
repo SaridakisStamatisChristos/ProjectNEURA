@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "scope": "Local sandbox downloaded original N0, all five N2 pilot archives, all five N2 confirmation archives, aggregate inference ZIP; verified CRC and every SHA-256 manifest entry; independently implemented vector stack semantics and explicit GRU/attention/tree frozen inference. No independent external provider or full optimizer replay.",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "archives": {
+    "n0": "ec1255631437dad971c5611a3ab59f90530a4976793f463d0b902dd9ea02fbde",
+    "pilot": [
+      "1906b32d4cdae7cf5fc542e588cac5224947176f39437ba2403ea9774172181c",
+      "f498f92556da28170f6e8d2bbaef72df4c65c99daab26ee37f9499ac1ce434ce",
+      "39c802c245a4cd04aa186d1f7a046cfd7537f3f8947475a399b62c56416eef0e",
+      "c2842267d3bf38fc49baba3b115827860bdb1b26d2c6a80576fe1401a3ecd202",
+      "23c3a23c9e806be0b9e50573c042dcb8c625f94e31d331058fe5de6516998d51"
+    ],
+    "confirmation": [
+      "eb6b8ea269ff1ab6429676b650ece62f232f16d9b5dd1168815a02d0c09e644c",
+      "0fe23bf86d3052a6e3cfaab9bf09a4fedb5c3767aa8c4bc7b4f6bfd66477af9e",
+      "64bb5db435e8d68047e64e3b6cdf80c46342a236130872c164664bece9c64027",
+      "9b0d02567097e1fec83ab1c59829671160ab1b9a6ef6d9500eb90dc4a07e03b3",
+      "cd348d6734ec2d5fca3f99e2f616b19fd116bd588eb2e637e282be008e63186a"
+    ],
+    "inference": "c649c9897d1f2d2841e4f6bfbb0bc9b808f23901ce4c0dd1a3c4a40679f56a73"
+  },
+  "manifest_entries": 1676,
+  "n0_semantic_rows": 810,
+  "cases": 150,
+  "training_wire_events": 2304000,
+  "eval_events": 121500,
+  "metric_groups": 1050,
+  "intervention_wire_checks": 360000,
+  "erasure_wire_checks": 256000,
+  "sender_replays": 60750,
+  "receiver_replays": 121500,
+  "sender_mismatches": 0,
+  "receiver_mismatches": 0,
+  "signflip_reference": [
+    0.5,
+    0.0625,
+    1
+  ],
+  "initial_audit_failure": "Independent NumPy arithmetic initially used unsigned 8-bit subtraction/negation, failing N0 reference row check. Cast operands to signed int16 before modular arithmetic; full rerun passed. This was an audit implementation bug, not a production defect.",
+  "local_files_sha256": {
+    "n2_local_audit.py": "158c2f035bf709302ae281ed92ad4d8ddba2042a95d8d05c9ead5a6f0996c5fe",
+    "n2_frozen_reference.py": "9756de424e8414addb70726f8f6760e85bbccf8a3f66d438f5c6c90d942dc835",
+    "n2_local_audit.json": "561435c150f640121d4d88befb33b084301173115cfcf681fdc94cf7d395fb76",
+    "n2_frozen_reference.json": "29d556ea380410afd5964f13d60448b0824505e5f6a323cd40d8a891d4577202"
+  },
+  "downloadable_nested_archive": {
+    "name": "NEURA_N2_Verified_Evidence.zip",
+    "sha256": "0924ba6d8550a9bf4390fdf40e0978b97b31fbefa242714635b6cecedbeed8eb",
+    "bytes": 37375074,
+    "scope": "created in this chat local runtime, not a GitHub release or durable remote upload; original raw CI artifacts still expire"
+  }
+}
