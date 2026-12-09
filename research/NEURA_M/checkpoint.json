@@ -171,7 +171,8 @@
       "source_commit": "e09765d03988fdc723e343b49fd6d6f36289ca43",
       "preregistration": "research/NEURA_N/n2_protocol.json",
       "run_ids": [
-        48326593095
+        48326593095,
+        48327400833
       ],
       "evidence": [
         "research/NEURA_N/n2_protocol.json",
@@ -180,7 +181,8 @@
         ".github/workflows/neura-n2-pilot.yml",
         "research/NEURA_N/n2_pilot_evidence.json",
         "research/NEURA_N/n2_erasure.py",
-        "research/NEURA_N/n2_inference.py"
+        "research/NEURA_N/n2_inference.py",
+        ".github/workflows/neura-n2-confirm.yml"
       ]
     }
   ],
@@ -449,7 +451,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Reconcile confirmation CI initiated by this commit; all 20 declared seeds x six arms, constant-position erasure and aggregate analysis; verify artifacts and classify N2 before N3.",
+  "next_action": "Reconcile run 48327400833, verify all 20 seeds, artifact hashes and aggregate; then classify N2 and enter N3.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -465,7 +467,7 @@
   "pending_operation": {
     "kind": "scoped_ci",
     "workflow": ".github/workflows/neura-n2-confirm.yml",
-    "status": "PENDING_RECONCILIATION",
+    "status": "IN_PROGRESS_OBSERVED",
     "expected_seeds": [
       6601,
       6602,
@@ -489,6 +491,39 @@
       6620
     ],
     "pilot_run": 48326593095,
-    "source_commit": "commit introducing this operation"
+    "source_commit": "2e505e702a747f6f1e5f98fc464e2525539a5dfe",
+    "run_id": 48327400833,
+    "jobs": [
+      {
+        "id": 148386172983,
+        "name": "confirm (6601)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148386173383,
+        "name": "confirm (6609)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148386173417,
+        "name": "confirm (6617)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148386173543,
+        "name": "confirm (6613)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 148386173580,
+        "name": "confirm (6605)",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   }
 }

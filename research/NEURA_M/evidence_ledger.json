@@ -299,7 +299,8 @@
       "preregistration_ref": "research/NEURA_N/n2_protocol.json",
       "source_commit": "e09765d03988fdc723e343b49fd6d6f36289ca43",
       "run_ids": [
-        48326593095
+        48326593095,
+        48327400833
       ],
       "evidence": [
         "research/NEURA_N/n2_protocol.json",
@@ -308,12 +309,14 @@
         ".github/workflows/neura-n2-pilot.yml",
         "research/NEURA_N/n2_pilot_evidence.json",
         "research/NEURA_N/n2_erasure.py",
-        "research/NEURA_N/n2_inference.py"
+        "research/NEURA_N/n2_inference.py",
+        ".github/workflows/neura-n2-confirm.yml"
       ],
       "verification": [
         "Prospective protocol frozen before N2 learning; no results yet.",
         "Observed five scoped CI jobs with N0 retrieval/verification successful; training in progress. No N2 gate pass.",
-        "Pilot 30/30 frozen model and independent semantic audits PASS; 460800 training exposures, 24300 frozen replays, 72000 perturbation/substitution replays; five artifact digests observed. Pilot scientific outcome descriptive, weak. All seeds retained."
+        "Pilot 30/30 frozen model and independent semantic audits PASS; 460800 training exposures, 24300 frozen replays, 72000 perturbation/substitution replays; five artifact digests observed. Pilot scientific outcome descriptive, weak. All seeds retained.",
+        "Confirmation run ID 48327400833 observed; execution not yet qualified."
       ],
       "failures": [],
       "limitations": [
