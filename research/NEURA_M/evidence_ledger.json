@@ -405,8 +405,8 @@
       "gate_id": "N5",
       "predecessor_gate": "N4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Independent cross-gate semantic replays agree with preserved evidence",
         "Deliberate split leakage and fixed grammar demonstrate positive controls without confusing them with learned productivity"
@@ -420,12 +420,25 @@
         "research/NEURA_N/n5_protocol.json",
         "research/NEURA_N/n5_qualification.py",
         "research/NEURA_N/n5_adversarial.py",
-        ".github/workflows/neura-n5.yml"
+        ".github/workflows/neura-n5.yml",
+        "research/NEURA_N/n5_evidence.json",
+        "research/NEURA_N/CAMPAIGN_N_QUALIFICATION.md"
       ],
-      "verification": [],
+      "verification": [
+        "Both scoped CI jobs success; 360 N1/N2/N3 cases, 217,440 independent prefix semantic replays; N4 raw heldout and pair checks",
+        "Clean split 0/320 vs deliberately contaminated 320/320; full-universe index 1002/1002 is deliberately invalid emergence comparator; full engineered typed grammar 1002/1002, 24-bit 203/1002, 799 overflows",
+        "100 adversarial cases, 1,600 fixed targets and 89,600 exhaustive one-symbol edits; local explicit GRU receiver replays zero mismatches",
+        "23 original raw artifact ZIPs verified by CRC/manifest and packaged with local audit scripts/results; digest recorded; no release"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Reconcile scoped N5 crossgate and adversarial jobs, validate artifacts and qualify Campaign N."
+      "limitations": [
+        "N5 qualification/positive controls passed; NOT_SUPPORTED denotes Campaign N positive emergence standard, not a failed execution or failed control",
+        "All 1,600 original selected adversarial targets already incorrect; cannot estimate degradation from correct original outputs",
+        "Common-support depth/node/type strata only, not causal composition effect; deeper N3 no training depth support",
+        "Finite task/architecture/budget; model-assisted/reward policy distinction, no general impossibility; external independent scientific attestation not available",
+        "Raw artifact expiry and durable remote raw-byte archive unresolved; downloadable bundle not a release"
+      ],
+      "next_action": "O0 grounded continuous procedural world, latent/regime holdouts, intervention API and independent rendering/nuisance audit."
     },
     {
       "gate_id": "O0",
