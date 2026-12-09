@@ -340,7 +340,7 @@
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
   "next_action": "Reconcile scoped N2 pilot workflow from the implementation commit; inspect all five seed jobs, artifacts, frozen replay and semantic checks. Do not start confirmation before pilot verification.",
-  "governing_specification": "Project_NEURA_Master_Research_Continuation_Specification_v2.0.md (user Library; §6 and §4)",
+  "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
     "branch_head_before_checkpoint": "df53f050e6235652107b104eff198a3cab911a2a",
@@ -363,7 +363,10 @@
       6504,
       6505
     ],
-    "status": "PENDING_RECONCILIATION",
-    "note": "source commit is this checkpoint's commit; recover actual run ID by head SHA"
+    "status": "IN_PROGRESS_OBSERVED",
+    "note": "source commit is this checkpoint's commit; recover actual run ID by head SHA",
+    "source_commit": "e09765d03988fdc723e343b49fd6d6f36289ca43",
+    "run_id": 48326593095,
+    "observation": "All five jobs completed N0 retrieval and reference validation; training in progress."
   }
 }

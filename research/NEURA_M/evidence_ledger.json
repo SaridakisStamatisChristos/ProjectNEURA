@@ -297,11 +297,19 @@
         "Tree structural inductive bias improves held-out exact denotation relative to recurrent, attention and holistic at matched wire cap."
       ],
       "preregistration_ref": "research/NEURA_N/n2_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
+      "source_commit": "e09765d03988fdc723e343b49fd6d6f36289ca43",
+      "run_ids": [
+        48326593095
+      ],
+      "evidence": [
+        "research/NEURA_N/n2_protocol.json",
+        "research/NEURA_N/n2_composition.py",
+        "research/NEURA_N/verify_n2.py",
+        ".github/workflows/neura-n2-pilot.yml"
+      ],
       "verification": [
-        "Prospective protocol frozen before N2 learning; no results yet."
+        "Prospective protocol frozen before N2 learning; no results yet.",
+        "Observed five scoped CI jobs with N0 retrieval/verification successful; training in progress. No N2 gate pass."
       ],
       "failures": [],
       "limitations": [],
