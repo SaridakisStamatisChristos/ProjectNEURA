@@ -621,17 +621,24 @@
       "gate_id": "O4",
       "predecessor_gate": "O3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "RUNNING",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
+      "hypotheses": [
+        "At budget32 on heldout HH, learned scalar classification accuracy exceeds each of random, nuisance, own-response by .05.",
+        "At budget32, learned scalar energy MSE <=90% of each same scalar control.",
+        "Heldout learned cluster permutation-invariant accuracy >.8.",
+        "Causal flip direction agreement >.9."
+      ],
+      "preregistration_ref": "research/NEURA_O/o4_protocol.json",
       "source_commit": null,
       "run_ids": [],
-      "evidence": [],
+      "evidence": [
+        "research/NEURA_O/o4_protocol.json"
+      ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Execute preregistered frozen candidate reuse experiments and verify."
     },
     {
       "gate_id": "O5",
