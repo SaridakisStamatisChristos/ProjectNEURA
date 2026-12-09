@@ -2,16 +2,16 @@
   "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "5572ba576b980fde7c777a77d2bec19e452f38df",
+  "verified_evidence_parent": "66c44257ce3a0351eafd47e0863ce83f5145f94a",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 10,
-  "partial_count": 1,
+  "verified_count": 11,
+  "partial_count": 0,
   "blocked_count": 0,
   "pending_count": 37,
-  "last_verified": "N3",
-  "next_gate": "N4",
+  "last_verified": "N4",
+  "next_gate": "N5",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -205,8 +205,8 @@
     },
     {
       "gate": "N4",
-      "status": "PARTIAL",
-      "outcome": "NOT_TESTED",
+      "status": "VERIFIED",
+      "outcome": "NOT_SUPPORTED",
       "source_commit": "a687afd9ab077589578ed93440cdcc0e9e6afc7b",
       "preregistration": "research/NEURA_N/n4_protocol.json",
       "run_ids": [
@@ -216,7 +216,8 @@
         "research/NEURA_N/n4_protocol.json",
         "research/NEURA_N/n4_observer.py",
         "research/NEURA_N/verify_n4.py",
-        ".github/workflows/neura-n4.yml"
+        ".github/workflows/neura-n4.yml",
+        "research/NEURA_N/n4_evidence.json"
       ]
     }
   ],
@@ -605,6 +606,60 @@
       "expires_at": "2027-03-09T14:58:50Z",
       "run_id": 48330499613,
       "gate": "N3"
+    },
+    {
+      "id": 16300730712,
+      "name": "neura-n4-observer-6601",
+      "digest": "sha256:01ed11664ccdd9435c2804942fd4593b0a643b06789b36f9ea3f32bc73e1f2ba",
+      "size_in_bytes": 4524255,
+      "expires_at": "2027-03-09T15:06:53Z",
+      "run_id": 48332187625,
+      "gate": "N4"
+    },
+    {
+      "id": 16300251710,
+      "name": "neura-n4-inference",
+      "digest": "sha256:e2ecfa2d9a2b73817541de9a937ba6ee28f4dd93e300dbfebde8887d9c3a0c62",
+      "size_in_bytes": 17204,
+      "expires_at": "2027-03-09T15:06:53Z",
+      "run_id": 48332187625,
+      "gate": "N4"
+    },
+    {
+      "id": 16300226431,
+      "name": "neura-n4-observer-6605",
+      "digest": "sha256:b7750f25b71201383aa89a477c47fa59fb5bd487b49c23d57da74f9250307c94",
+      "size_in_bytes": 4391926,
+      "expires_at": "2027-03-09T15:06:53Z",
+      "run_id": 48332187625,
+      "gate": "N4"
+    },
+    {
+      "id": 16299426713,
+      "name": "neura-n4-observer-6617",
+      "digest": "sha256:4ab0456383fc8f5be2cb29274840cc1c07ed7ba885c56e70310e0be726d1fe06",
+      "size_in_bytes": 4588240,
+      "expires_at": "2027-03-09T15:06:53Z",
+      "run_id": 48332187625,
+      "gate": "N4"
+    },
+    {
+      "id": 16299077293,
+      "name": "neura-n4-observer-6609",
+      "digest": "sha256:43fdff16e6df57af9b3fa4e138e6007e28eb8ec974346bfaa93d5c32e3311f5a",
+      "size_in_bytes": 4545557,
+      "expires_at": "2027-03-09T15:06:53Z",
+      "run_id": 48332187625,
+      "gate": "N4"
+    },
+    {
+      "id": 16297524180,
+      "name": "neura-n4-observer-6613",
+      "digest": "sha256:8d549050c0fa812c3bb358afb03fe7e43838c6e6d5558e8e7ca24fbef209d2c6",
+      "size_in_bytes": 4579270,
+      "expires_at": "2027-03-09T15:06:53Z",
+      "run_id": 48332187625,
+      "gate": "N4"
     }
   ],
   "scope": "M0–N2 qualified; N3 protocol only.",
@@ -614,7 +669,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Reconcile scoped N4 execution, verify observer evidence and inference, then qualify N4.",
+  "next_action": "N5 qualification: independent cross-gate semantics, leakage/alias controls, adversarial substitutions and fixed engineered grammar.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -627,13 +682,5 @@
     "local_git": "DNS failure; connector available",
     "external_independence": "not established"
   },
-  "pending_operation": {
-    "gate": "N4",
-    "kind": "scoped_ci",
-    "workflow": ".github/workflows/neura-n4.yml",
-    "status": "QUEUED_OBSERVED",
-    "source_commit": "a687afd9ab077589578ed93440cdcc0e9e6afc7b",
-    "run_id": 48332187625,
-    "expected_cases": 120
-  }
+  "pending_operation": null
 }

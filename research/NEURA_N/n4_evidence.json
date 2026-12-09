@@ -1,0 +1,1579 @@
+{
+  "schema": 1,
+  "source_commit": "a687afd9ab077589578ed93440cdcc0e9e6afc7b",
+  "run_id": 48332187625,
+  "jobs": [
+    {
+      "id": 148403396139,
+      "name": "observers (6601)",
+      "conclusion": "success"
+    },
+    {
+      "id": 148403396850,
+      "name": "observers (6613)",
+      "conclusion": "success"
+    },
+    {
+      "id": 148403396949,
+      "name": "observers (6609)",
+      "conclusion": "success"
+    },
+    {
+      "id": 148403396967,
+      "name": "observers (6617)",
+      "conclusion": "success"
+    },
+    {
+      "id": 148403397030,
+      "name": "observers (6605)",
+      "conclusion": "success"
+    },
+    {
+      "id": 148404231252,
+      "name": "inference",
+      "conclusion": "success"
+    }
+  ],
+  "inference": {
+    "schema": 1,
+    "cases": 120,
+    "fit_rows": 45600,
+    "query_events": 664240,
+    "unique_queries": 240506,
+    "tests": [
+      {
+        "arm": "recurrent",
+        "metric": "grammar",
+        "delta": 0.5343351324788238,
+        "ci95": [
+          -0.014090584237980984,
+          1.0938519989199353
+        ],
+        "p": 0.083984375,
+        "seed_differences": [
+          -0.16917423654223374,
+          -0.11040483011505575,
+          1.832306428002168,
+          -1.8208197586545785,
+          -0.2867051644068246,
+          -0.5387658716221297,
+          1.685536216967721,
+          -1.055357035407325,
+          -1.0859197003836965,
+          3.364563840421134,
+          -0.2513360592996223,
+          1.0065082751932763,
+          -0.3410422500017889,
+          1.5737162284903565,
+          1.662596181555168,
+          2.552028951348092,
+          0.7610923169869412,
+          0.6922330362130573,
+          0.42698985357759245,
+          0.7886562272542239
+        ],
+        "mean_cost_inclusive_delta": 1.3435618266487521,
+        "holm_p": 0.083984375,
+        "supported_numeric": false
+      },
+      {
+        "arm": "recurrent",
+        "metric": "semantic",
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "seed_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "holm_p": 1,
+        "supported_numeric": false
+      },
+      {
+        "arm": "attention",
+        "metric": "grammar",
+        "delta": 4.339844713321005,
+        "ci95": [
+          3.7488682909652686,
+          4.904234053451093
+        ],
+        "p": 0.0000019073486328125,
+        "seed_differences": [
+          5.820905779645345,
+          2.2621062114553325,
+          5.005236251273878,
+          4.797211203032317,
+          3.4898455907308517,
+          4.263294061825636,
+          5.516371221724018,
+          2.902731088398337,
+          6.850482010601791,
+          3.627404654174489,
+          4.301287506351542,
+          3.842383308556389,
+          2.356675821013539,
+          2.2964627799853634,
+          4.78701670912289,
+          5.154591859787036,
+          5.703024156407404,
+          5.968204054623373,
+          5.104673028368344,
+          2.746986969342238
+        ],
+        "mean_cost_inclusive_delta": -2.60831141056468,
+        "holm_p": 0.0000057220458984375,
+        "supported_numeric": false
+      },
+      {
+        "arm": "attention",
+        "metric": "semantic",
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "seed_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "holm_p": 1,
+        "supported_numeric": false
+      },
+      {
+        "arm": "tree",
+        "metric": "grammar",
+        "delta": 6.3984518239828505,
+        "ci95": [
+          6.178162950517998,
+          6.614343222899758
+        ],
+        "p": 0.0000019073486328125,
+        "seed_differences": [
+          6.0416830295919866,
+          6.7160428688647045,
+          5.71011587553301,
+          5.743561519946285,
+          6.24227367375952,
+          6.716677696344616,
+          6.8577875818265515,
+          6.927579197117314,
+          6.7031233765681115,
+          6.990308960740732,
+          7.222012012765882,
+          6.42919969477928,
+          5.91632495816912,
+          5.597821852337752,
+          7.043426668801143,
+          6.2723102560385975,
+          5.852827065519886,
+          5.755633995872223,
+          6.5998887199850955,
+          6.630437475095194
+        ],
+        "mean_cost_inclusive_delta": -5.542469010388019,
+        "holm_p": 0.0000057220458984375,
+        "supported_numeric": false
+      },
+      {
+        "arm": "tree",
+        "metric": "semantic",
+        "delta": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "p": 1,
+        "seed_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "holm_p": 1,
+        "supported_numeric": false
+      }
+    ],
+    "scope": "Training-only conditional statistical observers; both numerical gates and causal evidence needed for grammar induction. No AST grammar inferred by the denotation probe."
+  },
+  "verification": {
+    "cases": 120,
+    "grammar_probability_checks": 1683402,
+    "semantic_score_checks": 4986560,
+    "semantic_fit_spot_checks": 1280
+  },
+  "cases": [
+    {
+      "seed": 6601,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 3731,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6601,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 15435,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6601,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 24094,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6601,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6601,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38577,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6601,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6602,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 4613,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6602,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 12390,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6602,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22589,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6602,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6602,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38598,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6602,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6603,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 6391,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6603,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 15141,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6603,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 24759,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6603,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6603,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38430,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6603,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6604,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 3157,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6604,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 17696,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6604,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 21854,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6604,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6604,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38115,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6604,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6613,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 4844,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6613,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 11963,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6613,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22351,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6613,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6613,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38332,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6613,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6614,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 6468,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6614,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 12460,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6614,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 25977,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6614,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6614,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38150,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6614,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6615,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 5271,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6615,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 16786,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6615,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 23905,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6615,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6615,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38514,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6615,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6616,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 9030,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6616,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 15302,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6616,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22421,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6616,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6616,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38388,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6616,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6609,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 3619,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6609,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 16954,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6609,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 23345,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6609,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6609,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38542,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6609,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6610,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 6923,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6610,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 17591,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6610,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 21546,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6610,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6610,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38206,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6610,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6611,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 4585,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6611,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 13391,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6611,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 21630,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6611,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6611,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38710,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6611,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6612,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 4879,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6612,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 14875,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6612,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22281,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6612,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6612,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38360,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6612,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6617,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 4858,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6617,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 17787,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6617,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22743,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6617,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6617,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38206,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6617,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6618,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 5495,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6618,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 21175,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6618,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 23051,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6618,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6618,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38101,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6618,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6619,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 3017,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6619,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 14882,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6619,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22295,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6619,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6619,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38402,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6619,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6620,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 7182,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6620,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 12537,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6620,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22981,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6620,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6620,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38185,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6620,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6605,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 3311,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6605,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 10689,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6605,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 24010,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6605,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6605,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38311,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6605,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6606,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 4074,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6606,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 15463,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6606,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22799,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6606,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6606,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38654,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6606,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6607,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 6412,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6607,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 16695,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6607,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 24150,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6607,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6607,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38514,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6607,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    },
+    {
+      "seed": 6608,
+      "arm": "recurrent",
+      "result": "PASS",
+      "grammar_probability_checks": 3206,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6608,
+      "arm": "attention",
+      "result": "PASS",
+      "grammar_probability_checks": 9289,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6608,
+      "arm": "tree",
+      "result": "PASS",
+      "grammar_probability_checks": 22925,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6608,
+      "arm": "holistic",
+      "result": "PASS",
+      "grammar_probability_checks": 2723,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6608,
+      "arm": "random",
+      "result": "PASS",
+      "grammar_probability_checks": 38374,
+      "semantic_score_checks": 48808,
+      "semantic_fit_spot_checks": 12,
+      "train_rows": 380,
+      "query_events": 6442
+    },
+    {
+      "seed": 6608,
+      "arm": "no_channel",
+      "result": "PASS",
+      "grammar_probability_checks": 0,
+      "semantic_score_checks": 5288,
+      "semantic_fit_spot_checks": 4,
+      "train_rows": 380,
+      "query_events": 1002
+    }
+  ],
+  "local_audit": {
+    "result": "PASS",
+    "cases": 120,
+    "unique_queries": 240506,
+    "heldout_grammar_checks": 256000,
+    "heldout_semantic_checks": 153600,
+    "N3_pair_checks": 23040,
+    "independent_exact_signflip": [
+      {
+        "arm": "recurrent",
+        "metric": "grammar",
+        "p": 0.083984375,
+        "delta": 0.5343351324788238
+      },
+      {
+        "arm": "recurrent",
+        "metric": "semantic",
+        "p": 1,
+        "delta": 0
+      },
+      {
+        "arm": "attention",
+        "metric": "grammar",
+        "p": 0.0000019073486328125,
+        "delta": 4.339844713321005
+      },
+      {
+        "arm": "attention",
+        "metric": "semantic",
+        "p": 1,
+        "delta": 0
+      },
+      {
+        "arm": "tree",
+        "metric": "grammar",
+        "p": 0.0000019073486328125,
+        "delta": 6.3984518239828505
+      },
+      {
+        "arm": "tree",
+        "metric": "semantic",
+        "p": 1,
+        "delta": 0
+      }
+    ],
+    "audit_source_sha256": "0dabf4f623f7bd6f78184f72344867de9c59232f148380a44d7633608a47977c",
+    "audit_result_sha256": "05d05f61b5c74fae315e2dab74ffdbf7d7ed8f03008472e4fe4b432e788b6076",
+    "scope": "Independent local raw primary replay, count-table probability and exact sign-flip enumeration; no independent agent training or external provider."
+  },
+  "heldout_learned_observer_summary": {
+    "recurrent": {
+      "selected_markov_bits": 7.94728,
+      "semantic_agreement": 0.44557581018518516,
+      "type_accuracy": 0.9678125,
+      "typed_exact": 0,
+      "mean_seed_profile_rank_correlation": -0.01917293233082706
+    },
+    "attention": {
+      "selected_markov_bits": 12.73095,
+      "semantic_agreement": 0.4332855902777778,
+      "type_accuracy": 0.9228125,
+      "typed_exact": 0,
+      "mean_seed_profile_rank_correlation": -0.022180451127819543
+    },
+    "tree": {
+      "selected_markov_bits": 15.46764,
+      "semantic_agreement": 0.44842881944444446,
+      "type_accuracy": 0.94796875,
+      "typed_exact": 0,
+      "mean_seed_profile_rank_correlation": -0.010150375939849614
+    }
+  },
+  "artifacts": [
+    {
+      "id": 16300730712,
+      "name": "neura-n4-observer-6601",
+      "digest": "sha256:01ed11664ccdd9435c2804942fd4593b0a643b06789b36f9ea3f32bc73e1f2ba",
+      "size_in_bytes": 4524255,
+      "expires_at": "2027-03-09T15:06:53Z"
+    },
+    {
+      "id": 16300251710,
+      "name": "neura-n4-inference",
+      "digest": "sha256:e2ecfa2d9a2b73817541de9a937ba6ee28f4dd93e300dbfebde8887d9c3a0c62",
+      "size_in_bytes": 17204,
+      "expires_at": "2027-03-09T15:06:53Z"
+    },
+    {
+      "id": 16300226431,
+      "name": "neura-n4-observer-6605",
+      "digest": "sha256:b7750f25b71201383aa89a477c47fa59fb5bd487b49c23d57da74f9250307c94",
+      "size_in_bytes": 4391926,
+      "expires_at": "2027-03-09T15:06:53Z"
+    },
+    {
+      "id": 16299426713,
+      "name": "neura-n4-observer-6617",
+      "digest": "sha256:4ab0456383fc8f5be2cb29274840cc1c07ed7ba885c56e70310e0be726d1fe06",
+      "size_in_bytes": 4588240,
+      "expires_at": "2027-03-09T15:06:53Z"
+    },
+    {
+      "id": 16299077293,
+      "name": "neura-n4-observer-6609",
+      "digest": "sha256:43fdff16e6df57af9b3fa4e138e6007e28eb8ec974346bfaa93d5c32e3311f5a",
+      "size_in_bytes": 4545557,
+      "expires_at": "2027-03-09T15:06:53Z"
+    },
+    {
+      "id": 16297524180,
+      "name": "neura-n4-observer-6613",
+      "digest": "sha256:8d549050c0fa812c3bb358afb03fe7e43838c6e6d5558e8e7ca24fbef209d2c6",
+      "size_in_bytes": 4579270,
+      "expires_at": "2027-03-09T15:06:53Z"
+    }
+  ],
+  "scope": "N4 verified negative for preregistered grammar induction. Attention/tree conditional predictive savings statistically strong, but self-contained costs erase them; all semantic exact contrasts zero; no stable positional rule ranks across seeds. Descriptive type and partial semantic information, not compositional grammar."
+}

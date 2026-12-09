@@ -369,8 +369,8 @@
       "gate_id": "N4",
       "predecessor_gate": "N3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Sequential predictive observer exceeds matched non-grammar/shuffled models after selection cost",
         "Training-only semantic observer generalizes denotations and causal message reuse beyond memorization and shuffled controls"
@@ -384,12 +384,22 @@
         "research/NEURA_N/n4_protocol.json",
         "research/NEURA_N/n4_observer.py",
         "research/NEURA_N/verify_n4.py",
-        ".github/workflows/neura-n4.yml"
+        ".github/workflows/neura-n4.yml",
+        "research/NEURA_N/n4_evidence.json"
       ],
-      "verification": [],
+      "verification": [
+        "120 observer cases; 45,600 fit rows and 664,240 query events; all six scoped CI jobs success",
+        "1,683,402 independent grammar probability checks, 4,986,560 semantic score checks, 1,280 semantic fit spot checks",
+        "Local archive manifests, 256,000 heldout grammar checks, 153,600 heldout semantic checks and 23,040 N3 pair checks; independent exact sign flips match all six contrasts"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Reconcile scoped N4 execution, verify observer evidence and inference, then qualify N4."
+      "limitations": [
+        "Conditional Markov predictability is not semantic grammar; cost-inclusive comparisons fail for attention and tree; recurrent not significant",
+        "All learned semantic observer exact rates zero despite high type accuracy; observer predicts denotation, not AST",
+        "Fixed finite corpus, model-assisted wires, heldout identity disjointness makes nearest memory exact success structurally impossible; other matched shuffled and prior controls included",
+        "Rank stability close to zero; same-provider verification, not independent external replication"
+      ],
+      "next_action": "N5 qualification: independent cross-gate semantics, leakage/alias controls, adversarial substitutions and fixed engineered grammar."
     },
     {
       "gate_id": "N5",
