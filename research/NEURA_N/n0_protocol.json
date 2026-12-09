@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "gate": "N0",
+  "seed": 6100,
+  "environment": "typed finite algebra v1",
+  "domain": {
+    "integer": "Z/3Z",
+    "boolean": [
+      false,
+      true
+    ],
+    "variables": {
+      "I": [
+        "x",
+        "y",
+        "z"
+      ],
+      "B": [
+        "p",
+        "q"
+      ]
+    }
+  },
+  "depth": "leaf=0; operator=1+max(child depth)",
+  "max_nodes": 25,
+  "max_attempts_per_stratum": 150000,
+  "semantic_identity": "type plus exact denotation over lexicographically enumerated 108 assignments",
+  "canonical_identity": "ordered typed AST, commutative children sorted; no associative rewriting",
+  "held_composition": [
+    "sub parent with immediate mul child",
+    "and parent with immediate not child"
+  ],
+  "held_shape": "any node with at least two nonleaf children",
+  "strata": [
+    [
+      "train",
+      1,
+      40
+    ],
+    [
+      "train",
+      2,
+      120
+    ],
+    [
+      "train",
+      3,
+      240
+    ],
+    [
+      "dev",
+      2,
+      30
+    ],
+    [
+      "dev",
+      3,
+      50
+    ],
+    [
+      "composition",
+      2,
+      40
+    ],
+    [
+      "composition",
+      3,
+      40
+    ],
+    [
+      "shape",
+      2,
+      40
+    ],
+    [
+      "shape",
+      3,
+      40
+    ],
+    [
+      "depth4",
+      4,
+      80
+    ],
+    [
+      "depth5",
+      5,
+      80
+    ]
+  ],
+  "type_balance": "exact half I and B within every stratum",
+  "split_policy": "primary semantic and canonical identities globally disjoint; train/dev exclude both held flags; composition only held composition; shape only held shape; depth4/5 unrestricted, report flags",
+  "alias_diagnostic": "independently wrap train expressions in typed identity operators; separate excluded diagnostic; not primary test",
+  "reserved_replication_seed": 6199,
+  "qualification": [
+    "exact counts",
+    "independent stack evaluator against all truth tables",
+    "separate canonical and typed validation",
+    "disjoint primary denotations and canonical trees",
+    "typed leaf/arity rejection",
+    "alias and ordered role witnesses",
+    "deterministic regenerate twice"
+  ],
+  "agent_observation": "typed AST serialized as structural tokens only; no record identifier, hash, split name or denotation",
+  "limits": "finite mod-3/Boolean task grammar supplied by experimenter; no message grammar or learned claims at N0"
+}
