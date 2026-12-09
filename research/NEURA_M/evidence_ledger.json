@@ -444,17 +444,21 @@
       "gate_id": "O0",
       "predecessor_gate": "N5",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "PARTIAL",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
+      "hypotheses": [
+        "Grounded continuous procedural world has audited latent/regime holdouts and verified causal interventions; no agent learning hypothesis in O0"
+      ],
+      "preregistration_ref": "research/NEURA_O/o0_protocol.json",
       "source_commit": null,
       "run_ids": [],
-      "evidence": [],
+      "evidence": [
+        "research/NEURA_O/o0_protocol.json"
+      ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Implement, generate and independently audit continuous procedural worlds and agent/observer data separation."
     },
     {
       "gate_id": "O1",

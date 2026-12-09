@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "gate": "O0",
+  "predecessor": "638cd80e6e67ab19b0801461317b1d0ee161db8d",
+  "specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md §7 O0 and §4",
+  "generator": {
+    "seed": 7001,
+    "rng": "numpy PCG64",
+    "counts": {
+      "train": 512,
+      "dev": 128,
+      "composition": 128,
+      "appearance": 128,
+      "extrapolation": 128,
+      "combined": 128,
+      "intervention_base": 128,
+      "intervention_counterfactual": 128
+    },
+    "objects": 3,
+    "observed_steps": 3,
+    "views": 2,
+    "pixel_size": 32,
+    "dt": 0.5,
+    "position_bound": 0.95,
+    "max_attempts_per_scene": 1000,
+    "scope": "Noncolliding idealized planar three-object world; stable identity slots are a disclosed raw sensor structural bias. Each object has independent causal core inertia, shell drag and signed field response; surface color/shape/radius and backgrounds are rendering nuisances. Not a real-world physics simulator."
+  },
+  "latent": {
+    "mass_normal": [
+      [
+        0.7,
+        1.2
+      ],
+      [
+        1.8,
+        2.4
+      ]
+    ],
+    "drag_normal": [
+      [
+        0.06,
+        0.18
+      ],
+      [
+        0.32,
+        0.48
+      ]
+    ],
+    "mass_extrapolation": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        2.8,
+        3.3
+      ]
+    ],
+    "drag_extrapolation": [
+      [
+        0.01,
+        0.04
+      ],
+      [
+        0.6,
+        0.72
+      ]
+    ],
+    "polarity": [
+      -1,
+      1
+    ],
+    "train_combinations": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "composition_rule": "One designated object has mass_class=1 and drag_class=1; other two from train combinations. Target rotates by scene index.",
+    "extrapolation_rule": "All objects use disjoint continuous factor intervals; train combinations except combined target.",
+    "intervention_rule": "128 pairs from normal base worlds; target i mod 3, factor floor(i/3) mod 3; mass or drag set to midpoint of opposite class normal interval, polarity negated. Initial state, actions and nuisance identical; only one scalar latent factor changed."
+  },
+  "dynamics": {
+    "state": "[x,y,vx,vy]",
+    "action": "[Fx,Fy,field] per object",
+    "transition": "vx'=(1-drag)*vx+Fx/mass+polarity*field; vy'=(1-drag)*vy+Fy/mass; pos'=pos+0.5*v'",
+    "initial": "x uniform [-.25,.25]; y lane [-.55,0,.55] plus uniform [-.04,.04]; velocity uniform [-.02,.02]",
+    "observed_actions": "step0 push Fx sign-uniform magnitude [.08,.14], Fy uniform [-.025,.025], field0; step1 coast all zero; step2 field sign-uniform magnitude [.08,.13], force0",
+    "query_action": "Fx uniform [-.14,.14], Fy [-.04,.04], field [-.12,.12]",
+    "reward": "Scalar negative mean squared error for predicted next kinematics; affordance tasks use actual displacement and motion direction derived from transition, never hidden factors as discovery inputs."
+  },
+  "render": {
+    "normal_palette_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "normal_shapes": [
+      0,
+      1,
+      2
+    ],
+    "shift_palette_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "shift_shapes": [
+      3,
+      4,
+      5
+    ],
+    "radius_pixels": [
+      2,
+      3
+    ],
+    "shape_names": [
+      "disk",
+      "square",
+      "diamond",
+      "cross",
+      "ring",
+      "triangle"
+    ],
+    "core_shell": "Fixed bright one-pixel core on separately sampled outer shape/color shell, no causal labels encoded in initial appearance.",
+    "background": "Normal backgrounds 0/1; shifted 2/3; deterministic stripe patterns. Two independently sampled nuisance views of identical trajectory; paired interventions retain identical nuisances.",
+    "palette": [
+      [
+        190,
+        70,
+        60
+      ],
+      [
+        55,
+        145,
+        200
+      ],
+      [
+        90,
+        175,
+        75
+      ],
+      [
+        220,
+        155,
+        45
+      ],
+      [
+        150,
+        80,
+        190
+      ],
+      [
+        50,
+        185,
+        170
+      ],
+      [
+        230,
+        105,
+        145
+      ],
+      [
+        90,
+        120,
+        230
+      ],
+      [
+        175,
+        210,
+        65
+      ],
+      [
+        210,
+        120,
+        50
+      ],
+      [
+        100,
+        205,
+        225
+      ],
+      [
+        195,
+        160,
+        230
+      ]
+    ]
+  },
+  "data_contract": {
+    "agent_inputs": [
+      "pixels:uint8 N×2×4×32×32×3",
+      "kinematics:float64 N×4×3×4 (alternative raw continuous sensor, slots disclosed)",
+      "actions:float64 N×3×3×3",
+      "query_actions:float64 N×3×3"
+    ],
+    "outcomes": "Separate outcomes.npz containing next kinematics, next pixel frames, scalar/task outcome labels derived from transition. Access only as environment response/reconstruction target.",
+    "observer_only": "Separate observer_truth.npz (mass,drag,polarity,classes,nuisance,background) and metadata.json (splits and counterfactual pair indices); no concept labels or simulator latent values in discovery-arm observation tensors.",
+    "boundary": "Data contract and source audit, not OS-level security isolation."
+  },
+  "qualification": {
+    "independent_scalar_simulation": "All 1408 scenes × 4 transitions × 3 objects, compare all state coordinates at 1e-12 tolerance; verify query rewards and affordances.",
+    "independent_raster": "Separate renderer using independently calculated masks; compare all two-view observed and query pixels exactly.",
+    "split_audit": "Exact declared counts; disjoint latent hashes except explicitly paired shared non-target values; normal/extrapolative interval and composition constraints; exact appearance regime separation; paired interventions one latent coordinate and unchanged nuisance/initial/action, other-object trajectories invariant.",
+    "nuisance_audit": "Train empirical mutual information for each categorical color/shape/radius/background vs mass_class/drag_class/polarity, each view pooled over objects: max <.03 bits. Maximum abs Pearson correlation between initial x,y,vx,vy and latent mass/drag/polarity <.12. Report all values and no guarantee of population independence.",
+    "determinism": "Rebuild independently with same seed; logical array equality and metadata equality, manifest SHA-256; bounded rejection counts preserved.",
+    "resource": "CPU NumPy, one scoped CI job, no neural training in O0."
+  },
+  "scope": "Environment and data qualification only; no learned abstraction claim. Ground truth only simulator/observer, discovery observation interface omits factor labels."
+}
