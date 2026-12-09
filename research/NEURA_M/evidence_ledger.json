@@ -305,15 +305,21 @@
         "research/NEURA_N/n2_protocol.json",
         "research/NEURA_N/n2_composition.py",
         "research/NEURA_N/verify_n2.py",
-        ".github/workflows/neura-n2-pilot.yml"
+        ".github/workflows/neura-n2-pilot.yml",
+        "research/NEURA_N/n2_pilot_evidence.json",
+        "research/NEURA_N/n2_erasure.py",
+        "research/NEURA_N/n2_inference.py"
       ],
       "verification": [
         "Prospective protocol frozen before N2 learning; no results yet.",
-        "Observed five scoped CI jobs with N0 retrieval/verification successful; training in progress. No N2 gate pass."
+        "Observed five scoped CI jobs with N0 retrieval/verification successful; training in progress. No N2 gate pass.",
+        "Pilot 30/30 frozen model and independent semantic audits PASS; 460800 training exposures, 24300 frozen replays, 72000 perturbation/substitution replays; five artifact digests observed. Pilot scientific outcome descriptive, weak. All seeds retained."
       ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Reconcile scoped N2 pilot workflow from the implementation commit; inspect all five seed jobs, artifacts, frozen replay and semantic checks. Do not start confirmation before pilot verification."
+      "limitations": [
+        "Pilot +1 symbol perturbation is invertible, not information erasure; confirmation adds fixed-zero ablation on frozen weights, without tuning training, thresholds or hypotheses."
+      ],
+      "next_action": "Reconcile confirmation CI initiated by this commit; all 20 declared seeds x six arms, constant-position erasure and aggregate analysis; verify artifacts and classify N2 before N3."
     },
     {
       "gate_id": "N3",

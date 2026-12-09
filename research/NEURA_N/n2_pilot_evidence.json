@@ -1,0 +1,2970 @@
+{
+  "schema": 1,
+  "source_commit": "e09765d03988fdc723e343b49fd6d6f36289ca43",
+  "run_id": 48326593095,
+  "job_ids": [
+    148383293603,
+    148383293997,
+    148383294050,
+    148383294077,
+    148383294145
+  ],
+  "cases": [
+    {
+      "arm": "attention",
+      "seed": 6501,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 42048,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3791666666666667,
+          "wire_bits": 24,
+          "distinct_messages": 15,
+          "message_entropy": 3.6337834090041006
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 0.9875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3611111111111112,
+          "wire_bits": 24,
+          "distinct_messages": 52,
+          "message_entropy": 5.382935401402811
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 0.8875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3438657407407408,
+          "wire_bits": 24,
+          "distinct_messages": 54,
+          "message_entropy": 5.505875438448055
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 0.95,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.37615740740740744,
+          "wire_bits": 24,
+          "distinct_messages": 65,
+          "message_entropy": 5.909183719779185
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 0.9,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4136243386243387,
+          "wire_bits": 24,
+          "distinct_messages": 57,
+          "message_entropy": 5.7184989097712045
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 0.9,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4156249999999998,
+          "wire_bits": 24,
+          "distinct_messages": 55,
+          "message_entropy": 5.5653115322251
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9710526315789474,
+          "canonical_exact": 0.060526315789473685,
+          "semantic_exact": 0.060526315789473685,
+          "semantic_agreement": 0.4884746588693955,
+          "wire_bits": 24,
+          "distinct_messages": 171,
+          "message_entropy": 6.890485322375208
+        }
+      },
+      "seconds": 4.394888643999991,
+      "result": "PASS"
+    },
+    {
+      "arm": "holistic",
+      "seed": 6501,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.26944444444444443,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2680555555555556,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.27083333333333337,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.26041666666666663,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2582010582010582,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2506944444444445,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9736842105263158,
+          "canonical_exact": 0.1763157894736842,
+          "semantic_exact": 0.1763157894736842,
+          "semantic_agreement": 0.46120857699805035,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 2.4526452279999944,
+      "result": "PASS"
+    },
+    {
+      "arm": "no_channel",
+      "seed": 6501,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 0,
+      "intervention_accuracy": null,
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.23888888888888893,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.23611111111111102,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.236574074074074,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2305555555555554,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25026455026455025,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24999999999999983,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24415204678362568,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        }
+      },
+      "seconds": 1.8945533670000145,
+      "result": "PASS"
+    },
+    {
+      "arm": "random",
+      "seed": 6501,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2416666666666667,
+          "wire_bits": 24,
+          "distinct_messages": 40,
+          "message_entropy": 5.3219280948873635
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2324074074074074,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.23842592592592587,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.23773148148148143,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2526455026455026,
+          "wire_bits": 24,
+          "distinct_messages": 70,
+          "message_entropy": 6.129283016944973
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25555555555555554,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24551656920077963,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 2.5795656500000064,
+      "result": "PASS"
+    },
+    {
+      "arm": "recurrent",
+      "seed": 6501,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 23680,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.41388888888888886,
+          "wire_bits": 24,
+          "distinct_messages": 7,
+          "message_entropy": 2.2833830982290135
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.45034722222222207,
+          "wire_bits": 24,
+          "distinct_messages": 39,
+          "message_entropy": 4.897050833861853
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3891203703703704,
+          "wire_bits": 24,
+          "distinct_messages": 21,
+          "message_entropy": 3.663567526324757
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.37395833333333334,
+          "wire_bits": 24,
+          "distinct_messages": 25,
+          "message_entropy": 3.8997215671635885
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0.014285714285714285,
+          "semantic_exact": 0.014285714285714285,
+          "semantic_agreement": 0.48650793650793656,
+          "wire_bits": 24,
+          "distinct_messages": 28,
+          "message_entropy": 4.408633417318187
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.44305555555555565,
+          "wire_bits": 24,
+          "distinct_messages": 26,
+          "message_entropy": 4.128466522292708
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.04736842105263158,
+          "semantic_exact": 0.05,
+          "semantic_agreement": 0.5040448343079916,
+          "wire_bits": 24,
+          "distinct_messages": 64,
+          "message_entropy": 5.093213805073237
+        }
+      },
+      "seconds": 4.680013389999999,
+      "result": "PASS"
+    },
+    {
+      "arm": "tree",
+      "seed": 6501,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 21376,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3861111111111111,
+          "wire_bits": 24,
+          "distinct_messages": 13,
+          "message_entropy": 3.170184088987017
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4554398148148146,
+          "wire_bits": 24,
+          "distinct_messages": 59,
+          "message_entropy": 5.712492001110315
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 0.95,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4361111111111112,
+          "wire_bits": 24,
+          "distinct_messages": 70,
+          "message_entropy": 6.062492001110315
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.43032407407407414,
+          "wire_bits": 24,
+          "distinct_messages": 67,
+          "message_entropy": 5.943619813556229
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 0.9857142857142858,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.48875661375661383,
+          "wire_bits": 24,
+          "distinct_messages": 60,
+          "message_entropy": 5.843568731230684
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 0.9875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.42037037037037034,
+          "wire_bits": 24,
+          "distinct_messages": 67,
+          "message_entropy": 5.978055907333272
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.09736842105263158,
+          "semantic_exact": 0.09736842105263158,
+          "semantic_agreement": 0.5542397660818708,
+          "wire_bits": 24,
+          "distinct_messages": 188,
+          "message_entropy": 7.215946983649614
+        }
+      },
+      "seconds": 5.884813616999992,
+      "result": "PASS"
+    },
+    {
+      "arm": "attention",
+      "seed": 6502,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 42048,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0.025,
+          "semantic_agreement": 0.3791666666666667,
+          "wire_bits": 24,
+          "distinct_messages": 13,
+          "message_entropy": 3.249581770147835
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.390162037037037,
+          "wire_bits": 24,
+          "distinct_messages": 39,
+          "message_entropy": 4.858834766578594
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2637731481481481,
+          "wire_bits": 24,
+          "distinct_messages": 49,
+          "message_entropy": 5.3176943895418916
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2689814814814815,
+          "wire_bits": 24,
+          "distinct_messages": 55,
+          "message_entropy": 5.416359695213928
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 0.9857142857142858,
+          "canonical_exact": 0.014285714285714285,
+          "semantic_exact": 0.02857142857142857,
+          "semantic_agreement": 0.4859788359788359,
+          "wire_bits": 24,
+          "distinct_messages": 46,
+          "message_entropy": 5.300153016697713
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4087962962962961,
+          "wire_bits": 24,
+          "distinct_messages": 58,
+          "message_entropy": 5.728055907333273
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9947368421052631,
+          "canonical_exact": 0.07894736842105263,
+          "semantic_exact": 0.08421052631578947,
+          "semantic_agreement": 0.5151803118908376,
+          "wire_bits": 24,
+          "distinct_messages": 128,
+          "message_entropy": 6.411804905208784
+        }
+      },
+      "seconds": 4.286869201000002,
+      "result": "PASS"
+    },
+    {
+      "arm": "holistic",
+      "seed": 6502,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24814814814814815,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2587962962962963,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25925925925925924,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24126984126984127,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24004629629629642,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9605263157894737,
+          "canonical_exact": 0.1868421052631579,
+          "semantic_exact": 0.19210526315789472,
+          "semantic_agreement": 0.48233430799220234,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 2.362280351999999,
+      "result": "PASS"
+    },
+    {
+      "arm": "no_channel",
+      "seed": 6502,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 0,
+      "intervention_accuracy": null,
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2652777777777778,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2740740740740741,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.27499999999999997,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2689814814814815,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2462962962962963,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24328703703703702,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.002631578947368421,
+          "semantic_exact": 0.002631578947368421,
+          "semantic_agreement": 0.26101364522417175,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        }
+      },
+      "seconds": 1.784684279000004,
+      "result": "PASS"
+    },
+    {
+      "arm": "random",
+      "seed": 6502,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.23888888888888887,
+          "wire_bits": 24,
+          "distinct_messages": 40,
+          "message_entropy": 5.3219280948873635
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2525462962962963,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2666666666666667,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2574074074074074,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.23677248677248686,
+          "wire_bits": 24,
+          "distinct_messages": 70,
+          "message_entropy": 6.129283016944973
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24328703703703708,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25726120857699797,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 2.472418970999996,
+      "result": "PASS"
+    },
+    {
+      "arm": "recurrent",
+      "seed": 6502,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 23680,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.40555555555555556,
+          "wire_bits": 24,
+          "distinct_messages": 15,
+          "message_entropy": 3.241299799522413
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4262731481481481,
+          "wire_bits": 24,
+          "distinct_messages": 39,
+          "message_entropy": 4.679226809296597
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3917824074074074,
+          "wire_bits": 24,
+          "distinct_messages": 26,
+          "message_entropy": 4.093776852063957
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.41284722222222225,
+          "wire_bits": 24,
+          "distinct_messages": 32,
+          "message_entropy": 4.452057347497383
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4683862433862433,
+          "wire_bits": 24,
+          "distinct_messages": 32,
+          "message_entropy": 4.71508703894938
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4583333333333332,
+          "wire_bits": 24,
+          "distinct_messages": 34,
+          "message_entropy": 4.558058140377306
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.042105263157894736,
+          "semantic_exact": 0.042105263157894736,
+          "semantic_agreement": 0.4966130604288497,
+          "wire_bits": 24,
+          "distinct_messages": 67,
+          "message_entropy": 5.394115686277485
+        }
+      },
+      "seconds": 4.378115045000001,
+      "result": "PASS"
+    },
+    {
+      "arm": "tree",
+      "seed": 6502,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.00625,
+        0,
+        0.003125,
+        0,
+        0.003125,
+        0.003125
+      ],
+      "metric_groups": 7,
+      "params_sender": 21376,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.42222222222222205,
+          "wire_bits": 24,
+          "distinct_messages": 11,
+          "message_entropy": 2.919099746425994
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4256944444444444,
+          "wire_bits": 24,
+          "distinct_messages": 42,
+          "message_entropy": 4.97019102629464
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4158564814814816,
+          "wire_bits": 24,
+          "distinct_messages": 69,
+          "message_entropy": 6.018619813556228
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 0.975,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4115740740740742,
+          "wire_bits": 24,
+          "distinct_messages": 70,
+          "message_entropy": 6.062492001110314
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 0.9714285714285714,
+          "canonical_exact": 0,
+          "semantic_exact": 0.014285714285714285,
+          "semantic_agreement": 0.48690476190476184,
+          "wire_bits": 24,
+          "distinct_messages": 50,
+          "message_entropy": 5.496930695423677
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 0.9875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4523148148148147,
+          "wire_bits": 24,
+          "distinct_messages": 67,
+          "message_entropy": 5.968619813556228
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9921052631578947,
+          "canonical_exact": 0.10263157894736842,
+          "semantic_exact": 0.10263157894736842,
+          "semantic_agreement": 0.5515350877192972,
+          "wire_bits": 24,
+          "distinct_messages": 161,
+          "message_entropy": 6.9516454214245815
+        }
+      },
+      "seconds": 5.738519676000003,
+      "result": "PASS"
+    },
+    {
+      "arm": "attention",
+      "seed": 6503,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 42048,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3805555555555556,
+          "wire_bits": 24,
+          "distinct_messages": 5,
+          "message_entropy": 1.9015191363200534
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.40405092592592584,
+          "wire_bits": 24,
+          "distinct_messages": 31,
+          "message_entropy": 4.070227389317543
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 0.975,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.37037037037037046,
+          "wire_bits": 24,
+          "distinct_messages": 52,
+          "message_entropy": 5.3628148954723525
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 0.9875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.33622685185185197,
+          "wire_bits": 24,
+          "distinct_messages": 50,
+          "message_entropy": 5.412814895472353
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4599206349206349,
+          "wire_bits": 24,
+          "distinct_messages": 32,
+          "message_entropy": 4.675362481076146
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.43298611111111096,
+          "wire_bits": 24,
+          "distinct_messages": 36,
+          "message_entropy": 4.658834766578595
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9973684210526316,
+          "canonical_exact": 0.02631578947368421,
+          "semantic_exact": 0.02631578947368421,
+          "semantic_agreement": 0.4475877192982451,
+          "wire_bits": 24,
+          "distinct_messages": 54,
+          "message_entropy": 4.9737487513379595
+        }
+      },
+      "seconds": 8.244950189999997,
+      "result": "PASS"
+    },
+    {
+      "arm": "holistic",
+      "seed": 6503,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.003125,
+        0.003125,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.175,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1784722222222223,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1777777777777778,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.17523148148148152,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0.014285714285714285,
+          "semantic_agreement": 0.19537037037037042,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.17222222222222222,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9631578947368421,
+          "canonical_exact": 0.19210526315789472,
+          "semantic_exact": 0.19210526315789472,
+          "semantic_agreement": 0.48435672514619826,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 5.072961558000031,
+      "result": "PASS"
+    },
+    {
+      "arm": "no_channel",
+      "seed": 6503,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 0,
+      "intervention_accuracy": null,
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25416666666666665,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2597222222222222,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25393518518518526,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25231481481481494,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25873015873015875,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24814814814814815,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.002631578947368421,
+          "semantic_exact": 0.002631578947368421,
+          "semantic_agreement": 0.25263157894736843,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        }
+      },
+      "seconds": 3.470109166000043,
+      "result": "PASS"
+    },
+    {
+      "arm": "random",
+      "seed": 6503,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25416666666666665,
+          "wire_bits": 24,
+          "distinct_messages": 40,
+          "message_entropy": 5.3219280948873635
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2597222222222222,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25393518518518526,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25231481481481494,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.25873015873015875,
+          "wire_bits": 24,
+          "distinct_messages": 70,
+          "message_entropy": 6.129283016944973
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.24814814814814815,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.002631578947368421,
+          "semantic_exact": 0.002631578947368421,
+          "semantic_agreement": 0.25263157894736843,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 5.337005905000012,
+      "result": "PASS"
+    },
+    {
+      "arm": "recurrent",
+      "seed": 6503,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 23680,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0.05,
+          "semantic_agreement": 0.40069444444444446,
+          "wire_bits": 24,
+          "distinct_messages": 8,
+          "message_entropy": 2.70912588757734
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.43263888888888874,
+          "wire_bits": 24,
+          "distinct_messages": 15,
+          "message_entropy": 3.296303748401316
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.40150462962962974,
+          "wire_bits": 24,
+          "distinct_messages": 27,
+          "message_entropy": 4.1971042549260185
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4008101851851853,
+          "wire_bits": 24,
+          "distinct_messages": 26,
+          "message_entropy": 4.217171339792315
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.44563492063492066,
+          "wire_bits": 24,
+          "distinct_messages": 23,
+          "message_entropy": 4.286884632505992
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4297453703703703,
+          "wire_bits": 24,
+          "distinct_messages": 27,
+          "message_entropy": 4.261803095506427
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.02894736842105263,
+          "semantic_exact": 0.02894736842105263,
+          "semantic_agreement": 0.45621345029239707,
+          "wire_bits": 24,
+          "distinct_messages": 36,
+          "message_entropy": 4.637832662557951
+        }
+      },
+      "seconds": 8.716797596999982,
+      "result": "PASS"
+    },
+    {
+      "arm": "tree",
+      "seed": 6503,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0.003125,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 21376,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0.025,
+          "semantic_agreement": 0.4291666666666666,
+          "wire_bits": 24,
+          "distinct_messages": 12,
+          "message_entropy": 3.0721735728363466
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 0.975,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4434027777777777,
+          "wire_bits": 24,
+          "distinct_messages": 50,
+          "message_entropy": 5.301318838740552
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 0.975,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.46030092592592614,
+          "wire_bits": 24,
+          "distinct_messages": 71,
+          "message_entropy": 6.087492001110315
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 0.95,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4010416666666668,
+          "wire_bits": 24,
+          "distinct_messages": 71,
+          "message_entropy": 6.087492001110315
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 0.9571428571428572,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.46600529100529087,
+          "wire_bits": 24,
+          "distinct_messages": 54,
+          "message_entropy": 5.622000516883155
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.404398148148148,
+          "wire_bits": 24,
+          "distinct_messages": 67,
+          "message_entropy": 5.987492001110315
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9973684210526316,
+          "canonical_exact": 0.11842105263157894,
+          "semantic_exact": 0.12105263157894737,
+          "semantic_agreement": 0.5511208576998045,
+          "wire_bits": 24,
+          "distinct_messages": 175,
+          "message_entropy": 7.016003997953544
+        }
+      },
+      "seconds": 10.442298004999998,
+      "result": "PASS"
+    },
+    {
+      "arm": "attention",
+      "seed": 6504,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0.003125,
+        0.003125,
+        0,
+        0,
+        0.003125,
+        0,
+        0.003125
+      ],
+      "metric_groups": 7,
+      "params_sender": 42048,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.41041666666666654,
+          "wire_bits": 24,
+          "distinct_messages": 7,
+          "message_entropy": 2.2353290255842264
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.43298611111111096,
+          "wire_bits": 24,
+          "distinct_messages": 29,
+          "message_entropy": 4.340687847651302
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 0.9875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.45034722222222234,
+          "wire_bits": 24,
+          "distinct_messages": 30,
+          "message_entropy": 4.417747810606059
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.43182870370370363,
+          "wire_bits": 24,
+          "distinct_messages": 36,
+          "message_entropy": 4.81313778983439
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4493386243386243,
+          "wire_bits": 24,
+          "distinct_messages": 33,
+          "message_entropy": 4.776010789042101
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.44409722222222225,
+          "wire_bits": 24,
+          "distinct_messages": 41,
+          "message_entropy": 4.858834766578594
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9973684210526316,
+          "canonical_exact": 0.031578947368421054,
+          "semantic_exact": 0.034210526315789476,
+          "semantic_agreement": 0.4794834307992193,
+          "wire_bits": 24,
+          "distinct_messages": 62,
+          "message_entropy": 5.26625203665723
+        }
+      },
+      "seconds": 5.904289377999987,
+      "result": "PASS"
+    },
+    {
+      "arm": "holistic",
+      "seed": 6504,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0.003125,
+        0,
+        0,
+        0,
+        0,
+        0.003125,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.26944444444444443,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.268287037037037,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2553240740740741,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2613425925925926,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0.014285714285714285,
+          "semantic_exact": 0.014285714285714285,
+          "semantic_agreement": 0.2632275132275133,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.2567129629629631,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9473684210526315,
+          "canonical_exact": 0.17894736842105263,
+          "semantic_exact": 0.17894736842105263,
+          "semantic_agreement": 0.46023391812865483,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 3.0786308250000047,
+      "result": "PASS"
+    },
+    {
+      "arm": "no_channel",
+      "seed": 6504,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 0,
+      "intervention_accuracy": null,
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1784722222222222,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.17256944444444447,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.15462962962962962,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1622685185185186,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.18029100529100534,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.15416666666666673,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.002631578947368421,
+          "semantic_exact": 0.002631578947368421,
+          "semantic_agreement": 0.17344054580896692,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        }
+      },
+      "seconds": 2.5295572210000046,
+      "result": "PASS"
+    },
+    {
+      "arm": "random",
+      "seed": 6504,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1784722222222222,
+          "wire_bits": 24,
+          "distinct_messages": 40,
+          "message_entropy": 5.3219280948873635
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.17256944444444447,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1511574074074074,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1622685185185186,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.18822751322751327,
+          "wire_bits": 24,
+          "distinct_messages": 70,
+          "message_entropy": 6.129283016944973
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.15416666666666673,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.002631578947368421,
+          "semantic_exact": 0.002631578947368421,
+          "semantic_agreement": 0.17358674463937626,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 3.1850563990000182,
+      "result": "PASS"
+    },
+    {
+      "arm": "recurrent",
+      "seed": 6504,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 23680,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.39583333333333326,
+          "wire_bits": 24,
+          "distinct_messages": 9,
+          "message_entropy": 2.6188848757164194
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.44421296296296287,
+          "wire_bits": 24,
+          "distinct_messages": 25,
+          "message_entropy": 4.060354621742509
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3949074074074074,
+          "wire_bits": 24,
+          "distinct_messages": 25,
+          "message_entropy": 3.886777036667871
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4214120370370372,
+          "wire_bits": 24,
+          "distinct_messages": 29,
+          "message_entropy": 4.352455441170642
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.44867724867724884,
+          "wire_bits": 24,
+          "distinct_messages": 30,
+          "message_entropy": 4.520894710888526
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.430787037037037,
+          "wire_bits": 24,
+          "distinct_messages": 32,
+          "message_entropy": 4.5437768520639565
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.04736842105263158,
+          "semantic_exact": 0.05,
+          "semantic_agreement": 0.4782894736842097,
+          "wire_bits": 24,
+          "distinct_messages": 69,
+          "message_entropy": 5.255084073600571
+        }
+      },
+      "seconds": 5.920554266000011,
+      "result": "PASS"
+    },
+    {
+      "arm": "tree",
+      "seed": 6504,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0.003125,
+        0.003125,
+        0.003125,
+        0.003125,
+        0,
+        0,
+        0,
+        0.003125,
+        0,
+        0,
+        0.003125
+      ],
+      "metric_groups": 7,
+      "params_sender": 21376,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.36944444444444446,
+          "wire_bits": 24,
+          "distinct_messages": 15,
+          "message_entropy": 3.2502275588719067
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 0.975,
+          "canonical_exact": 0,
+          "semantic_exact": 0.0125,
+          "semantic_agreement": 0.4350694444444443,
+          "wire_bits": 24,
+          "distinct_messages": 58,
+          "message_entropy": 5.676807588956899
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 0.9875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.47013888888888894,
+          "wire_bits": 24,
+          "distinct_messages": 59,
+          "message_entropy": 5.657935401402811
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.46469907407407407,
+          "wire_bits": 24,
+          "distinct_messages": 66,
+          "message_entropy": 5.917371495179855
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.49100529100529117,
+          "wire_bits": 24,
+          "distinct_messages": 54,
+          "message_entropy": 5.611216409709391
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 0.975,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.42430555555555544,
+          "wire_bits": 24,
+          "distinct_messages": 62,
+          "message_entropy": 5.809183719779186
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9868421052631579,
+          "canonical_exact": 0.11578947368421053,
+          "semantic_exact": 0.12105263157894737,
+          "semantic_agreement": 0.5429824561403502,
+          "wire_bits": 24,
+          "distinct_messages": 181,
+          "message_entropy": 7.102241464734842
+        }
+      },
+      "seconds": 7.371393312999999,
+      "result": "PASS"
+    },
+    {
+      "arm": "attention",
+      "seed": 6505,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0.003125,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.003125,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 42048,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0.025,
+          "semantic_agreement": 0.37430555555555556,
+          "wire_bits": 24,
+          "distinct_messages": 18,
+          "message_entropy": 3.7012050593046006
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 0.9625,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.43344907407407396,
+          "wire_bits": 24,
+          "distinct_messages": 55,
+          "message_entropy": 5.532935401402812
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 0.9625,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3725694444444445,
+          "wire_bits": 24,
+          "distinct_messages": 57,
+          "message_entropy": 5.609183719779185
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 0.975,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.3784722222222224,
+          "wire_bits": 24,
+          "distinct_messages": 62,
+          "message_entropy": 5.751807588956898
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 0.9142857142857143,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.439153439153439,
+          "wire_bits": 24,
+          "distinct_messages": 52,
+          "message_entropy": 5.531078688646008
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 0.925,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.40995370370370343,
+          "wire_bits": 24,
+          "distinct_messages": 54,
+          "message_entropy": 5.555875438448057
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9368421052631579,
+          "canonical_exact": 0.08421052631578947,
+          "semantic_exact": 0.0868421052631579,
+          "semantic_agreement": 0.5083089668615975,
+          "wire_bits": 24,
+          "distinct_messages": 145,
+          "message_entropy": 6.766985289856951
+        }
+      },
+      "seconds": 5.206908005999999,
+      "result": "PASS"
+    },
+    {
+      "arm": "holistic",
+      "seed": 6505,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 0,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 0,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 0,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 0,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 0,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 0,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0,
+          "wire_bits": 24,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9631578947368421,
+          "canonical_exact": 0.24210526315789474,
+          "semantic_exact": 0.24210526315789474,
+          "semantic_agreement": 0.49286062378167594,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 2.507576776999997,
+      "result": "PASS"
+    },
+    {
+      "arm": "no_channel",
+      "seed": 6505,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 0,
+      "intervention_accuracy": null,
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1784722222222222,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.17256944444444447,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.15462962962962962,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1622685185185186,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.18029100529100534,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.15416666666666673,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.002631578947368421,
+          "semantic_exact": 0.002631578947368421,
+          "semantic_agreement": 0.17344054580896692,
+          "wire_bits": 0,
+          "distinct_messages": 1,
+          "message_entropy": 0
+        }
+      },
+      "seconds": 2.0074788350000006,
+      "result": "PASS"
+    },
+    {
+      "arm": "random",
+      "seed": 6505,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 0,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1944444444444444,
+          "wire_bits": 24,
+          "distinct_messages": 40,
+          "message_entropy": 5.3219280948873635
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.21307870370370377,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.19317129629629629,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1800925925925926,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.22010582010582017,
+          "wire_bits": 24,
+          "distinct_messages": 70,
+          "message_entropy": 6.129283016944973
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.1861111111111112,
+          "wire_bits": 24,
+          "distinct_messages": 80,
+          "message_entropy": 6.321928094887356
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.002631578947368421,
+          "semantic_exact": 0.002631578947368421,
+          "semantic_agreement": 0.19139863547758285,
+          "wire_bits": 24,
+          "distinct_messages": 380,
+          "message_entropy": 8.569855608330952
+        }
+      },
+      "seconds": 2.769228272999996,
+      "result": "PASS"
+    },
+    {
+      "arm": "recurrent",
+      "seed": 6505,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0.003125,
+        0,
+        0,
+        0.003125,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 23680,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.39652777777777776,
+          "wire_bits": 24,
+          "distinct_messages": 10,
+          "message_entropy": 2.7653115322251023
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.441898148148148,
+          "wire_bits": 24,
+          "distinct_messages": 45,
+          "message_entropy": 5.240311532225101
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.32685185185185184,
+          "wire_bits": 24,
+          "distinct_messages": 29,
+          "message_entropy": 4.203789416654745
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 0.9875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.29479166666666673,
+          "wire_bits": 24,
+          "distinct_messages": 29,
+          "message_entropy": 4.395767497108386
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.5080687830687829,
+          "wire_bits": 24,
+          "distinct_messages": 41,
+          "message_entropy": 5.168079981014334
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.458449074074074,
+          "wire_bits": 24,
+          "distinct_messages": 41,
+          "message_entropy": 5.080675283060513
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 0.9868421052631579,
+          "canonical_exact": 0.05789473684210526,
+          "semantic_exact": 0.060526315789473685,
+          "semantic_agreement": 0.5168615984405457,
+          "wire_bits": 24,
+          "distinct_messages": 95,
+          "message_entropy": 6.0438428745311485
+        }
+      },
+      "seconds": 4.974690926000001,
+      "result": "PASS"
+    },
+    {
+      "arm": "tree",
+      "seed": 6505,
+      "training_events": 15360,
+      "frozen_replays": 810,
+      "intervention_replays": 2880,
+      "intervention_accuracy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metric_groups": 7,
+      "params_sender": 21376,
+      "params_receiver": 25077,
+      "metrics": {
+        "alias_diagnostic": {
+          "n": 40,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.39861111111111114,
+          "wire_bits": 24,
+          "distinct_messages": 19,
+          "message_entropy": 3.887326145256008
+        },
+        "composition": {
+          "n": 80,
+          "valid_parse": 0.975,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4515046296296297,
+          "wire_bits": 24,
+          "distinct_messages": 62,
+          "message_entropy": 5.807935401402813
+        },
+        "depth4": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.444675925925926,
+          "wire_bits": 24,
+          "distinct_messages": 71,
+          "message_entropy": 6.087492001110315
+        },
+        "depth5": {
+          "n": 80,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.4293981481481482,
+          "wire_bits": 24,
+          "distinct_messages": 72,
+          "message_entropy": 6.112492001110314
+        },
+        "dev": {
+          "n": 70,
+          "valid_parse": 1,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.5095238095238095,
+          "wire_bits": 24,
+          "distinct_messages": 54,
+          "message_entropy": 5.63978783828082
+        },
+        "shape": {
+          "n": 80,
+          "valid_parse": 0.9875,
+          "canonical_exact": 0,
+          "semantic_exact": 0,
+          "semantic_agreement": 0.40104166666666663,
+          "wire_bits": 24,
+          "distinct_messages": 73,
+          "message_entropy": 6.1469280948873575
+        },
+        "train": {
+          "n": 380,
+          "valid_parse": 1,
+          "canonical_exact": 0.1394736842105263,
+          "semantic_exact": 0.1394736842105263,
+          "semantic_agreement": 0.5628411306042878,
+          "wire_bits": 24,
+          "distinct_messages": 199,
+          "message_entropy": 7.318701578915188
+        }
+      },
+      "seconds": 6.747903778000001,
+      "result": "PASS"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16297248993,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NzI0ODk5Mw==",
+      "name": "neura-n2-pilot-6501",
+      "size_in_bytes": 1430645,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16297248993",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16297248993/zip",
+      "expired": false,
+      "digest": "sha256:1906b32d4cdae7cf5fc542e588cac5224947176f39437ba2403ea9774172181c",
+      "created_at": "2026-12-09T14:40:56Z",
+      "updated_at": "2026-12-09T14:40:56Z",
+      "expires_at": "2027-03-09T14:39:53Z",
+      "workflow_run": {
+        "id": 48326593095,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "e09765d03988fdc723e343b49fd6d6f36289ca43"
+      }
+    },
+    {
+      "id": 16297164077,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NzE2NDA3Nw==",
+      "name": "neura-n2-pilot-6502",
+      "size_in_bytes": 1423541,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16297164077",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16297164077/zip",
+      "expired": false,
+      "digest": "sha256:f498f92556da28170f6e8d2bbaef72df4c65c99daab26ee37f9499ac1ce434ce",
+      "created_at": "2026-12-09T14:40:48Z",
+      "updated_at": "2026-12-09T14:40:48Z",
+      "expires_at": "2027-03-09T14:39:53Z",
+      "workflow_run": {
+        "id": 48326593095,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "e09765d03988fdc723e343b49fd6d6f36289ca43"
+      }
+    },
+    {
+      "id": 16296932066,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NjkzMjA2Ng==",
+      "name": "neura-n2-pilot-6505",
+      "size_in_bytes": 1443919,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16296932066",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16296932066/zip",
+      "expired": false,
+      "digest": "sha256:23c3a23c9e806be0b9e50573c042dcb8c625f94e31d331058fe5de6516998d51",
+      "created_at": "2026-12-09T14:40:49Z",
+      "updated_at": "2026-12-09T14:40:49Z",
+      "expires_at": "2027-03-09T14:39:53Z",
+      "workflow_run": {
+        "id": 48326593095,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "e09765d03988fdc723e343b49fd6d6f36289ca43"
+      }
+    },
+    {
+      "id": 16296392448,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NjM5MjQ0OA==",
+      "name": "neura-n2-pilot-6504",
+      "size_in_bytes": 1409197,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16296392448",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16296392448/zip",
+      "expired": false,
+      "digest": "sha256:c2842267d3bf38fc49baba3b115827860bdb1b26d2c6a80576fe1401a3ecd202",
+      "created_at": "2026-12-09T14:40:56Z",
+      "updated_at": "2026-12-09T14:40:56Z",
+      "expires_at": "2027-03-09T14:39:53Z",
+      "workflow_run": {
+        "id": 48326593095,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "e09765d03988fdc723e343b49fd6d6f36289ca43"
+      }
+    },
+    {
+      "id": 16294848401,
+      "node_id": "MDg6QXJ0aWZhY3QxNjI5NDg0ODQwMQ==",
+      "name": "neura-n2-pilot-6503",
+      "size_in_bytes": 1410414,
+      "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16294848401",
+      "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16294848401/zip",
+      "expired": false,
+      "digest": "sha256:39c802c245a4cd04aa186d1f7a046cfd7537f3f8947475a399b62c56416eef0e",
+      "created_at": "2026-12-09T14:41:23Z",
+      "updated_at": "2026-12-09T14:41:23Z",
+      "expires_at": "2027-03-09T14:39:53Z",
+      "workflow_run": {
+        "id": 48326593095,
+        "repository_id": 1488989173,
+        "head_repository_id": 1488989173,
+        "head_branch": "research/campaign-m-t",
+        "head_sha": "e09765d03988fdc723e343b49fd6d6f36289ca43"
+      }
+    }
+  ],
+  "scope": "Pilot only; all seed/arm frozen replay and independent prefix semantic audit PASS. No confirmatory inference. Position +1 perturbation is not erasure; add constant-symbol ablation to confirmation without changing training or hypotheses.",
+  "total_training_events": 460800,
+  "total_frozen_replays": 24300,
+  "total_intervention_replays": 72000
+}
