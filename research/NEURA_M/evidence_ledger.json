@@ -555,11 +555,15 @@
       "preregistration_ref": "research/NEURA_O/o2_protocol.json",
       "source_commit": null,
       "run_ids": [],
-      "evidence": [],
+      "evidence": [
+        "research/NEURA_O/o2_communicate.py",
+        "research/NEURA_O/verify_o2.py",
+        ".github/workflows/neura-o2.yml"
+      ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Implement and execute frozen 5-seed O2 pilot; verify raw symbol/task/intervention evidence."
+      "next_action": "Observe scoped O2 pilot CI, recover immutable output, independently replay metrics and conduct adversarial checks before disjoint confirmation."
     },
     {
       "gate_id": "O3",
