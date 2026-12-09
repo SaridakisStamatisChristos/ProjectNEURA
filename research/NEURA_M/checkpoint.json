@@ -264,10 +264,14 @@
       "evidence": [
         "research/NEURA_O/o1_predict.py",
         "research/NEURA_O/verify_o1.py",
-        "research/NEURA_O/o1_local_evidence.json"
+        "research/NEURA_O/o1_local_evidence.json",
+        "research/NEURA_O/o1_capacity_protocol.json",
+        "research/NEURA_O/o1_capacity.py",
+        "research/NEURA_O/verify_o1_capacity.py",
+        "research/NEURA_O/o1_capacity_evidence.json"
       ],
       "run_ids": [],
-      "reason": "Local training and replay complete; durable raw evidence and matched-trainable-capacity qualification outstanding"
+      "reason": "40 local model runs completed, including capacity sensitivity; durable raw evidence pending"
     }
   ],
   "artifacts": [
@@ -745,7 +749,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Execute preregistered O1 capacity sensitivity; retain raw outputs in scoped CI; audit before O2.",
+  "next_action": "Run single scoped O1 CI reproduction from immutable O0 artifact with pinned versions; download and independently replay resulting raw artifact; qualify O1 before O2.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -760,9 +764,8 @@
   },
   "pending_operation": {
     "gate": "O1",
-    "status": "PREREGISTERED_CAPACITY_SENSITIVITY",
-    "protocol": "research/NEURA_O/o1_capacity_protocol.json",
-    "next_action": "Execute preregistered O1 capacity sensitivity; retain raw outputs in scoped CI; audit before O2."
+    "status": "LOCAL_EXECUTED_CI_PENDING",
+    "next_action": "Run single scoped O1 CI reproduction from immutable O0 artifact with pinned versions; download and independently replay resulting raw artifact; qualify O1 before O2."
   },
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
@@ -774,8 +777,7 @@
   },
   "current_operation": {
     "gate": "O1",
-    "status": "PREREGISTERED_CAPACITY_SENSITIVITY",
-    "protocol": "research/NEURA_O/o1_capacity_protocol.json",
-    "next_action": "Execute preregistered O1 capacity sensitivity; retain raw outputs in scoped CI; audit before O2."
+    "status": "LOCAL_EXECUTED_CI_PENDING",
+    "next_action": "Run single scoped O1 CI reproduction from immutable O0 artifact with pinned versions; download and independently replay resulting raw artifact; qualify O1 before O2."
   }
 }

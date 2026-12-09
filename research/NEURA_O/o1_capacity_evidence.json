@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "preregistration_commit": "d3927ab20e86a4b08172f7846d17dacb22a90c9c",
+  "scope": "Post-primary sensitivity on same dataset and seeds; no independent confirmation, no revision of primary result.",
+  "status": "LOCAL_EXECUTED",
+  "scientific_outcome": "NOT_SUPPORTED (primary unchanged)",
+  "metric_replay": "PASS",
+  "model_runs": 15,
+  "training_seconds": 11.073615334999886,
+  "trainable_parameters": 1278,
+  "primary_learned_trainable_parameters": 1285,
+  "seed_columns": [
+    "seed",
+    "combined_mse",
+    "target_delta_mse",
+    "combined_probe_mean_r2"
+  ],
+  "seed_metrics": {
+    "opaque": [
+      [
+        7101,
+        0.005631411743986095,
+        0.003987454812473499,
+        -0.1635682702536536
+      ],
+      [
+        7102,
+        0.005316112435327143,
+        0.003658318276142232,
+        -0.16450405083827455
+      ],
+      [
+        7103,
+        0.005483905045140032,
+        0.0037440070440703617,
+        -0.16050033641104847
+      ],
+      [
+        7104,
+        0.00532058928536193,
+        0.003647005802254597,
+        -0.16207960387472467
+      ],
+      [
+        7105,
+        0.005448225472534857,
+        0.00284339735569726,
+        -0.16448190650812675
+      ]
+    ],
+    "raw": [
+      [
+        7101,
+        0.005488658531484625,
+        0.003809108881503966,
+        -0.1622622579918679
+      ],
+      [
+        7102,
+        0.00553091641818797,
+        0.003900087406790963,
+        -0.1622622579918679
+      ],
+      [
+        7103,
+        0.005408776389423442,
+        0.004082833145169551,
+        -0.1622622579918679
+      ],
+      [
+        7104,
+        0.005514386134879622,
+        0.003919105711206969,
+        -0.1622622579918679
+      ],
+      [
+        7105,
+        0.00543780557714616,
+        0.003959552123649401,
+        -0.1622622579918679
+      ]
+    ],
+    "supervised": [
+      [
+        7101,
+        0.0022757885524917047,
+        0.00010369599402060368,
+        0.9999999999990301
+      ],
+      [
+        7102,
+        0.0020015315389082006,
+        0.0000852999336653009,
+        0.9999999999990301
+      ],
+      [
+        7103,
+        0.0016943524603226685,
+        0.00005815598079750659,
+        0.9999999999990301
+      ],
+      [
+        7104,
+        0.0015262678592344113,
+        0.0000537745863966737,
+        0.9999999999990301
+      ],
+      [
+        7105,
+        0.0019153720639833952,
+        0.00008877649467484941,
+        0.9999999999990301
+      ]
+    ]
+  },
+  "medians": {
+    "opaque": {
+      "combined_mse": 0.005448225472534857,
+      "target_delta_mse": 0.003658318276142232,
+      "combined_probe_mean_r2": -0.1635682702536536
+    },
+    "raw": {
+      "combined_mse": 0.005488658531484625,
+      "target_delta_mse": 0.003919105711206969,
+      "combined_probe_mean_r2": -0.1622622579918679
+    },
+    "supervised": {
+      "combined_mse": 0.0019153720639833952,
+      "target_delta_mse": 0.0000852999336653009,
+      "combined_probe_mean_r2": 0.9999999999990301
+    }
+  },
+  "primary_learned": {
+    "combined_mse": 0.0037130710760554415,
+    "target_delta_mse": 0.0008038456537113822,
+    "combined_probe_mean_r2": -0.1623478097497895
+  },
+  "local_artifact": {
+    "name": "NEURA_O1_complete_local_evidence.zip",
+    "sha256": "26211b70e27432cb86e6ee1424577b1a642cbd84900935e76284e5833777efdd",
+    "files": {
+      "o1_capacity.py": "8303111136e4d66dbffe449447a337584dd5ec7931210d351e3eb8dd3372a6a7",
+      "verify_o1_capacity.py": "91254f9de1c38e18e490fafe4102fbf0701db67ae84221f3106dc6b880f5f1e0",
+      "capacity/summary.json": "0a26601bd3d1020e3515cf98e438d3f9db94d4ffd821d29b88a19f0c062e23ce",
+      "capacity/raw.npz": "f6acf981368148b5e54442c97959c74dbc300994a3d802a9ccbd5dcb6cc61b70",
+      "capacity/runtime.json": "cc1c9b95d2da3d16b091356eac9ceb33f392fe67c3c2a4b82d9368ab0687e7fa"
+    },
+    "durable_repo_raw": false
+  },
+  "limitations": [
+    "Near-matched trainable counts do not equal architectural equivalence.",
+    "All local outputs preserved in archive; repository raw artifact pending.",
+    "No representation semantics established, no external independent replication."
+  ]
+}
