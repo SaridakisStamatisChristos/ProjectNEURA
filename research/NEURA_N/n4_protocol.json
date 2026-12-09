@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "gate": "N4",
+  "predecessor": "5572ba576b980fde7c777a77d2bec19e452f38df",
+  "specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md §6 N4 and §4",
+  "sources": {
+    "n0_run": 48195514019,
+    "n0_dataset_sha256": "6ffb4501249ab66d9d2f2ae7e99a58da7c54f81cec3d5114e22db258b342e276",
+    "n2_run": 48327400833,
+    "n3_run": 48330499613,
+    "n3_dataset_sha256": "490cf056e1cfabc115a92134c553a43c5eafa3426d1fc702fe18332b9ec34dfe"
+  },
+  "seeds": [
+    6601,
+    6602,
+    6603,
+    6604,
+    6605,
+    6606,
+    6607,
+    6608,
+    6609,
+    6610,
+    6611,
+    6612,
+    6613,
+    6614,
+    6615,
+    6616,
+    6617,
+    6618,
+    6619,
+    6620
+  ],
+  "arms": [
+    "recurrent",
+    "attention",
+    "tree",
+    "holistic",
+    "random",
+    "no_channel"
+  ],
+  "training": {
+    "observer_fit": "Exactly 380 N0 train messages; grammar fitted without labels; semantic observers may see their paired training denotations. No N0 dev, holdout, aliases, N3, or intervention records used for fitting or selection.",
+    "selection": "Fixed 4/5 train-only split using random.Random(seed*100+41); choose order 1 or 2 by inner validation predictive bits, tie lower order; refit full 380; no test-dependent tuning.",
+    "shuffle": "Separate RNG seed*100+42 independently shuffles each position across training rows for grammar; seed*100+43 permutes training targets for semantic control; preserve lengths and exact marginal counts.",
+    "smoothing": 0.5
+  },
+  "grammar": {
+    "alphabet": 8,
+    "length": 8,
+    "models": [
+      "uniform",
+      "position",
+      "markov1",
+      "markov2",
+      "selected_markov",
+      "whole_message_memory",
+      "shuffled_selected_markov"
+    ],
+    "memory": "Proper mixture (train exact counts + uniform pseudo-mass total 1) / (n+1), unknown message uniform component only.",
+    "model_cost": "Explicit prefix-decodable count-table upper-bound: 3-bit family index, gamma(n_context+1) total counts plus ceil(log2 binomial(n_context+7,7)) count-vector rank per context, all contexts deterministic; whole-message memory: gamma(n+1) plus n*24 raw sorted message bits. Report conditional predictive bits and self-contained model plus data bits; fractional predictive lengths are ideal arithmetic coding rates, not measured compressed byte size.",
+    "rule_profiles": "Per position sequential-context mutual information (order1, empirical, normalized by log2(8)); grammar rules top transitions with support, independent of symbol names for stability; compare profile ranks across seeds, constant profiles excluded and counted."
+  },
+  "semantic": {
+    "models": [
+      "position_naive_bayes",
+      "nearest_hamming_memory",
+      "shuffled_target_naive_bayes",
+      "no_channel_prior"
+    ],
+    "method": "Type inference and 108 assignment-coordinate predictions conditional on predicted type with smoothed position-wise categorical likelihoods; observer does not output an AST and may output denotation outside task grammar.",
+    "memory": "Nearest Hamming training code, ties earliest training index. Exact held-out semantics structurally impossible for this control on disjoint data; agreement also reported.",
+    "metrics": [
+      "typed exact denotation",
+      "semantic agreement conditional on correct type, zero otherwise",
+      "type accuracy"
+    ],
+    "interventions": "Frozen observer predictions on all original N2 heldout donor substitutions, +1 perturbations, fixed-zero erasures; measure target/donor typed exact and agreement, effect of erasing positions. No fit on interventions. N3 scope/role pair exact and message discrimination diagnostic."
+  },
+  "test_groups": [
+    "dev",
+    "composition",
+    "shape",
+    "depth4",
+    "depth5",
+    "alias_diagnostic",
+    "N3"
+  ],
+  "primary": {
+    "heldout": "N0 composition+shape+depth4+depth5 (320 per case); N3 192 separate extrapolation; dev and aliases diagnostics",
+    "grammar": "Per-seed predictive bits/message saving of selected Markov versus strongest (lowest bits) of position, whole-message memory, shuffled selected Markov. Require mean >=0.25 bits, paired bootstrap 95% lower >0, exact sign-flip Holm p<.05, and mean self-contained bits/message saving >0 versus strongest cost-inclusive comparator.",
+    "semantic": "Per-seed typed exact improvement vs strongest of nearest memory, shuffled targets and no-channel prior; >=5pp, bootstrap lower >0, exact sign-flip Holm p<.05. Also report agreement and causal intervention evidence. Grammar induction claim requires both tests in same learned arm and interpretable reuse, not compressibility alone.",
+    "bootstrap_seed": 6901,
+    "bootstrap_samples": 10000,
+    "signflip_precision": "Quantize differences to integer microbits for grammar; semantic integer success counts; exact all 2^20 sign assignments; Holm separately over three learned arms per metric."
+  },
+  "verification": [
+    "Exact immutable artifact manifests and disjoint training/heldout IDs",
+    "Probability normalization for Markov and memory; finite lengths; 380 train-only records; shuffled controls marginal invariance; deterministic selection/refit",
+    "Independent count-table probability and semantic scorer; independently recompute primary from raw observations; all 120 seed-arm cases and intervention evidence",
+    "No channel empty wire not applicable to language-model fit; all semantic controls still evaluated"
+  ],
+  "scope": "Observer conditional statistical structure and supervised denotation probes only; model-assisted N2 wire, finite fixed-length corpus and fixed alphabet. No claim of emergent symbolic grammar solely from compression, no external independence."
+}

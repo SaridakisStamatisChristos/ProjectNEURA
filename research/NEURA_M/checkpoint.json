@@ -2,14 +2,14 @@
   "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "75f598dbe330ab2e2fe9ab0d0066c4429ccf8efa",
+  "verified_evidence_parent": "5572ba576b980fde7c777a77d2bec19e452f38df",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
   "verified_count": 10,
-  "partial_count": 0,
+  "partial_count": 1,
   "blocked_count": 0,
-  "pending_count": 38,
+  "pending_count": 37,
   "last_verified": "N3",
   "next_gate": "N4",
   "ledger": "research/NEURA_M/evidence_ledger.json",
@@ -201,6 +201,17 @@
         "research/NEURA_N/verify_n3.py",
         ".github/workflows/neura-n3.yml",
         "research/NEURA_N/n3_evidence.json"
+      ]
+    },
+    {
+      "gate": "N4",
+      "status": "PARTIAL",
+      "outcome": "NOT_TESTED",
+      "source_commit": null,
+      "preregistration": "research/NEURA_N/n4_protocol.json",
+      "run_ids": [],
+      "evidence": [
+        "research/NEURA_N/n4_protocol.json"
       ]
     }
   ],
@@ -598,7 +609,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "N4 observer grammar induction, fit independent observers on training messages only.",
+  "next_action": "Implement, execute and independently verify training-only N4 statistical observers.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",

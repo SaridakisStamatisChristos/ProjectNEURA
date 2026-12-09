@@ -369,17 +369,22 @@
       "gate_id": "N4",
       "predecessor_gate": "N3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "PARTIAL",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
+      "hypotheses": [
+        "Sequential predictive observer exceeds matched non-grammar/shuffled models after selection cost",
+        "Training-only semantic observer generalizes denotations and causal message reuse beyond memorization and shuffled controls"
+      ],
+      "preregistration_ref": "research/NEURA_N/n4_protocol.json",
       "source_commit": null,
       "run_ids": [],
-      "evidence": [],
+      "evidence": [
+        "research/NEURA_N/n4_protocol.json"
+      ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Implement, execute and independently verify training-only N4 statistical observers."
     },
     {
       "gate_id": "N5",
