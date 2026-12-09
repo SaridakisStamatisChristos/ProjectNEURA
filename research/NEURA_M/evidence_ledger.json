@@ -479,16 +479,17 @@
       "gate_id": "O1",
       "predecessor_gate": "O0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [
         "Frozen train-only learned representation improves combined held-out prediction and paired intervention error against equal-dimensional controls, and improves the held-out linear factor probe. Joint preregistered criterion not supported."
       ],
       "preregistration_ref": "research/NEURA_O/o1_protocol.json",
-      "source_commit": "bdb28e7c22430e4cc90fa18f4a85f3041a361e7c",
+      "source_commit": "f9559e8f520e02520208b896091913b188f68487",
       "run_ids": [
         48346431973,
-        48346667857
+        48346667857,
+        48348242462
       ],
       "evidence": [
         "research/NEURA_O/o1_predict.py",
@@ -505,7 +506,8 @@
         "research/NEURA_O/o1_confirm_protocol.json",
         "research/NEURA_O/o1_confirm.py",
         "research/NEURA_O/verify_o1_confirm.py",
-        ".github/workflows/neura-o1-confirm.yml"
+        ".github/workflows/neura-o1-confirm.yml",
+        "research/NEURA_O/o1_confirm_evidence.json"
       ],
       "verification": [
         "25 local CPU runs",
@@ -516,7 +518,8 @@
         "Poisoned observer values and held-out targets; identical predictions and representations in three discovery arms for seed 7101.",
         "Predictive and intervention error advantages persisted in every paired seed against both primary and wider controls; no significance claim.",
         "Prior bounded O1 execution qualified at 6b3e904c34286adb468bab8c43398c62baa06f5f; full §4.3 seed confirmation opened prospectively without changing the historical outcome.",
-        "Confirmation verifier locally exercised against complete existing pilot outputs (40 models / 172 arrays), replay PASS; this is a code check, not new confirmation evidence."
+        "Confirmation verifier locally exercised against complete existing pilot outputs (40 models / 172 arrays), replay PASS; this is a code check, not new confirmation evidence.",
+        "20 disjoint seeds x 8 arms executed (160 fits), exact source CI success; archive digest verified, 8 manifest entries checked, 652 logical arrays independently replayed and full report byte-identical. Four predictive/intervention contrasts supported; both factor-probe contrasts fail. Joint outcome NOT_SUPPORTED."
       ],
       "failures": [
         "Preregistered factor probe criterion vs PCA failed",
@@ -536,8 +539,8 @@
         "Capacity sensitivity uses same data and seeds; 0.55% trainable parameter difference, different architecture.",
         "CI raw artifact expires 2027-03-09; retain/download or durably archive before expiry. All source, preregistration, compact results and checksums committed."
       ],
-      "next_action": "Observe exact-head O1 confirmation workflow, verify all raw arrays and paired inference; qualify O1 before O2.",
-      "confirmation_status": "CI_PENDING"
+      "next_action": "O2: preregister bounded symbolic communication, independently initialized sender/receiver, reconstruction/reference/affordance tasks, cross-view transfer, nuisance controls and causal interventions; run pilot and disjoint confirmation.",
+      "confirmation_status": "VERIFIED"
     },
     {
       "gate_id": "O2",
