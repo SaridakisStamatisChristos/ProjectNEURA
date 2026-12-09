@@ -2,16 +2,16 @@
   "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "a2a29a91ac3a8212a8585e2ad81cedfba33ef922",
+  "verified_evidence_parent": "5371bb1f6a6d50079ae88d0aefeee687b26750f0",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 16,
-  "partial_count": 1,
+  "verified_count": 17,
+  "partial_count": 0,
   "blocked_count": 0,
   "pending_count": 31,
-  "last_verified": "O3",
-  "next_gate": "O4",
+  "last_verified": "O4",
+  "next_gate": "O5",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -341,13 +341,20 @@
     },
     {
       "gate": "O4",
-      "status": "RUNNING",
-      "outcome": "NOT_TESTED",
+      "status": "VERIFIED",
+      "outcome": "SUPPORTED_BOUNDED",
       "preregistration": "research/NEURA_O/o4_protocol.json",
       "evidence": [
-        "research/NEURA_O/o4_protocol.json"
+        "research/NEURA_O/o4_protocol.json",
+        "research/NEURA_O/o4_transfer.py",
+        "research/NEURA_O/verify_o4.py",
+        ".github/workflows/neura-o4.yml",
+        "research/NEURA_O/o4_evidence.json"
       ],
-      "run_ids": []
+      "run_ids": [
+        48360329947
+      ],
+      "source_commit": "5371bb1f6a6d50079ae88d0aefeee687b26750f0"
     }
   ],
   "artifacts": [
@@ -871,16 +878,25 @@
       "sha256": "64b3f8ed732af7a1ea3190cfa735b9814074f81b5533cf0cd961c3bad973ae93",
       "expires_at": "2027-03-09T17:14:55Z",
       "source_commit": "a2a29a91ac3a8212a8585e2ad81cedfba33ef922"
+    },
+    {
+      "gate": "O4",
+      "run_id": 48360329947,
+      "artifact_id": 16311784751,
+      "name": "neura-o4-transfer",
+      "sha256": "7355043c292568d2bf967195d220158c7caf02d0444906dfcbe38e2b474031d3",
+      "expires_at": "2027-03-09T17:20:07Z",
+      "source_commit": "5371bb1f6a6d50079ae88d0aefeee687b26750f0"
     }
   ],
-  "scope": "M0–O3 execution-qualified (16/48); O3 bounded new relation adaptation supported.",
+  "scope": "M0–O4 execution-qualified (17/48); O4 bounded frozen abstraction transfer supported.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Raw GitHub Actions artifacts expire March 2027; retain/download or archive durably before expiration. Curated case data, manifests, code, statistical results and proof committed.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Execute preregistered frozen candidate reuse experiments and verify.",
+  "next_action": "O5: preregister stress under misleading nuisance correlation, reversal, independent nuisance and extrapolation; preserve explicit observational alias witnesses and independent evaluator.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -902,10 +918,7 @@
     "manifest_entries": 33,
     "location": "Downloadable chat artifact, not committed to repository and not a release. Local audit scripts/results included. GitHub raw artifact expiry remains unresolved unless bundle independently retained."
   },
-  "current_operation": {
-    "gate": "O4",
-    "phase": "preregistered"
-  },
+  "current_operation": null,
   "campaign_o1_downloadable_archive": {
     "name": "NEURA_O1_qualified_evidence.zip",
     "sha256": "5174c659e7e4ec8ca58f3c5bb3867932ecdfcbdf69f38b7b1d186995848cdbed"

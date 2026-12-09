@@ -1,0 +1,173 @@
+{
+  "gate": "O4",
+  "source_commit": "5371bb1f6a6d50079ae88d0aefeee687b26750f0",
+  "preregistration_commit": "441dd35f483eb3f8f731b8ab635896cbcf5209b4",
+  "run_id": 48360329947,
+  "artifact_id": 16311784751,
+  "artifact_digest": "sha256:7355043c292568d2bf967195d220158c7caf02d0444906dfcbe38e2b474031d3",
+  "expires_at": "2027-03-09T17:20:07Z",
+  "input_o3_artifact": 16310528421,
+  "manifest_entries": 30,
+  "summary_sha256": "30c0982b249b18e220842b1cb6e7d4232542f4abf33a77e29bebdfb6908b4d2e",
+  "verification_sha256": "b7c8a515f3f324c4cc3e5f3bc3ec625781eb18af3db6d40466381777cec3556e",
+  "manifest_sha256": "727b9a3b186e62e0845baeee64d0a16b8648b6293c7e6a3e509743e6b578337e",
+  "scientific_outcome": "SUPPORTED_BOUNDED",
+  "seeds": {
+    "pilot": 5,
+    "confirmation": 20
+  },
+  "head_fits": 900,
+  "poison_repeat_fits": 900,
+  "verification": {
+    "ci": "PASS",
+    "archive_and_manifest": "PASS",
+    "git_blob_source_match": "PASS",
+    "independent_scalar_checks": 820823,
+    "max_abs_error": 8.626432901337466e-14,
+    "new_unique_latent_identities": 12800,
+    "prior_latent_identities": 22400,
+    "local_full_reexecution_exact_arrays": 4150,
+    "nonexact_arrays": 0
+  },
+  "supported_contrasts": 8,
+  "total_contrasts": 8,
+  "confirmation_contrasts": [
+    {
+      "name": "class_vs_random",
+      "mean": 0.237109375,
+      "median": 0.2234375,
+      "ci": [
+        0.18828125,
+        0.28359375
+      ],
+      "positive": 19,
+      "holm": 0.00002002716064453125
+    },
+    {
+      "name": "class_vs_nuisance",
+      "mean": 0.299609375,
+      "median": 0.29375,
+      "ci": [
+        0.271484375,
+        0.3296875
+      ],
+      "positive": 20,
+      "holm": 0.00000762939453125
+    },
+    {
+      "name": "class_vs_own",
+      "mean": 0.3171875,
+      "median": 0.3171875,
+      "ci": [
+        0.291015625,
+        0.34609375
+      ],
+      "positive": 20,
+      "holm": 0.00000762939453125
+    },
+    {
+      "name": "energy_vs_random",
+      "mean": 0.009892429348436302,
+      "median": 0.009878132911855736,
+      "ci": [
+        0.008854424050673508,
+        0.010926516777135152
+      ],
+      "positive": 20,
+      "holm": 0.00000762939453125
+    },
+    {
+      "name": "energy_vs_nuisance",
+      "mean": 0.009822421619957392,
+      "median": 0.009320838598316287,
+      "ci": [
+        0.008908334390300305,
+        0.010793539698006092
+      ],
+      "positive": 20,
+      "holm": 0.00000762939453125
+    },
+    {
+      "name": "energy_vs_own",
+      "mean": 0.012875714149963118,
+      "median": 0.010077867193074486,
+      "ci": [
+        0.010577174165364286,
+        0.015779366720025872
+      ],
+      "positive": 20,
+      "holm": 0.00000762939453125
+    },
+    {
+      "name": "cluster",
+      "mean": 0.2,
+      "median": 0.19999999999999996,
+      "ci": [
+        0.20000000000000004,
+        0.20000000000000004
+      ],
+      "positive": 20,
+      "holm": 0.00000762939453125
+    },
+    {
+      "name": "causal",
+      "mean": 0.1,
+      "median": 0.09999999999999998,
+      "ci": [
+        0.10000000000000002,
+        0.10000000000000002
+      ],
+      "positive": 20,
+      "holm": 0.00000762939453125
+    }
+  ],
+  "median_budget32": {
+    "columns": [
+      "learned",
+      "random",
+      "nuisance",
+      "own",
+      "raw",
+      "oracle"
+    ],
+    "test_class": [
+      0.921875,
+      0.6328125,
+      0.58203125,
+      0.55859375,
+      0.875,
+      0.921875
+    ],
+    "test_energy": [
+      0.00030298351876482444,
+      0.01132032272077872,
+      0.010632418552779825,
+      0.011713396629209609,
+      0.003477168241737221,
+      0.0004208334368904326
+    ],
+    "shift_class": [
+      1,
+      0.6015625,
+      0.51171875,
+      0.5,
+      1,
+      1
+    ],
+    "shift_energy": [
+      0.00407817203434856,
+      0.24817064189658042,
+      0.2479753603393753,
+      0.2360436860280996,
+      0.013059888190175516,
+      0.011585439750593108
+    ]
+  },
+  "test_cluster_median": 1,
+  "shift_cluster_median": 1,
+  "flip_agreement_median": 1,
+  "nuisance_ratio_median": 0.0014343459795789415,
+  "limitations": [
+    "Candidate extracted by prescribed cross-response weight alignment; physical calibration, sensor mixing, action-product inductive bias and task family constrain abstraction. Both downstream targets are functions of same scalar reciprocal coupling. Cluster matching is permutation-invariant observer evaluation, not unsupervised semantics or label-free downstream training. Raw arm uses larger heads; oracle uses observer factor; scale and ridge may explain oracle comparison. No communication, ontology discovery or external provider independence. CI artifacts expire March 2027."
+  ]
+}

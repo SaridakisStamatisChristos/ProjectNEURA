@@ -621,8 +621,8 @@
       "gate_id": "O4",
       "predecessor_gate": "O3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "RUNNING",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
       "hypotheses": [
         "At budget32 on heldout HH, learned scalar classification accuracy exceeds each of random, nuisance, own-response by .05.",
         "At budget32, learned scalar energy MSE <=90% of each same scalar control.",
@@ -630,15 +630,27 @@
         "Causal flip direction agreement >.9."
       ],
       "preregistration_ref": "research/NEURA_O/o4_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [
-        "research/NEURA_O/o4_protocol.json"
+      "source_commit": "5371bb1f6a6d50079ae88d0aefeee687b26750f0",
+      "run_ids": [
+        48360329947
       ],
-      "verification": [],
+      "evidence": [
+        "research/NEURA_O/o4_protocol.json",
+        "research/NEURA_O/o4_transfer.py",
+        "research/NEURA_O/verify_o4.py",
+        ".github/workflows/neura-o4.yml",
+        "research/NEURA_O/o4_evidence.json"
+      ],
+      "verification": [
+        "Exact-source scoped CI PASS; predecessor O3 digest recovered; new artifact digest and 30 manifest entries verified; source blobs match.",
+        "Independent evaluator 820823 checks, 12800 new latent identities disjoint from 22400 prior identities, all eight paired contrasts supported.",
+        "Full local producer replay 4150/4150 arrays bit exact. 900 head poisoning repeats passed."
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Execute preregistered frozen candidate reuse experiments and verify."
+      "limitations": [
+        "Candidate extracted by prescribed cross-response weight alignment; physical calibration, sensor mixing, action-product inductive bias and task family constrain abstraction. Both downstream targets are functions of same scalar reciprocal coupling. Cluster matching is permutation-invariant observer evaluation, not unsupervised semantics or label-free downstream training. Raw arm uses larger heads; oracle uses observer factor; scale and ridge may explain oracle comparison. No communication, ontology discovery or external provider independence. CI artifacts expire March 2027."
+      ],
+      "next_action": "O5: preregister stress under misleading nuisance correlation, reversal, independent nuisance and extrapolation; preserve explicit observational alias witnesses and independent evaluator."
     },
     {
       "gate_id": "O5",
