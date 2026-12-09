@@ -1,5 +1,5 @@
 # Project NEURA continuation
 
-M0–O1 VERIFIED (14/48). O2 PARTIAL; [pilot CI run 48349736703](https://github.com/SaridakisStamatisChristos/ProjectNEURA/actions/runs/48349736703) observed in progress, immutable inputs recovered successfully. Recover exact O2 pilot run 48349736703 from source 905e6b6352dda92059211e2f1670fb1e035501bd; inspect conclusion, download artifact, verify manifests and independently replay results. Then address adversarial model replay and disjoint seed confirmation.
+M0–O1 VERIFIED (14/48); O2 PARTIAL, pilot NOT_SUPPORTED. [Pilot evidence](research/NEURA_O/o2_pilot_evidence.json); exact source CI 48349736703 successful, 25 fits, 276 arrays and 3185 metrics replayed. Both preregistered pilot screens fail. Next: Preregister disjoint 20-seed O2 confirmation using frozen O1 confirmation features; retain model states and run receiver wire replay / poisoning and paired inference. Do not tune pilot thresholds.
 
-[Protocol](research/NEURA_O/o2_protocol.json) · [Checkpoint](research/NEURA_M/checkpoint.json) · [Ledger](research/NEURA_M/evidence_ledger.json). No main merge, force-push or release.
+[Checkpoint](research/NEURA_M/checkpoint.json) · [Ledger](research/NEURA_M/evidence_ledger.json). No main merge, force-push or release. Preserve raw artifact before 2027-03-09T16:29:44Z.

@@ -300,13 +300,15 @@
     {
       "gate": "O2",
       "status": "PARTIAL",
-      "outcome": "NOT_TESTED",
+      "outcome": "PILOT_NOT_SUPPORTED",
       "preregistration": "research/NEURA_O/o2_protocol.json",
       "evidence": [
         "research/NEURA_O/o2_protocol.json",
         "research/NEURA_O/o2_communicate.py",
         "research/NEURA_O/verify_o2.py",
-        ".github/workflows/neura-o2.yml"
+        ".github/workflows/neura-o2.yml",
+        "research/NEURA_O/o2_pilot_evidence.json",
+        "research/NEURA_O/audit_o2.py"
       ],
       "run_ids": [
         48349736703
@@ -808,16 +810,25 @@
       "sha256": "ea41ec03389bae170cc7998b07ed5c50830b69c88a59b4233327b9fbfb92774b",
       "expires_at": "2027-03-09T16:22:43Z",
       "source_commit": "f9559e8f520e02520208b896091913b188f68487"
+    },
+    {
+      "gate": "O2",
+      "run_id": 48349736703,
+      "artifact_id": 16307507759,
+      "name": "neura-o2-pilot",
+      "sha256": "b2cdea82156a98fc993951a70e71de933a3f31b4f332d046588716b5a1f96ae8",
+      "expires_at": "2027-03-09T16:29:44Z",
+      "source_commit": "905e6b6352dda92059211e2f1670fb1e035501bd"
     }
   ],
-  "scope": "M0–O1 fully execution-qualified, including 20 disjoint O1 confirmation seeds; O1 scientific outcome NOT_SUPPORTED.",
+  "scope": "M0–O1 VERIFIED; O2 pilot executed and independently metric-audited, full gate PARTIAL.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Raw GitHub Actions artifacts expire March 2027; retain/download or archive durably before expiration. Curated case data, manifests, code, statistical results and proof committed.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Recover exact O2 pilot run 48349736703 from source 905e6b6352dda92059211e2f1670fb1e035501bd; inspect conclusion, download artifact, verify manifests and independently replay results. Then address adversarial model replay and disjoint seed confirmation.",
+  "next_action": "Preregister disjoint 20-seed O2 confirmation using frozen O1 confirmation features; retain model states and run receiver wire replay / poisoning and paired inference. Do not tune pilot thresholds.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -832,10 +843,8 @@
   },
   "pending_operation": {
     "gate": "O2",
-    "status": "PILOT_CI_IN_PROGRESS",
-    "run_id": 48349736703,
-    "source_commit": "905e6b6352dda92059211e2f1670fb1e035501bd",
-    "next_action": "Recover exact O2 pilot run 48349736703 from source 905e6b6352dda92059211e2f1670fb1e035501bd; inspect conclusion, download artifact, verify manifests and independently replay results. Then address adversarial model replay and disjoint seed confirmation."
+    "status": "PILOT_AUDITED_CONFIRMATION_PENDING",
+    "next_action": "Preregister disjoint 20-seed O2 confirmation using frozen O1 confirmation features; retain model states and run receiver wire replay / poisoning and paired inference. Do not tune pilot thresholds."
   },
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
@@ -847,9 +856,7 @@
   },
   "current_operation": {
     "gate": "O2",
-    "status": "PILOT_CI_IN_PROGRESS",
-    "run_id": 48349736703,
-    "source_commit": "905e6b6352dda92059211e2f1670fb1e035501bd"
+    "status": "PILOT_AUDITED_CONFIRMATION_PENDING"
   },
   "campaign_o1_downloadable_archive": {
     "name": "NEURA_O1_qualified_evidence.zip",

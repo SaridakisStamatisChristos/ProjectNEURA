@@ -1,0 +1,103 @@
+{
+  "gate": "O2",
+  "phase": "pilot",
+  "source_commit": "905e6b6352dda92059211e2f1670fb1e035501bd",
+  "run_id": 48349736703,
+  "artifact_id": 16307507759,
+  "artifact_digest": "sha256:b2cdea82156a98fc993951a70e71de933a3f31b4f332d046588716b5a1f96ae8",
+  "artifact_bytes": 9244115,
+  "expires_at": "2027-03-09T16:29:44Z",
+  "manifest_entries": 6,
+  "summary_sha256": "b1848e6c4f9f041bff98e46426adae5fa4805cd45a9de0facdde1cff4b9259d2",
+  "raw_sha256": "77126572423310bda41ccede90c650d594890af029ffcb1cdd77b1fad471bb83",
+  "audit": {
+    "status": "PASS",
+    "source_sha256": "b1f8e5d7ecc7dc31e51b41a2fc16292cd199464bcdbd9783fc6b46b78e429bbd",
+    "report_sha256": "411afc3b90c95156f32076e934b74c9d5160ee2e817b1e376ed974f5d2daa14c",
+    "arrays": 276,
+    "metric_comparisons": 3185,
+    "entropy_comparisons": 400,
+    "max_abs_error": 8.881784197001252e-16
+  },
+  "models": 25,
+  "seeds": [
+    7201,
+    7202,
+    7203,
+    7204,
+    7205
+  ],
+  "pilot_screen": {
+    "learned": false,
+    "pixels": false
+  },
+  "median_combined_columns": [
+    "view0_mse",
+    "view0_reference",
+    "view0_affordance",
+    "view1_mse",
+    "view1_reference",
+    "view1_affordance",
+    "cross_view_agreement",
+    "view1_intervention_target_delta_mse",
+    "view1_shuffled_wire_mse"
+  ],
+  "median_combined": {
+    "learned": [
+      0.0070237781939444304,
+      0.8203125,
+      0.6359375,
+      0.0070237781939444304,
+      0.8203125,
+      0.6359375,
+      1,
+      0.0037398046804642607,
+      0.007813735535618935
+    ],
+    "raw_pca": [
+      0.008415829728647259,
+      0.7890625,
+      0.621875,
+      0.008415829728647259,
+      0.7890625,
+      0.621875,
+      1,
+      0.004582417717872037,
+      0.007648996759207414
+    ],
+    "pixels": [
+      0.007690909843957275,
+      0.828125,
+      0.63125,
+      0.008241147599281564,
+      0.8046875,
+      0.6171875,
+      0.046875,
+      0.004046530800222508,
+      0.00783084303565683
+    ],
+    "shuffled_pixels": [
+      0.007617718159333479,
+      0.828125,
+      0.6203125,
+      0.0076896158122660915,
+      0.8125,
+      0.6125,
+      0.015625,
+      0.007598987519889945,
+      0.00770902303783672
+    ],
+    "silent": [
+      0.006467179546436462,
+      0.8359375,
+      0.6453125,
+      0.006467179546436462,
+      0.8359375,
+      0.6453125,
+      1,
+      0.003931876893871867,
+      0.006467179546436462
+    ]
+  },
+  "scope": "Pilot screens fail. Learned kinematic representations are duplicated across views and their 1.0 agreement is not a visual invariance result. Silent control has strong shared context. Joint training not reward-only or independent model provider. Model-weight replay and confirmation pending."
+}

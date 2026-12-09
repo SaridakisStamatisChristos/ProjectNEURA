@@ -547,7 +547,7 @@
       "predecessor_gate": "O1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
       "execution_status": "PARTIAL",
-      "scientific_outcome": "NOT_TESTED",
+      "scientific_outcome": "PILOT_NOT_SUPPORTED",
       "hypotheses": [
         "On combined split learned representation improves reconstruction at least 10% and reference/affordance accuracies at least 0.05 absolute vs silent; report comparison with raw PCA without asserting superiority.",
         "On combined split pixel arm in view1 improves reconstruction at least 10%, reference/affordance at least 0.05 absolute vs shuffled-pixel and silent controls, and exact three-symbol cross-view agreement at least 0.8. Report intervention delta error, not proof of concept semantics."
@@ -560,12 +560,19 @@
       "evidence": [
         "research/NEURA_O/o2_communicate.py",
         "research/NEURA_O/verify_o2.py",
-        ".github/workflows/neura-o2.yml"
+        ".github/workflows/neura-o2.yml",
+        "research/NEURA_O/o2_pilot_evidence.json",
+        "research/NEURA_O/audit_o2.py"
       ],
-      "verification": [],
+      "verification": [
+        "Pilot exact-source CI success, 25 fits, 276 arrays. Archive SHA256 and six manifest entries verified; local independent metric audit 3185 comparisons (400 entropy), max error 8.88e-16."
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Recover exact O2 pilot run 48349736703 from source 905e6b6352dda92059211e2f1670fb1e035501bd; inspect conclusion, download artifact, verify manifests and independently replay results. Then address adversarial model replay and disjoint seed confirmation."
+      "limitations": [
+        "Pilot screens fail. Learned kinematic representations are duplicated across views and their 1.0 agreement is not a visual invariance result. Silent control has strong shared context. Joint training not reward-only or independent model provider. Model-weight replay and confirmation pending.",
+        "Artifact expires March 2027."
+      ],
+      "next_action": "Preregister disjoint 20-seed O2 confirmation using frozen O1 confirmation features; retain model states and run receiver wire replay / poisoning and paired inference. Do not tune pilot thresholds."
     },
     {
       "gate_id": "O3",
