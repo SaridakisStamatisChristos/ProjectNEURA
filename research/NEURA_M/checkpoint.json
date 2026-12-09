@@ -270,8 +270,20 @@
         "research/NEURA_O/verify_o1_capacity.py",
         "research/NEURA_O/o1_capacity_evidence.json"
       ],
-      "run_ids": [],
-      "reason": "40 local model runs completed, including capacity sensitivity; durable raw evidence pending"
+      "run_ids": [
+        48346431973
+      ],
+      "reason": "40 local model runs completed, including capacity sensitivity; durable raw evidence pending",
+      "failed_attempts": [
+        {
+          "run_id": 48346431973,
+          "job_id": 148454678089,
+          "source_commit": "7a3ca8cc3013b232e83db133acbb29de8a440ead",
+          "status": "FAILED_SETUP",
+          "cause": "Python 3.13.5 x64 not available for ubuntu-latest resolved to Ubuntu 26.04; no training executed",
+          "repair": "Pin ubuntu-24.04; retain exact local Python version and dependencies."
+        }
+      ]
     }
   ],
   "artifacts": [
@@ -749,7 +761,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Observe scoped O1 CI reproduction on this commit; download and verify raw artifact, reconcile metrics with local run; then qualify O1 before O2.",
+  "next_action": "Observe scoped run on pinned Ubuntu 24.04; verify resulting raw artifact and qualify O1 before O2.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -764,9 +776,10 @@
   },
   "pending_operation": {
     "gate": "O1",
-    "status": "CI_TRIGGER_PENDING_OBSERVATION",
+    "status": "CI_REPAIR_PENDING_OBSERVATION",
+    "prior_failed_run": 48346431973,
     "workflow": ".github/workflows/neura-o1.yml",
-    "next_action": "Observe scoped O1 CI reproduction on this commit; download and verify raw artifact, reconcile metrics with local run; then qualify O1 before O2."
+    "next_action": "Observe scoped run on pinned Ubuntu 24.04; verify resulting raw artifact and qualify O1 before O2."
   },
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
@@ -778,8 +791,9 @@
   },
   "current_operation": {
     "gate": "O1",
-    "status": "CI_TRIGGER_PENDING_OBSERVATION",
+    "status": "CI_REPAIR_PENDING_OBSERVATION",
+    "prior_failed_run": 48346431973,
     "workflow": ".github/workflows/neura-o1.yml",
-    "next_action": "Observe scoped O1 CI reproduction on this commit; download and verify raw artifact, reconcile metrics with local run; then qualify O1 before O2."
+    "next_action": "Observe scoped run on pinned Ubuntu 24.04; verify resulting raw artifact and qualify O1 before O2."
   }
 }

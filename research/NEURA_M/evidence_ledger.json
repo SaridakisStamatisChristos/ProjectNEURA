@@ -484,7 +484,9 @@
       "hypotheses": [],
       "preregistration_ref": "research/NEURA_O/o1_protocol.json",
       "source_commit": "82514269c50dd39839725758997febee57dacd30",
-      "run_ids": [],
+      "run_ids": [
+        48346431973
+      ],
       "evidence": [
         "research/NEURA_O/o1_predict.py",
         "research/NEURA_O/verify_o1.py",
@@ -503,13 +505,21 @@
       ],
       "failures": [
         "Preregistered factor probe criterion vs PCA failed",
-        "Verifier transcription omitted one closing parenthesis in previous commit; corrected to match executed original; confirm blob identity"
+        "Verifier transcription omitted one closing parenthesis in previous commit; corrected to match executed original; confirm blob identity",
+        {
+          "run_id": 48346431973,
+          "job_id": 148454678089,
+          "source_commit": "7a3ca8cc3013b232e83db133acbb29de8a440ead",
+          "status": "FAILED_SETUP",
+          "cause": "Python 3.13.5 x64 not available for ubuntu-latest resolved to Ubuntu 26.04; no training executed",
+          "repair": "Pin ubuntu-24.04; retain exact local Python version and dependencies."
+        }
       ],
       "limitations": [
         "Raw archive local, not repository durable; scoped CI pending",
         "Near-matched parameter count but different architecture; no external independent replication"
       ],
-      "next_action": "Observe scoped O1 CI reproduction on this commit; download and verify raw artifact, reconcile metrics with local run; then qualify O1 before O2."
+      "next_action": "Observe scoped run on pinned Ubuntu 24.04; verify resulting raw artifact and qualify O1 before O2."
     },
     {
       "gate_id": "O2",
