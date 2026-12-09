@@ -2,14 +2,14 @@
   "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "66c44257ce3a0351eafd47e0863ce83f5145f94a",
+  "verified_evidence_parent": "45a1c3f02771cd72e27938e2c9fce15a604d5510",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
   "verified_count": 11,
-  "partial_count": 0,
+  "partial_count": 1,
   "blocked_count": 0,
-  "pending_count": 37,
+  "pending_count": 36,
   "last_verified": "N4",
   "next_gate": "N5",
   "ledger": "research/NEURA_M/evidence_ledger.json",
@@ -218,6 +218,17 @@
         "research/NEURA_N/verify_n4.py",
         ".github/workflows/neura-n4.yml",
         "research/NEURA_N/n4_evidence.json"
+      ]
+    },
+    {
+      "gate": "N5",
+      "status": "PARTIAL",
+      "outcome": "NOT_TESTED",
+      "source_commit": null,
+      "preregistration": "research/NEURA_N/n5_protocol.json",
+      "run_ids": [],
+      "evidence": [
+        "research/NEURA_N/n5_protocol.json"
       ]
     }
   ],
@@ -669,7 +680,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "N5 qualification: independent cross-gate semantics, leakage/alias controls, adversarial substitutions and fixed engineered grammar.",
+  "next_action": "Implement cross-gate semantic replay, split confounds, alias invariance, fixed grammar and exhaustive bounded adversarial substitutions.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",

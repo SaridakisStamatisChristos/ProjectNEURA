@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "gate": "N5",
+  "predecessor": "45a1c3f02771cd72e27938e2c9fce15a604d5510",
+  "specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md §6 N5 and §4",
+  "sources": {
+    "n0_run": 48195514019,
+    "n1_confirm_run": 48196656909,
+    "n2_confirm_run": 48327400833,
+    "n3_run": 48330499613,
+    "n4_run": 48332187625,
+    "n0_sha": "6ffb4501249ab66d9d2f2ae7e99a58da7c54f81cec3d5114e22db258b342e276",
+    "n3_sha": "490cf056e1cfabc115a92134c553a43c5eafa3426d1fc702fe18332b9ec34dfe"
+  },
+  "semantic_replay": "Separate typed prefix-stack reference over all 810 N0 rows, 192 N3 rows, 120 N1 confirmation cases, 120 N2 confirmation cases and 120 N3 frozen cases; re-evaluate primary and per-split canonical/semantic/parse metrics from raw predictions. Reconcile N4 verified observer counts and independently replay all heldout exact semantics and pair scores from raw outputs; no optimization.",
+  "leakage_and_confounding": {
+    "clean": "Original 770 primary records mutually disjoint canonical/typed semantics. N3 also disjoint. Verify train/dev/heldout stratification and group boundaries.",
+    "leaky": "Explicit positive-control table trained on original N0 train identities plus a deliberately contaminated table including heldout identities. Exact canonical lookup; oracle semantic-key lookup with 40 equal-denotation aliases; full-universe 10-bit index oracle deliberately non-generalizing. Do not mix with emergent evidence.",
+    "aliases": "Compare equal-denotation/different-structure N0 alias/source messages, semantic invariance and both-correct on N1/N2, including N2 no-channel; preserve counterexample samples.",
+    "difficulty": "Compare original N2 dev and heldout composition/shape within identical (depth,nodes,type) common-support strata; report support sizes and fixed common-support weighted means. No pure causal composition effect asserted. N3 deeper depth has no training support."
+  },
+  "engineered_grammar": {
+    "type": "Fixed typed prefix code using header 00=I,01=B,10=overflow,11=invalid; 4 bits per node type-conditioned token order from declared algebra, fixed independent of data. Decode recursively by arities, exact consumption, zero filler only.",
+    "budget": "24-bit fixed frame; at most 5 nodes fit; larger trees explicitly overflow (abstention, not success). Full unbounded-length typed prefix reference reports actual 2+4*n bits. Not a learned/emergent code.",
+    "tests": "Roundtrip every N0 and N3 row; independent prefix semantics, exact node/role ordering, all 24 one-bit flips for each encodable row, reject malformed headers/truncations/nonzero padding, record collisions and semantically altered valid outputs."
+  },
+  "adversarial": {
+    "seeds": [
+      6601,
+      6602,
+      6603,
+      6604,
+      6605,
+      6606,
+      6607,
+      6608,
+      6609,
+      6610,
+      6611,
+      6612,
+      6613,
+      6614,
+      6615,
+      6616,
+      6617,
+      6618,
+      6619,
+      6620
+    ],
+    "arms": [
+      "recurrent",
+      "attention",
+      "tree",
+      "holistic",
+      "random"
+    ],
+    "selection": "First four original row indices in each of N0 composition/shape/depth4/depth5 (16 per case), fixed prior to attack evaluation.",
+    "edits": "All 56 one-symbol substitutions per selected message; same 24-bit budget; frozen receiver, no fitting; record original accuracy, worst agreement, exact flips and all outputs, distinguish errors that were already present. Also choose nearest distinct-denotation donor (Hamming distance, smallest row index tie) from same split; report collision and donor/target correctness.",
+    "expected_cases": 100,
+    "expected_edits": 89600
+  },
+  "qualification": "Separate four-dimensional evidence ledger: positional semantics, systematic productivity, recursive extrapolation, observer interpretation. No composite-language claim. Record all verified negative outcomes and limitation that independent external replication/attestation is not available.",
+  "scope": "Verification campaign, no new agent training, no changed N1–N4 hypotheses. Positive engineered/leaky controls deliberately not evidence of emergence. Bounded finite grammar and model-assisted/reward policy runs; no stronger universal impossibility claim."
+}

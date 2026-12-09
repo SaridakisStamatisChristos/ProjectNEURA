@@ -405,17 +405,22 @@
       "gate_id": "N5",
       "predecessor_gate": "N4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "PARTIAL",
       "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
+      "hypotheses": [
+        "Independent cross-gate semantic replays agree with preserved evidence",
+        "Deliberate split leakage and fixed grammar demonstrate positive controls without confusing them with learned productivity"
+      ],
+      "preregistration_ref": "research/NEURA_N/n5_protocol.json",
       "source_commit": null,
       "run_ids": [],
-      "evidence": [],
+      "evidence": [
+        "research/NEURA_N/n5_protocol.json"
+      ],
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Implement cross-gate semantic replay, split confounds, alias invariance, fixed grammar and exhaustive bounded adversarial substitutions."
     },
     {
       "gate_id": "O0",
