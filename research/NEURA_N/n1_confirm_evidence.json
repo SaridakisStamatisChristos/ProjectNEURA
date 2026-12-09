@@ -1,0 +1,1069 @@
+{
+  "run_id": 48196656909,
+  "job_id": 147938105065,
+  "source_commit": "715fd9c2d4b6a12ed368ee360e4f94634de3de77",
+  "training": {
+    "cases": 120,
+    "eval_events": 97200,
+    "phase": "confirm",
+    "train_events": 368640
+  },
+  "verification": {
+    "cases": 120,
+    "checks": {
+      "frozen_wire_audits": 97200,
+      "metric_comparisons": 7560,
+      "receiver_frozen_replays": 97200,
+      "sender_frozen_replays": 64800,
+      "training_wire_audits": 368640
+    },
+    "inference": {
+      "arm_heldout": {
+        "fixed_assisted": {
+          "aligned": 0.04198136279039566,
+          "canonical_exact": 0,
+          "mean_bits": 24,
+          "message_entropy_bits": 1.0221809433502895,
+          "per_split_semantic": {
+            "alias_diagnostic": 0.00125,
+            "composition": 0.000625,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0.002142857142857143,
+            "shape": 0,
+            "train": 0.001842105263157895
+          },
+          "semantic_agreement": 0.1996238425925926,
+          "semantic_exact": 0.00015625,
+          "valid_parse": 1
+        },
+        "fixed_reward": {
+          "aligned": 0.04435990795818272,
+          "canonical_exact": 0,
+          "mean_bits": 24,
+          "message_entropy_bits": 1.0601028575018039,
+          "per_split_semantic": {
+            "alias_diagnostic": 0.00125,
+            "composition": 0,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0.00013157894736842105
+          },
+          "semantic_agreement": 0.01676649305555556,
+          "semantic_exact": 0,
+          "valid_parse": 0.08765625
+        },
+        "no_channel_assisted": {
+          "aligned": 0.04252680356883507,
+          "canonical_exact": 0,
+          "mean_bits": 0,
+          "message_entropy_bits": 0,
+          "per_split_semantic": {
+            "alias_diagnostic": 0,
+            "composition": 0.00125,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0.001973684210526316
+          },
+          "semantic_agreement": 0.17803385416666667,
+          "semantic_exact": 0.0003125,
+          "valid_parse": 0.9
+        },
+        "random_fixed_assisted": {
+          "aligned": 0.04205000650944577,
+          "canonical_exact": 0,
+          "mean_bits": 24,
+          "message_entropy_bits": 6.3219280948873555,
+          "per_split_semantic": {
+            "alias_diagnostic": 0.0025,
+            "composition": 0.00125,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0.002142857142857143,
+            "shape": 0,
+            "train": 0.0015789473684210526
+          },
+          "semantic_agreement": 0.2020674189814815,
+          "semantic_exact": 0.0003125,
+          "valid_parse": 1
+        },
+        "variable_assisted": {
+          "aligned": 0.0439237366059214,
+          "canonical_exact": 0,
+          "mean_bits": 19.653750000000002,
+          "message_entropy_bits": 1.2144764880470171,
+          "per_split_semantic": {
+            "alias_diagnostic": 0.00125,
+            "composition": 0.00125,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0.002142857142857143,
+            "shape": 0,
+            "train": 0.0015789473684210526
+          },
+          "semantic_agreement": 0.1992230902777778,
+          "semantic_exact": 0.0003125,
+          "valid_parse": 1
+        },
+        "variable_reward": {
+          "aligned": 0.05113424797133206,
+          "canonical_exact": 0,
+          "mean_bits": 19.2928125,
+          "message_entropy_bits": 1.1602015006878292,
+          "per_split_semantic": {
+            "alias_diagnostic": 0.0025,
+            "composition": 0,
+            "depth4": 0,
+            "depth5": 0,
+            "dev": 0,
+            "shape": 0,
+            "train": 0.0002631578947368421
+          },
+          "semantic_agreement": 0.01648871527777778,
+          "semantic_exact": 0,
+          "valid_parse": 0.1
+        }
+      },
+      "primary_contrasts": [
+        {
+          "a": "variable_reward",
+          "b": "fixed_reward",
+          "ci_pp": [
+            0,
+            0
+          ],
+          "delta_pp": 0,
+          "holm_p": 1,
+          "p": 1,
+          "seed_deltas_pp": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supported": false
+        },
+        {
+          "a": "variable_assisted",
+          "b": "fixed_assisted",
+          "ci_pp": [
+            0,
+            0.04687500000000001
+          ],
+          "delta_pp": 0.015625,
+          "holm_p": 1,
+          "p": 1,
+          "seed_deltas_pp": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.3125,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supported": false
+        }
+      ]
+    },
+    "malformed_wire_rejections": 7,
+    "phase": "confirm",
+    "result": "PASS",
+    "scope": "independent NumPy GRU frozen greedy replay, independent prefix stack semantics and reward/wire accounting; not independent full optimizer trajectory, process sandbox or external replication"
+  },
+  "case_primary": [
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 3.4965495139999945,
+      "seed": 6301
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.8016147049999987,
+      "seed": 6301
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 22.481250000000003,
+      "seconds": 1.7440716109999954,
+      "seed": 6301
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.722314118,
+      "seed": 6301
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7332720510000001,
+      "seed": 6301
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5949294209999962,
+      "seed": 6301
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 11.4375,
+      "seconds": 2.6852336649999984,
+      "seed": 6302
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.6810948199999984,
+      "seed": 6302
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7352096259999925,
+      "seed": 6302
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7234782470000027,
+      "seed": 6302
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7417608340000044,
+      "seed": 6302
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5792612110000022,
+      "seed": 6302
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.6994570689999904,
+      "seed": 6303
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.704327542999991,
+      "seed": 6303
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7307055999999932,
+      "seed": 6303
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7392658220000072,
+      "seed": 6303
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7337720240000039,
+      "seed": 6303
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5829033370000047,
+      "seed": 6303
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 12.075,
+      "seconds": 2.787462965000003,
+      "seed": 6304
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.72585196,
+      "seed": 6304
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 8.784375,
+      "seconds": 1.7343968269999976,
+      "seed": 6304
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7678939400000075,
+      "seed": 6304
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7357745919999985,
+      "seed": 6304
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5763346210000009,
+      "seed": 6304
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.749402399999994,
+      "seed": 6305
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.66990131499999,
+      "seed": 6305
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.6877020700000003,
+      "seed": 6305
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7471283520000043,
+      "seed": 6305
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7371625030000075,
+      "seed": 6305
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.580741488000001,
+      "seed": 6305
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 23.86875,
+      "seconds": 2.7496402790000047,
+      "seed": 6306
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.74458036099999,
+      "seed": 6306
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0.003125,
+      "mean_bits": 14.915624999999999,
+      "seconds": 1.7301027900000037,
+      "seed": 6306
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7449250770000049,
+      "seed": 6306
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7410594480000015,
+      "seed": 6306
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5767688079999971,
+      "seed": 6306
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 3.0937500000000004,
+      "seconds": 2.739934716999997,
+      "seed": 6307
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.8210605409999943,
+      "seed": 6307
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.805622279000005,
+      "seed": 6307
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.8068053770000034,
+      "seed": 6307
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7491856249999955,
+      "seed": 6307
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0.003125,
+      "mean_bits": 0,
+      "seconds": 0.5812668290000005,
+      "seed": 6307
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 14.371875000000001,
+      "seconds": 2.7306353719999947,
+      "seed": 6308
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.6963160640000154,
+      "seed": 6308
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 14.118749999999999,
+      "seconds": 1.7013850430000161,
+      "seed": 6308
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.694311018999997,
+      "seed": 6308
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7201341120000109,
+      "seed": 6308
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.564857174999986,
+      "seed": 6308
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 7.74375,
+      "seconds": 2.668505621999998,
+      "seed": 6309
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.6809836150000024,
+      "seed": 6309
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7015644279999833,
+      "seed": 6309
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.695270636999993,
+      "seed": 6309
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.726890864000012,
+      "seed": 6309
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5694033409999975,
+      "seed": 6309
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 23.94375,
+      "seconds": 2.6659448779999764,
+      "seed": 6310
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.659772322000009,
+      "seed": 6310
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.6901985800000148,
+      "seed": 6310
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7540797580000174,
+      "seed": 6310
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7427867659999947,
+      "seed": 6310
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5868136260000085,
+      "seed": 6310
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.7463297119999766,
+      "seed": 6311
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.7367578469999785,
+      "seed": 6311
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.756378398999999,
+      "seed": 6311
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7624889160000237,
+      "seed": 6311
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.786477227000006,
+      "seed": 6311
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.606846819000026,
+      "seed": 6311
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 21.721875,
+      "seconds": 2.8164377739999793,
+      "seed": 6312
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.8279914800000086,
+      "seed": 6312
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 23.86875,
+      "seconds": 1.8197479110000074,
+      "seed": 6312
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.820414096999997,
+      "seed": 6312
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.8573708799999906,
+      "seed": 6312
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.6072623070000134,
+      "seed": 6312
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 19.228125,
+      "seconds": 2.9525012960000083,
+      "seed": 6313
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.9068527619999998,
+      "seed": 6313
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.877736442000014,
+      "seed": 6313
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.888778206000012,
+      "seed": 6313
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7659466770000165,
+      "seed": 6313
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5800542290000124,
+      "seed": 6313
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.808467454999999,
+      "seed": 6314
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.831277041999982,
+      "seed": 6314
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 18.39375,
+      "seconds": 1.7900944710000033,
+      "seed": 6314
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7952551910000238,
+      "seed": 6314
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0.003125,
+      "mean_bits": 24,
+      "seconds": 0.7500231559999975,
+      "seed": 6314
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5799141310000095,
+      "seed": 6314
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.7816922289999866,
+      "seed": 6315
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.816012960999984,
+      "seed": 6315
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 22.949999999999996,
+      "seconds": 1.7566263599999843,
+      "seed": 6315
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.779546019999998,
+      "seed": 6315
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7531885239999951,
+      "seed": 6315
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5927242579999756,
+      "seed": 6315
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.8387203380000017,
+      "seed": 6316
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.8599464240000145,
+      "seed": 6316
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0.003125,
+      "mean_bits": 18.61875,
+      "seconds": 1.8160075809999796,
+      "seed": 6316
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0.003125,
+      "mean_bits": 24,
+      "seconds": 1.7869858589999978,
+      "seed": 6316
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0.003125,
+      "mean_bits": 24,
+      "seconds": 0.7604194619999873,
+      "seed": 6316
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0.003125,
+      "mean_bits": 0,
+      "seconds": 0.6038147339999966,
+      "seed": 6316
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 8.371875,
+      "seconds": 2.8562305089999995,
+      "seed": 6317
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.8638189600000032,
+      "seed": 6317
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 17.259375,
+      "seconds": 1.7984416479999936,
+      "seed": 6317
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.8100357280000026,
+      "seed": 6317
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7647154150000119,
+      "seed": 6317
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5924988909999911,
+      "seed": 6317
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.7285571109999864,
+      "seed": 6318
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.7812339030000146,
+      "seed": 6318
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 6.384375,
+      "seconds": 1.7239467610000077,
+      "seed": 6318
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7472110110000187,
+      "seed": 6318
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7626953879999974,
+      "seed": 6318
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5819955159999779,
+      "seed": 6318
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.7735755730000164,
+      "seed": 6319
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.7031198159999974,
+      "seed": 6319
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 9.3,
+      "seconds": 1.7521786650000024,
+      "seed": 6319
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.729918773999998,
+      "seed": 6319
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7507863369999939,
+      "seed": 6319
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.575092159999997,
+      "seed": 6319
+    },
+    {
+      "arm": "variable_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.677950913000018,
+      "seed": 6320
+    },
+    {
+      "arm": "fixed_reward",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 2.700240048000012,
+      "seed": 6320
+    },
+    {
+      "arm": "variable_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.7232429729999694,
+      "seed": 6320
+    },
+    {
+      "arm": "fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 1.71106894899998,
+      "seed": 6320
+    },
+    {
+      "arm": "random_fixed_assisted",
+      "heldout": 0,
+      "mean_bits": 24,
+      "seconds": 0.7280947020000212,
+      "seed": 6320
+    },
+    {
+      "arm": "no_channel_assisted",
+      "heldout": 0,
+      "mean_bits": 0,
+      "seconds": 0.5764971579999951,
+      "seed": 6320
+    }
+  ],
+  "artifact": {
+    "id": 16234845613,
+    "name": "neura-n1-confirm-evidence",
+    "size_in_bytes": 23330461,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16234845613",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16234845613/zip",
+    "expired": false,
+    "created_at": "2026-12-09T00:35:22Z",
+    "expires_at": "2027-03-09T00:30:40Z",
+    "updated_at": "2026-12-09T00:35:22Z",
+    "digest": "sha256:d5450390ae704fd1022e5e9855b1818945ba1cff31ba6401108b95de091fd8f3",
+    "workflow_run": {
+      "id": 48196656909,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "715fd9c2d4b6a12ed368ee360e4f94634de3de77"
+    }
+  },
+  "scope": "Twenty-seed paired confirmation on frozen protocol; all cases retained. Same-provider independent NumPy reference, not independent full optimizer trajectory."
+}
