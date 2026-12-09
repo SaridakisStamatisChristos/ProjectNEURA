@@ -7,9 +7,9 @@
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
   "verified_count": 9,
-  "partial_count": 0,
+  "partial_count": 1,
   "blocked_count": 0,
-  "pending_count": 39,
+  "pending_count": 38,
   "last_verified": "N2",
   "next_gate": "N3",
   "ledger": "research/NEURA_M/evidence_ledger.json",
@@ -186,6 +186,15 @@
         "research/NEURA_N/n2_confirm_evidence.json",
         "research/NEURA_N/n2_local_audit_summary.json"
       ]
+    },
+    {
+      "gate": "N3",
+      "status": "PARTIAL",
+      "outcome": "NOT_TESTED",
+      "source_commit": null,
+      "preregistration": "research/NEURA_N/n3_protocol.json",
+      "run_ids": [],
+      "evidence": []
     }
   ],
   "artifacts": [
@@ -566,14 +575,14 @@
       }
     }
   ],
-  "scope": "M0–N2 execution qualified with explicit scientific outcome boundaries; N3–T5 pending.",
+  "scope": "M0–N2 qualified; N3 protocol only.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Raw GitHub Actions artifacts expire March 2027; retain/download or archive durably before expiration. Curated case data, manifests, code, statistical results and proof committed.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "N3: frozen N2 networks, shallow-train provenance, new disjoint deeper expression stress cases with repeat operators, role swaps and scope reversals, no fitting; report depth and size, pair witnesses, matched within-arm context.",
+  "next_action": "Implement deterministic stress dataset and verifier, freeze data before all 120 frozen model replays.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
