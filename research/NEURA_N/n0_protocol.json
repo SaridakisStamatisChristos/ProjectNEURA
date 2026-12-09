@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "gate": "N0",
   "seed": 6100,
   "environment": "typed finite algebra v1",
@@ -27,8 +27,8 @@
   "semantic_identity": "type plus exact denotation over lexicographically enumerated 108 assignments",
   "canonical_identity": "ordered typed AST, commutative children sorted; no associative rewriting",
   "held_composition": [
-    "sub parent with immediate mul child",
-    "and parent with immediate not child"
+    "sub or if parent with immediate mul child",
+    "eq or lt parent with immediate add or mul child"
   ],
   "held_shape": "any node with at least two nonleaf children",
   "strata": [
@@ -38,9 +38,34 @@
       40
     ],
     [
+      "composition",
+      2,
+      40
+    ],
+    [
+      "shape",
+      2,
+      40
+    ],
+    [
       "train",
       2,
-      120
+      100
+    ],
+    [
+      "dev",
+      2,
+      20
+    ],
+    [
+      "composition",
+      3,
+      40
+    ],
+    [
+      "shape",
+      3,
+      40
     ],
     [
       "train",
@@ -49,33 +74,8 @@
     ],
     [
       "dev",
-      2,
-      30
-    ],
-    [
-      "dev",
       3,
       50
-    ],
-    [
-      "composition",
-      2,
-      40
-    ],
-    [
-      "composition",
-      3,
-      40
-    ],
-    [
-      "shape",
-      2,
-      40
-    ],
-    [
-      "shape",
-      3,
-      40
     ],
     [
       "depth4",
@@ -102,5 +102,6 @@
     "deterministic regenerate twice"
   ],
   "agent_observation": "typed AST serialized as structural tokens only; no record identifier, hash, split name or denotation",
-  "limits": "finite mod-3/Boolean task grammar supplied by experimenter; no message grammar or learned claims at N0"
+  "limits": "finite mod-3/Boolean task grammar supplied by experimenter; no message grammar or learned claims at N0",
+  "revision": "V1 generation infeasible; reserve shallow structured holdouts before remaining train/dev draws. Reduced train depth2 and dev depth2 quotas. No model or learned outcome observed. Prior failure preserved."
 }
