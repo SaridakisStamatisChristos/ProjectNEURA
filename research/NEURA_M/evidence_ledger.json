@@ -412,8 +412,10 @@
         "Deliberate split leakage and fixed grammar demonstrate positive controls without confusing them with learned productivity"
       ],
       "preregistration_ref": "research/NEURA_N/n5_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
+      "source_commit": "0486640ac9536753e4a654391521b95d12f89c66",
+      "run_ids": [
+        48334039639
+      ],
       "evidence": [
         "research/NEURA_N/n5_protocol.json",
         "research/NEURA_N/n5_qualification.py",
