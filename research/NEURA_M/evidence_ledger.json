@@ -479,17 +479,30 @@
       "gate_id": "O1",
       "predecessor_gate": "O0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
+      "execution_status": "PARTIAL",
+      "scientific_outcome": "NOT_SUPPORTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
+      "preregistration_ref": "research/NEURA_O/o1_protocol.json",
+      "source_commit": "82514269c50dd39839725758997febee57dacd30",
       "run_ids": [],
-      "evidence": [],
-      "verification": [],
-      "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "evidence": [
+        "research/NEURA_O/o1_predict.py",
+        "research/NEURA_O/verify_o1.py",
+        "research/NEURA_O/o1_local_evidence.json"
+      ],
+      "verification": [
+        "25 local CPU runs",
+        "independent metric replay PASS"
+      ],
+      "failures": [
+        "Preregistered factor probe criterion vs PCA failed",
+        "Verifier transcription omitted one closing parenthesis in previous commit; corrected to match executed original; confirm blob identity"
+      ],
+      "limitations": [
+        "Raw archive local, not repository durable",
+        "Trainable parameter mismatch between frozen and learned encoders"
+      ],
+      "next_action": "Execute preregistered O1 capacity sensitivity; retain raw outputs in scoped CI; audit before O2."
     },
     {
       "gate_id": "O2",
@@ -1034,20 +1047,6 @@
       "failures": [],
       "limitations": [],
       "next_action": "Await predecessor qualification."
-    },
-    {
-      "gate": "O1",
-      "status": "PARTIAL",
-      "outcome": "NOT_SUPPORTED",
-      "preregistration": "research/NEURA_O/o1_protocol.json",
-      "preregistration_commit": "dc41e715470d3306a4f2717c93ae2ef0a73bf002",
-      "evidence": [
-        "research/NEURA_O/o1_predict.py",
-        "research/NEURA_O/verify_o1.py",
-        "research/NEURA_O/o1_local_evidence.json"
-      ],
-      "run_ids": [],
-      "reason": "Local training and replay complete; durable raw evidence and matched-trainable-capacity qualification outstanding"
     }
   ]
 }

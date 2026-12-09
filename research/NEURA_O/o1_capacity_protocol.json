@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "gate": "O1",
+  "kind": "prospective post-primary capacity sensitivity; not independent confirmation",
+  "predecessor": "82514269c50dd39839725758997febee57dacd30",
+  "scope": "Address unequal trainable parameter counts without modifying original O1 acceptance result.",
+  "arms": {
+    "raw_wide": "Same train-only PCA three-dimensional representation; decoder 8→116→2 tanh (1278 trainable parameters).",
+    "opaque_wide": "Same frozen random encoder and representation; decoder 8→116→2 tanh (1278 trainable parameters).",
+    "supervised_wide": "Same oracle factors; decoder 8→116→2 tanh (1278 trainable parameters)."
+  },
+  "comparison": "Primary learned arm 1285 trainable parameters; same three-dimensional bottleneck, same data, same seeds, optimizer, 400 steps, scaling and fixed terminal step. 0.55% trainable count mismatch; parameter count is not architectural equivalence.",
+  "seeds": [
+    7101,
+    7102,
+    7103,
+    7104,
+    7105
+  ],
+  "analysis": "All split MSE, paired intervention delta, factor probe, trainable counts, all seeds. Compare medians with primary learned results; do not overwrite primary outcome. Post-primary and same data, exploratory sensitivity, not new independent statistical confirmation.",
+  "next": "Execute supplementary script then preserve raw evidence and audit."
+}
