@@ -562,7 +562,8 @@
         "research/NEURA_O/verify_o2.py",
         ".github/workflows/neura-o2.yml",
         "research/NEURA_O/o2_pilot_evidence.json",
-        "research/NEURA_O/audit_o2.py"
+        "research/NEURA_O/audit_o2.py",
+        "research/NEURA_O/o2_confirm_protocol.json"
       ],
       "verification": [
         "Pilot exact-source CI success, 25 fits, 276 arrays. Archive SHA256 and six manifest entries verified; local independent metric audit 3185 comparisons (400 entropy), max error 8.88e-16."
@@ -572,7 +573,7 @@
         "Pilot screens fail. Learned kinematic representations are duplicated across views and their 1.0 agreement is not a visual invariance result. Silent control has strong shared context. Joint training not reward-only or independent model provider. Model-weight replay and confirmation pending.",
         "Artifact expires March 2027."
       ],
-      "next_action": "Preregister disjoint 20-seed O2 confirmation using frozen O1 confirmation features; retain model states and run receiver wire replay / poisoning and paired inference. Do not tune pilot thresholds."
+      "next_action": "Execute O2 20-seed confirmation with unchanged training, model-state replay, poisoning and inference."
     },
     {
       "gate_id": "O3",
