@@ -342,8 +342,10 @@
         "Frozen learned N2 messages show bounded recursive productivity beyond strongest noncompositional controls on new depth 4–5 trees."
       ],
       "preregistration_ref": "research/NEURA_N/n3_protocol.json",
-      "source_commit": null,
-      "run_ids": [],
+      "source_commit": "6796d8d08da87b70b6fa993994cf49cb06a2a29b",
+      "run_ids": [
+        48330499613
+      ],
       "evidence": [
         "research/NEURA_N/n3_recursive.py",
         "research/NEURA_N/verify_n3.py",

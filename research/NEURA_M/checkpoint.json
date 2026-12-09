@@ -191,9 +191,11 @@
       "gate": "N3",
       "status": "PARTIAL",
       "outcome": "NOT_TESTED",
-      "source_commit": null,
+      "source_commit": "6796d8d08da87b70b6fa993994cf49cb06a2a29b",
       "preregistration": "research/NEURA_N/n3_protocol.json",
-      "run_ids": [],
+      "run_ids": [
+        48330499613
+      ],
       "evidence": [
         "research/NEURA_N/n3_recursive.py",
         "research/NEURA_N/verify_n3.py",
@@ -603,7 +605,9 @@
     "gate": "N3",
     "kind": "scoped_ci",
     "workflow": ".github/workflows/neura-n3.yml",
-    "status": "PUSH_PENDING_RUN_RECONCILIATION",
+    "status": "IN_PROGRESS_OBSERVED",
+    "source_commit": "6796d8d08da87b70b6fa993994cf49cb06a2a29b",
+    "run_id": 48330499613,
     "expected_cases": 120
   }
 }
