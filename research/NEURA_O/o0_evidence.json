@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "source_commit": "8ad72268656033aea283b90c9a5ee50fc1127895",
+  "run_id": 48335894411,
+  "job_id": 148416727883,
+  "generation": {
+    "schema": 1,
+    "scenes": 1408,
+    "pairs": 128,
+    "split_counts": {
+      "train": 512,
+      "dev": 128,
+      "composition": 128,
+      "appearance": 128,
+      "extrapolation": 128,
+      "combined": 128,
+      "intervention_base": 128,
+      "intervention_counterfactual": 128
+    },
+    "logical_array_sha256": {
+      "observations": {
+        "pixels": "cc268773a62fb943031d5392005abc9e448bba9370c34fb99f891c86f3b224bf",
+        "kinematics": "39840231826d52d22424e592bb2dffed79b6316f6fa1f2f1351bab848fae4232",
+        "actions": "98472dca041a1c1b5dba61c1499d35bb1b3dde37a989279db56b737959af4921",
+        "query_actions": "facc029fb94503b846e4b4086b995d16e71a0e52accd947f389ef0d79a67efb8"
+      },
+      "outcomes": {
+        "query_kinematics": "5c9ed38c244026753921bd56c696cb297d0feeb90818a9791a3dd846e3c517a0",
+        "query_pixels": "e1a65ef978bc209a1b70edcdaad0615ee94e7900c5d4a6fc12dfb1a40eae13a7",
+        "affordance_outcomes": "4599666560745a3e2d5d96279d780fc25eb498b880caf6ce1871d888abc50de0"
+      },
+      "observer_truth": {
+        "factors": "22565011b5617b8ecc5716ddbc36f6e128aad709e54cff853771209e49872e6d",
+        "classes": "5dc641dcb6605590bd69b39ebffed0dbe2c4da181256cb43da918892d37d295a",
+        "nuisance": "711b1a208ee480cc81fc78cf330914ab7c7a54a61ded259a2d503e66a9e4fcc5",
+        "backgrounds": "a02493a6a7115177cfbc6a6ca1a0dfc8bc70c66526d5ede2b9fdec6d0eda680a"
+      }
+    },
+    "rejected_bounds": {},
+    "deterministic_regeneration": true
+  },
+  "verification": {
+    "result": "PASS",
+    "scenes": 1408,
+    "state_coordinate_checks": 67584,
+    "max_dynamics_error": 0,
+    "raster_frames_exact": 14080,
+    "affordance_checks": 1408,
+    "causal_pairs": 128,
+    "unique_latent_states": 1408,
+    "split_counts": {
+      "train": 512,
+      "dev": 128,
+      "composition": 128,
+      "appearance": 128,
+      "extrapolation": 128,
+      "combined": 128,
+      "intervention_base": 128,
+      "intervention_counterfactual": 128
+    },
+    "max_train_nuisance_mutual_information_bits": 0.002760898962180688,
+    "max_abs_initial_kinematics_latent_correlation": 0.06698267947292647,
+    "nuisance_mutual_information": {
+      "view0:color:mass_class": 0.001136620610707584,
+      "view0:color:drag_class": 0.002760898962180688,
+      "view0:color:polarity": 0.00204280721119246,
+      "view0:shape:mass_class": 0.00009014578529723113,
+      "view0:shape:drag_class": 0.0002357950366390386,
+      "view0:shape:polarity": 0.000973848833575602,
+      "view0:radius:mass_class": 0.0009236053032851341,
+      "view0:radius:drag_class": 2.6216792887453306e-7,
+      "view0:radius:polarity": 0.000004398747850242529,
+      "view0:background:mass_class": 0.0017677799812422096,
+      "view0:background:drag_class": 0.0007048090600618624,
+      "view0:background:polarity": 0.0003698429581577411,
+      "view1:color:mass_class": 0.001507148469756421,
+      "view1:color:drag_class": 0.0010136553614448272,
+      "view1:color:polarity": 0.001617236912333858,
+      "view1:shape:mass_class": 0.0011265469862432177,
+      "view1:shape:drag_class": 0.0004249582840017157,
+      "view1:shape:polarity": 0.0001261257683137073,
+      "view1:radius:mass_class": 0.00008880853780059757,
+      "view1:radius:drag_class": 0.000003907914438258772,
+      "view1:radius:polarity": 0.0005772604072896981,
+      "view1:background:mass_class": 0.0005252015242481322,
+      "view1:background:drag_class": 0.00036148166421248913,
+      "view1:background:polarity": 2.9955605673204346e-10
+    },
+    "initial_kinematics_correlations": {
+      "x:mass": -0.016407023154474752,
+      "x:drag": 0.02230666942020952,
+      "x:polarity": 0.012651387212371275,
+      "y:mass": 0.018079994232181113,
+      "y:drag": 0.01768464909345801,
+      "y:polarity": -0.04078958174234947,
+      "vx:mass": -0.011193068036211295,
+      "vx:drag": 0.0044948707749308085,
+      "vx:polarity": 0.06698267947292647,
+      "vy:mass": 0.004553491874134074,
+      "vy:drag": -0.009910728133432651,
+      "vy:polarity": 0.005281748766583531
+    },
+    "observation_keys": [
+      "pixels",
+      "kinematics",
+      "actions",
+      "query_actions"
+    ],
+    "observer_only_keys": [
+      "factors",
+      "classes",
+      "nuisance",
+      "backgrounds"
+    ],
+    "scope": "Independent scalar transition and independent object-local raster oracle; no learning; finite empirical nuisance audit, no security sandbox."
+  },
+  "local_audit": {
+    "result": "PASS",
+    "archive_sha256": "46a7da32a62f9698e90f64fb41e0e7d5e3495260114da4a55ef146cadf4e9181",
+    "manifest_entries": 9,
+    "scenes": 1408,
+    "state_coordinate_checks": 67584,
+    "max_dynamics_error": 0,
+    "causal_pairs": 128,
+    "analytic_identifiability_objects": 4224,
+    "max_factor_recovery_error": 1.7763568394002505e-15,
+    "audit_source_sha256": "ba9cccfbbb672c6440406711bbda42dafe516a2e9db467c42c9995cc3a1a308e",
+    "audit_result_sha256": "4f628d5c3ad9523c42c520ccb4c94e1a1bb3470f543dfc30bae071f2280940e9",
+    "scope": "Independent vectorized local replay and closed-form recovery from noiseless public sensor data; latent identifiability is a deliberate environment property, not learned concept discovery. Pixel oracle checked in scoped CI, not repeated locally."
+  },
+  "artifacts": [
+    {
+      "id": 16299783802,
+      "name": "neura-o0-world",
+      "digest": "sha256:46a7da32a62f9698e90f64fb41e0e7d5e3495260114da4a55ef146cadf4e9181",
+      "size_in_bytes": 1962103,
+      "expires_at": "2027-03-09T15:24:28Z"
+    }
+  ],
+  "scope": "Grounded environment verified, no learned abstraction hypothesis tested. Exact analytic factors are recoverable from ideal noiseless raw sensor histories; disclose in O1 and include analytic oracle alongside supervised-feature control."
+}

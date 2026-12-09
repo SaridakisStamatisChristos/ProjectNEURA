@@ -444,7 +444,7 @@
       "gate_id": "O0",
       "predecessor_gate": "N5",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PARTIAL",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [
         "Grounded continuous procedural world has audited latent/regime holdouts and verified causal interventions; no agent learning hypothesis in O0"
@@ -458,12 +458,22 @@
         "research/NEURA_O/o0_protocol.json",
         "research/NEURA_O/o0_world.py",
         "research/NEURA_O/verify_o0.py",
-        ".github/workflows/neura-o0.yml"
+        ".github/workflows/neura-o0.yml",
+        "research/NEURA_O/o0_evidence.json"
       ],
-      "verification": [],
+      "verification": [
+        "1,408 deterministic procedural scenes, all unique full latent vectors; exact stratified holdout counts and 128 paired causal interventions",
+        "67,584 independent scalar state-coordinate checks (max error 0), 14,080 exact independent raster frames, 1,408 affordance checks",
+        "Train max nuisance MI 0.0027609 bits, max abs initial-kinematics/latent correlation 0.0669827, both within preregistered limits",
+        "Downloaded artifact manifest and logical-array hashes verified; independent local vectorized replay and analytic recovery of all 4,224 object factors, max error 1.78e-15"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Reconcile scoped O0 generation and independent simulator/raster verification; preserve actual data and qualify O0."
+      "limitations": [
+        "Idealized noncolliding planar dynamics; raw continuous sensor slots supplied and physical factors analytically identifiable in noiseless histories",
+        "Input/outcome/observer truth separation is a data contract, not OS-level security isolation; pixel rendering nuisance correlation audited in finite train sample",
+        "No learned concept evidence; no real-world physics or independent external scientific attestation"
+      ],
+      "next_action": "O1 learn nonlinguistic predictive representations with train-only objectives and capacity-matched opaque, raw, supervised-feature plus analytic oracle controls; probe and intervention transfer on frozen O0 splits."
     },
     {
       "gate_id": "O1",

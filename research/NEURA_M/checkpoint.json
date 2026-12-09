@@ -2,16 +2,16 @@
   "schema": "NEURA-continuation-v2.1",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "638cd80e6e67ab19b0801461317b1d0ee161db8d",
+  "verified_evidence_parent": "54a53fba39b1ba86c2502416b0df41a31c68077e",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 12,
-  "partial_count": 1,
+  "verified_count": 13,
+  "partial_count": 0,
   "blocked_count": 0,
   "pending_count": 35,
-  "last_verified": "N5",
-  "next_gate": "O0",
+  "last_verified": "O0",
+  "next_gate": "O1",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -240,7 +240,7 @@
     },
     {
       "gate": "O0",
-      "status": "PARTIAL",
+      "status": "VERIFIED",
       "outcome": "NOT_TESTED",
       "source_commit": "8ad72268656033aea283b90c9a5ee50fc1127895",
       "preregistration": "research/NEURA_O/o0_protocol.json",
@@ -251,7 +251,8 @@
         "research/NEURA_O/o0_protocol.json",
         "research/NEURA_O/o0_world.py",
         "research/NEURA_O/verify_o0.py",
-        ".github/workflows/neura-o0.yml"
+        ".github/workflows/neura-o0.yml",
+        "research/NEURA_O/o0_evidence.json"
       ]
     }
   ],
@@ -712,6 +713,15 @@
       "expires_at": "2027-03-09T15:15:41Z",
       "run_id": 48334039639,
       "gate": "N5"
+    },
+    {
+      "id": 16299783802,
+      "name": "neura-o0-world",
+      "digest": "sha256:46a7da32a62f9698e90f64fb41e0e7d5e3495260114da4a55ef146cadf4e9181",
+      "size_in_bytes": 1962103,
+      "expires_at": "2027-03-09T15:24:28Z",
+      "run_id": 48335894411,
+      "gate": "O0"
     }
   ],
   "scope": "M0–N2 qualified; N3 protocol only.",
@@ -721,7 +731,7 @@
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "Reconcile scoped O0 generation and independent simulator/raster verification; preserve actual data and qualify O0.",
+  "next_action": "O1 learn nonlinguistic predictive representations with train-only objectives and capacity-matched opaque, raw, supervised-feature plus analytic oracle controls; probe and intervention transfer on frozen O0 splits.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "main": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -734,16 +744,7 @@
     "local_git": "DNS failure; connector available",
     "external_independence": "not established"
   },
-  "pending_operation": {
-    "gate": "O0",
-    "kind": "scoped_ci",
-    "workflow": ".github/workflows/neura-o0.yml",
-    "status": "IN_PROGRESS_OBSERVED",
-    "source_commit": "8ad72268656033aea283b90c9a5ee50fc1127895",
-    "run_id": 48335894411,
-    "expected_scenes": 1408,
-    "expected_causal_pairs": 128
-  },
+  "pending_operation": null,
   "campaign_n_downloadable_archive": {
     "name": "NEURA_Campaign_N_Verified_Evidence.zip",
     "sha256": "e7f31fd781f5952b64e0600f20766c26160beee1428fe816f53dced44a036b29",
