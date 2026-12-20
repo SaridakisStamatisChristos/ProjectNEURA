@@ -2,16 +2,16 @@
   "schema": "NEURA-continuation-v2.2",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+  "verified_evidence_parent": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 42,
-  "partial_count": 0,
+  "verified_count": 47,
+  "partial_count": 1,
   "blocked_count": 0,
-  "pending_count": 6,
-  "last_verified": "S5",
-  "next_gate": "T0",
+  "pending_count": 0,
+  "last_verified": "T5",
+  "next_gate": "T1",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -884,6 +884,110 @@
         50667754670
       ],
       "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29"
+    },
+    {
+      "gate": "T0",
+      "status": "VERIFIED",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_T/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/graph.py",
+        "research/NEURA_T/graph.sha256",
+        "research/NEURA_T/inventory.json",
+        "research/NEURA_T/runtimes.json"
+      ],
+      "run_ids": [
+        50669460797
+      ],
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071"
+    },
+    {
+      "gate": "T1",
+      "status": "PARTIAL",
+      "outcome": "INCONCLUSIVE",
+      "preregistration": "research/NEURA_T/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/pilot.json",
+        "research/NEURA_T/confirm.json",
+        "research/NEURA_T/replicate.py",
+        "research/NEURA_T/compare.log"
+      ],
+      "run_ids": [
+        50669460797
+      ],
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071"
+    },
+    {
+      "gate": "T2",
+      "status": "VERIFIED",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_T/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/MATH.md",
+        "research/NEURA_T/finite.log"
+      ],
+      "run_ids": [
+        50669460797
+      ],
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071"
+    },
+    {
+      "gate": "T3",
+      "status": "VERIFIED",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_T/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/PRIOR_ART.md"
+      ],
+      "run_ids": [
+        50669460797
+      ],
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071"
+    },
+    {
+      "gate": "T4",
+      "status": "VERIFIED",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_T/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/restore.log",
+        "research/NEURA_T/compare.log",
+        "research/NEURA_T/ubuntu.log",
+        "research/NEURA_T/windows.log",
+        "research/NEURA_T/REPRODUCE.md",
+        "research/NEURA_T/graph.sha256"
+      ],
+      "run_ids": [
+        50669460797
+      ],
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071"
+    },
+    {
+      "gate": "T5",
+      "status": "VERIFIED",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_T/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/MANUSCRIPT.md",
+        "research/NEURA_T/DRAFT_PR.md",
+        "research/NEURA_T/REPRODUCE.md"
+      ],
+      "run_ids": [
+        50669460797
+      ],
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071"
     }
   ],
   "artifacts": [
@@ -1473,14 +1577,14 @@
       "volume": "N-O"
     }
   ],
-  "scope": "M0–S5 verified, O+ separate",
+  "scope": "M0–T5 reviewed. T1 partial. O+ outside denominator.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Source artifacts expire March 2027. See docs/EVIDENCE.md for verified private backup volumes.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "T0 — Reconcile the A–S claim–evidence graph, hashes, runs, limitations and archive lineage.",
+  "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -1634,5 +1738,22 @@
     "sha256": "f3f4f28d1b1c4bae8fd0692c98c53206cf2c9e5121076d24ccd63d1cebe7c136",
     "manifest": "research/NEURA_S/SHA256SUMS",
     "status": "Local and GitHub replay passed"
+  },
+  "campaign_t": {
+    "protocol": "6f3e72ff7e23c67175087b9b135c85f12595d86d",
+    "pilot_freeze": "cdfb38a7842c2d277adecd0a3c6c16cf49f41f82",
+    "source": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+    "ci": 50669460797,
+    "prior_runs": [
+      50668975391,
+      50669266501
+    ],
+    "archive": "NEURA-Campaign-T-RC.zip",
+    "sha256": "25fb8eda53e7aaf733572a6937a5c60fd9484877637df46b5d7185a7107398eb",
+    "status": "Internal candidate only. No merge or publication.",
+    "graph_digest": "research/NEURA_T/graph.sha256",
+    "partial": [
+      "T1"
+    ]
   }
 }

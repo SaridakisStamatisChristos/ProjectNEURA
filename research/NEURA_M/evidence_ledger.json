@@ -1556,97 +1556,180 @@
       "gate_id": "T0",
       "predecessor_gate": "S5",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/graph.py",
+        "research/NEURA_T/graph.sha256",
+        "research/NEURA_T/inventory.json",
+        "research/NEURA_T/runtimes.json"
+      ],
+      "verification": [
+        "research/NEURA_T/graph.py",
+        "research/NEURA_T/integrity.py"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "T0 — Reconcile the A–S claim–evidence graph, hashes, runs, limitations and archive lineage."
+      "limitations": [
+        "Imported A–I prehistory and some early machine versions unavailable."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
     },
     {
       "gate_id": "T1",
       "predecessor_gate": "T0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "PARTIAL",
+      "scientific_outcome": "INCONCLUSIVE",
+      "hypotheses": [
+        "S1 identity beats chance (unsupported)",
+        "S2 active exceeds passive at eight (supported locally)"
+      ],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/pilot.json",
+        "research/NEURA_T/confirm.json",
+        "research/NEURA_T/replicate.py",
+        "research/NEURA_T/compare.log"
+      ],
+      "verification": [
+        "research/NEURA_T/replicate.py",
+        "research/NEURA_T/audit.py",
+        "research/NEURA_T/compare.py"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Same author and shared NumPy dependency. External independent replication absent."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
     },
     {
       "gate_id": "T2",
       "predecessor_gate": "T1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/MATH.md",
+        "research/NEURA_T/finite.log"
+      ],
+      "verification": [
+        "research/NEURA_T/finite.py"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Finite assumptions only. No proof assistant certificate."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
     },
     {
       "gate_id": "T3",
       "predecessor_gate": "T2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/PRIOR_ART.md"
+      ],
+      "verification": [
+        "research/NEURA_T/PRIOR_ART.md"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Targeted literature comparison. Exact threshold priority unresolved."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
     },
     {
       "gate_id": "T4",
       "predecessor_gate": "T3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/restore.log",
+        "research/NEURA_T/compare.log",
+        "research/NEURA_T/ubuntu.log",
+        "research/NEURA_T/windows.log",
+        "research/NEURA_T/REPRODUCE.md",
+        "research/NEURA_T/graph.sha256"
+      ],
+      "verification": [
+        "research/NEURA_T/restore.py",
+        "research/NEURA_T/compare.py",
+        "research/NEURA_T/integrity.py"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Restored retained inner ZIPs and manifest sets. No external attestation or historical retraining."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
     },
     {
       "gate_id": "T5",
       "predecessor_gate": "T4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/MANUSCRIPT.md",
+        "research/NEURA_T/DRAFT_PR.md",
+        "research/NEURA_T/REPRODUCE.md"
+      ],
+      "verification": [
+        "research/NEURA_T/REPRODUCE.md",
+        "research/NEURA_T/DRAFT_PR.md"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Private candidate and draft text only. License and release decisions reserved."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
     }
   ]
 }
