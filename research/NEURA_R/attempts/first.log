@@ -1,0 +1,16 @@
+R0 {2: 16, 4: 256, 6: 4096, 8: 65536}
+1 10105 passed
+1 10130 passed
+2 10105 passed
+2 10130 passed
+Traceback (most recent call last):
+  File "/workspace/scratch/60567ff46cbe/research/NEURA_R/run.py", line 86, in <module>
+    if __name__=='__main__':main(Path(sys.argv[1]),sys.argv[2],'--verify' in sys.argv)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/60567ff46cbe/research/NEURA_R/run.py", line 67, in main
+    rows[s].append(fn(raw[s]))
+                   ^^^^^^^^^^
+  File "/workspace/scratch/60567ff46cbe/research/NEURA_R/verify.py", line 112, in check3
+    assert abs(expected-r['loss'].min())<1e-10
+                        ^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'min'
