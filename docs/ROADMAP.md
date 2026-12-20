@@ -11,7 +11,7 @@
 | O | Grounded concepts | 6/6 executed. O2 negative, O3–O5 bounded |
 | O+ | Communication necessity and transfer | 8/8 executed locally, see [continuation](../CONTINUATION.md), outside denominator |
 | P | Open-ended vocabulary evolution | 6/6 executed, bounded adaptive allocation and structured transfer, P2 negative |
-| Q | Linguistic populations | Pending |
+| Q | Linguistic populations | 6/6 executed, Q3 and Q5 supported in finite naming games |
 | R | Hybrid channels | Pending |
 | S | Cross-architecture interoperability | Pending |
 | T | Independent qualification and publication | Pending |
