@@ -6,7 +6,7 @@ NEURA investigates learned communication, compositional semantics, compression, 
 
 ## Research checkpoint
 
-Campaigns A–L have been investigated in research packages v1.0–v1.3. Campaign M (active grounding, adaptive interoperability and independent benchmark qualification) is next. The latest historical archive is SHA-256 `0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017`.
+Campaigns A–L have been investigated in research packages v1.0–v1.3. On this research branch M–O have completed 18 of 48 v2.0 execution gates. See [current status](CONTINUATION.md), [roadmap](docs/ROADMAP.md) and [evidence recovery](docs/EVIDENCE.md). M1 and O3–O5 have bounded positive findings. Productive grammar and O2 communication benefit remain unsupported. The latest historical archive is SHA-256 `0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017`.
 
 **Evidence boundary:** ten perfect finite compositional codes were observed across the early campaigns. Productive grammar, open-ended vocabulary growth, scientific novelty and external independent replication remain unestablished. Local verification is not external certification.
 
