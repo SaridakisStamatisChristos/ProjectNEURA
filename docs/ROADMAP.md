@@ -9,7 +9,7 @@
 | M | Active grounding and adaptive interoperability | 6/6 executed. Published benchmark reproduction incomplete |
 | N | Productive grammar and composition | 6/6 executed. Productivity unsupported |
 | O | Grounded concepts | 6/6 executed. O2 negative, O3–O5 bounded |
-| O+ | Communication necessity and transfer | Supplement tracked in [continuation](../CONTINUATION.md), outside denominator |
+| O+ | Communication necessity and transfer | 8/8 executed locally, see [continuation](../CONTINUATION.md), outside denominator |
 | P | Open-ended vocabulary evolution | Pending, begin with environment stream |
 | Q | Linguistic populations | Pending |
 | R | Hybrid channels | Pending |

@@ -688,7 +688,7 @@
       "limitations": [
         "Fourfold sensor-noise stress in same controlled linear world. Nuisance reversal also shifts mass composition relative to IID; matched within-split comparisons isolate train-control effect, not pure reversal effect relative to IID. Permutation preserves nuisance marginal but does not guarantee sample independence. O3/O4 weights frozen, O5 fresh data but paired prior model lineages. Exact alias theorem conditional on balanced opposite signs and no extra correlated information; does not prohibit learning with additional observations. No unrestricted concept or language claim, novelty unchecked, no proof-assistant certificate or external provider independence. CI artifacts expire March 2027."
       ],
-      "next_action": "Supplement O+ before P0. P0 concerns the nonstationary environment stream. Population experiments belong to Q."
+      "next_action": "P0: freeze nonstationary environment stream, novelty, costs, leakage audits and stopping rule. Supplement O+ completed outside original denominator."
     },
     {
       "gate_id": "P0",
@@ -704,7 +704,7 @@
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "After O+, preregister the P0 nonstationary stream, novelty criteria, hidden-factor audit, costs and stopping rule."
+      "next_action": "P0: freeze nonstationary environment stream, novelty, costs, leakage audits and stopping rule. Supplement O+ completed outside original denominator."
     },
     {
       "gate_id": "P1",

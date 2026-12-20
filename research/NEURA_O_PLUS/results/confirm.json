@@ -1,0 +1,982 @@
+{
+  "7411": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.248046875,
+    "confusion": [
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.248046875
+  },
+  "7412": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 0.75,
+    "utility": 0.6374999999999998,
+    "never": 0.4375,
+    "always": 0.6,
+    "request": 0.75,
+    "corrupt_error": 0.25,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.248046875,
+    "confusion": [
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.224609375
+  },
+  "7413": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.232421875,
+    "confusion": [
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.255859375
+  },
+  "7414": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.271484375,
+    "confusion": [
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.248046875
+  },
+  "7415": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.2734375,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.267578125
+  },
+  "7416": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.2421875,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 0.6666666666666666,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.251953125
+  },
+  "7417": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.240234375,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.25
+  },
+  "7418": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.255859375,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.2421875
+  },
+  "7419": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.2109375,
+    "confusion": [
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.26171875
+  },
+  "7420": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 0.75,
+    "utility": 0.6187499999999999,
+    "never": 0.4375,
+    "always": 0.6,
+    "request": 0.875,
+    "corrupt_error": 0.25,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.25390625,
+    "confusion": [
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ]
+    ],
+    "learned4_hold_seen": 0.6666666666666666,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.244140625
+  },
+  "7421": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 0.75,
+    "utility": 0.6374999999999998,
+    "never": 0.4375,
+    "always": 0.6,
+    "request": 0.75,
+    "corrupt_error": 0.25,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.228515625,
+    "confusion": [
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 0.6666666666666666,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.24609375
+  },
+  "7422": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 0.75,
+    "utility": 0.6374999999999998,
+    "never": 0.4375,
+    "always": 0.6,
+    "request": 0.75,
+    "corrupt_error": 0.25,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.228515625,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.244140625
+  },
+  "7423": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.255859375,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 0.6666666666666666,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.255859375
+  },
+  "7424": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.26171875,
+    "confusion": [
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.2578125
+  },
+  "7425": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.23828125,
+    "confusion": [
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.265625
+  },
+  "7426": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.232421875,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.2578125
+  },
+  "7427": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 0.75,
+    "utility": 0.6187499999999999,
+    "never": 0.4375,
+    "always": 0.6,
+    "request": 0.875,
+    "corrupt_error": 0.25,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.248046875,
+    "confusion": [
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.21484375
+  },
+  "7428": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.240234375,
+    "confusion": [
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.236328125
+  },
+  "7429": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 0.75,
+    "utility": 0.6468749999999999,
+    "never": 0.5,
+    "always": 0.6,
+    "request": 0.6875,
+    "corrupt_error": 0.25,
+    "cyclic": 0.25,
+    "deleted": 0.25,
+    "shuffled": 0.251953125,
+    "confusion": [
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.255859375
+  },
+  "7430": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.25,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 0.6666666666666666,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.263671875
+  }
+}
