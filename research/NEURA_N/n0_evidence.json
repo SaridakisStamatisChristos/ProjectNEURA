@@ -1,0 +1,59 @@
+{
+  "run_id": 48195514019,
+  "job_id": 147934131723,
+  "source_commit": "482e66323c9226cca4b63700898f9c088d18f2fd",
+  "generation": {
+    "aliases": 40,
+    "attempts": 20771,
+    "counts": {
+      "composition": 80,
+      "depth4": 80,
+      "depth5": 80,
+      "dev": 70,
+      "shape": 80,
+      "train": 380
+    },
+    "dataset_sha256": "6ffb4501249ab66d9d2f2ae7e99a58da7c54f81cec3d5114e22db258b342e276",
+    "deterministic_regeneration": true,
+    "records": 770,
+    "rejected": {
+      "canonical_duplicate": 81,
+      "holdout_rule": 16578,
+      "semantic_duplicate": 3265,
+      "size": 77
+    }
+  },
+  "verification": {
+    "alias_diagnostics": 40,
+    "dataset_sha256": "6ffb4501249ab66d9d2f2ae7e99a58da7c54f81cec3d5114e22db258b342e276",
+    "invalid_prefix_rejections": 8,
+    "primary_records": 770,
+    "result": "PASS",
+    "role_and_equivalence_witnesses": 7,
+    "scope": "separate prefix stack and lookup table implementation, same runtime; no learning",
+    "semantic_identities": 770,
+    "strata_checked": 22,
+    "truth_table_comparisons": 87480
+  },
+  "artifact": {
+    "id": 16232822243,
+    "name": "neura-n0-evidence",
+    "size_in_bytes": 96573,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16232822243",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16232822243/zip",
+    "expired": false,
+    "created_at": "2026-12-09T00:23:12Z",
+    "expires_at": "2027-03-09T00:23:02Z",
+    "updated_at": "2026-12-09T00:23:12Z",
+    "digest": "sha256:ec1255631437dad971c5611a3ab59f90530a4976793f463d0b902dd9ea02fbde",
+    "workflow_run": {
+      "id": 48195514019,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "482e66323c9226cca4b63700898f9c088d18f2fd"
+    }
+  },
+  "failed_generation": "n0_failed_generation_v1.json",
+  "scope": "Typed finite expression environment, no learning; independent semantic evaluator on same host. Dataset fully deterministically reproducible, raw CI artifact time-limited."
+}

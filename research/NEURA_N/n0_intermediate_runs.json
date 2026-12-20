@@ -1,0 +1,20 @@
+{
+  "scope": "Intermediate engineering runs caused by separate commits of generator, verifier and configuration; neither intermediate dataset was used for learning.",
+  "runs": [
+    {
+      "run_id": 48195502278,
+      "job_id": 147934089249,
+      "source_commit": "0ffbd37a541c5c796064f63364659a44e115543f",
+      "conclusion": "failure",
+      "detail": "New generator with old verifier and config: generated 800 states, old heldout-rule verification rejected changed semantics; dataset digest d9a9ba356047a2b9368b2ebde51ee8367d764120bf89d204ca48475a50205841."
+    },
+    {
+      "run_id": 48195508486,
+      "job_id": 147934112069,
+      "source_commit": "315dcdc50762e27734f9582e9d5688c09dbe5757",
+      "conclusion": "success",
+      "detail": "New generator and verifier with old quotas; 800 states, 40 aliases and 90,720 truth-table comparisons passed; same d9a9... dataset. Not the frozen v2 allocation."
+    }
+  ],
+  "accepted": "482e66323c9226cca4b63700898f9c088d18f2fd, run 48195514019; 770 states; final v2 protocol and digest locked for N1. Reduced quota was chosen before any learning; intermediate success shows reduction was not essential in this specific draw."
+}

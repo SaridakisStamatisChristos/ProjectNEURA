@@ -1,0 +1,126 @@
+{
+  "gate": "O3",
+  "source_commit": "a2a29a91ac3a8212a8585e2ad81cedfba33ef922",
+  "preregistration_commit": "a6fe2468e47ba3214d94100b33feda57c82e7163",
+  "run_id": 48359253330,
+  "artifact_id": 16310528421,
+  "artifact_digest": "sha256:64b3f8ed732af7a1ea3190cfa735b9814074f81b5533cf0cd961c3bad973ae93",
+  "expires_at": "2027-03-09T17:14:55Z",
+  "manifest_entries": 30,
+  "summary_sha256": "628bad6afbc13205534c0a72aac1adc20f45212cffac6ea2ebfc6bd958bcaeec",
+  "verification_sha256": "95cacf381af1a588e710f40ea5a19a85366cfced6fc41589f5271851e25ec084",
+  "manifest_sha256": "0e6a8a52148af1b7361cccae8b5141d5bc1738aaebe553e4d05ea18ebbdf8ba0",
+  "scientific_outcome": "SUPPORTED_BOUNDED",
+  "seeds": {
+    "pilot": 5,
+    "confirmation": 20
+  },
+  "fit_counts": {
+    "baseline": 25,
+    "limited": 75,
+    "continual": 75,
+    "poison_repeat": 175
+  },
+  "verification": {
+    "ci": "PASS",
+    "archive_and_manifest": "PASS",
+    "git_blob_source_match": "PASS",
+    "independent_scalar_checks": 492312,
+    "max_abs_error": 7.442657601330893e-14,
+    "unique_latent_action_identities": 22400,
+    "local_full_reexecution_exact_arrays": 2450,
+    "nonexact_arrays": 0,
+    "poison_fit_checks": 175
+  },
+  "confirmation_contrasts": [
+    {
+      "name": "new_relation_improvement",
+      "mean": 0.05149307651344208,
+      "median": 0.049976966366801795,
+      "ci": [
+        0.049034607075014294,
+        0.05409714408856339
+      ],
+      "positive": 20,
+      "holm": 0.0000019073486328125
+    },
+    {
+      "name": "old_retention",
+      "mean": 0.0009374596360684368,
+      "median": 0.0009333064856931503,
+      "ci": [
+        0.0009303719197989569,
+        0.0009446700107281278
+      ],
+      "positive": 20,
+      "holm": 0.0000019073486328125
+    }
+  ],
+  "median_mse": {
+    "columns": [
+      "frozen",
+      "limited",
+      "continual",
+      "oracle"
+    ],
+    "new_test": {
+      "8": [
+        0.05578716724996103,
+        0.06409828248321822,
+        0.007412485975535446,
+        0
+      ],
+      "32": [
+        0.05578716724996103,
+        0.06693763693289813,
+        0.00039029082884814805,
+        0
+      ],
+      "128": [
+        0.05578716724996103,
+        0.059632454349417115,
+        0.00023420097189728813,
+        0
+      ]
+    },
+    "old_test": {
+      "8": [
+        0.00014281387038189946,
+        0.007216490716537136,
+        0.001872423305002912,
+        0
+      ],
+      "32": [
+        0.00014281387038189946,
+        0.0035005801880371792,
+        0.00023406315621737466,
+        0
+      ],
+      "128": [
+        0.00014281387038189946,
+        0.0011653144223210089,
+        0.00020028733471519732,
+        0
+      ]
+    },
+    "new_shift": {
+      "128": [
+        0.21264394391028293,
+        0.21456046832592596,
+        0.0002555803101201447,
+        0
+      ]
+    },
+    "value_shift": {
+      "128": [
+        0.00044106421015222637,
+        0.006771111798227482,
+        0.0003086237324245655,
+        0
+      ]
+    }
+  },
+  "limitations": [
+    "Controlled two-object extension, not neural O1/O2 weights. Known calibration protocol and action-feature product impose strong physical inductive bias. Linear ridge, no communication, no autonomous semantic or ontology claim. Oracle uses exact observer truth. Retention margin .001 is absolute: old median error increases from .000143 to .000200 (about 40%). No external provider independence. CI artifact expires March 2027."
+  ]
+}

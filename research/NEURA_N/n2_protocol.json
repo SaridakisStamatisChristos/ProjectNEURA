@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "gate": "N2",
+  "governing_specification": "Project NEURA Master Research Continuation Specification v2.0 §6 N2 and §4",
+  "predecessor": "df53f050e6235652107b104eff198a3cab911a2a",
+  "dataset_sha256": "6ffb4501249ab66d9d2f2ae7e99a58da7c54f81cec3d5114e22db258b342e276",
+  "pilot_seeds": [
+    6501,
+    6502,
+    6503,
+    6504,
+    6505
+  ],
+  "confirm_seeds": [
+    6601,
+    6602,
+    6603,
+    6604,
+    6605,
+    6606,
+    6607,
+    6608,
+    6609,
+    6610,
+    6611,
+    6612,
+    6613,
+    6614,
+    6615,
+    6616,
+    6617,
+    6618,
+    6619,
+    6620
+  ],
+  "reserved_replication_seeds": [
+    6701,
+    6702,
+    6703,
+    6704,
+    6705,
+    6706,
+    6707,
+    6708,
+    6709,
+    6710
+  ],
+  "arms": [
+    "recurrent",
+    "attention",
+    "tree",
+    "holistic",
+    "random",
+    "no_channel"
+  ],
+  "model": {
+    "hidden": 64,
+    "embedding": 32,
+    "wire_symbols": 8,
+    "alphabet": 8,
+    "wire_bits": 24,
+    "decoder": "shared architecture GRU autoregressive prefix receiver; greedy evaluation",
+    "architecture_bias": "recurrent GRU over prefix; attention self-attention over prefix with learned positions; tree recursive shared composition of ordered children with explicit task AST bias; holistic dictionary assigns independent random code to each training identity, unknowns map to fixed reserved code; random independent uniform; no channel zero bits",
+    "training_mode": "model-assisted joint straight-through hard categorical bottleneck, receiver supervised prefix CE; not strict reward-only",
+    "sender_output": "8 categorical positions, unconstrained alphabet, no message grammar prescribed"
+  },
+  "training": {
+    "steps": 480,
+    "batch": 32,
+    "lr": 0.003,
+    "gradient_clip": 2,
+    "temperature": 1,
+    "threads": 1,
+    "optimizer": "Adam",
+    "selection": "last step fixed",
+    "sampling": "paired train-only indices, separate RNG for channel; no dev/test tuning",
+    "wire": "exactly 24 bits for all arms except no_channel=0; no out-of-band length/metadata"
+  },
+  "primary": {
+    "metric": "equal-weight composition and shape exact denotation accuracy",
+    "contrasts": [
+      [
+        "tree",
+        "recurrent"
+      ],
+      [
+        "tree",
+        "attention"
+      ],
+      [
+        "tree",
+        "holistic"
+      ]
+    ],
+    "threshold_pp": 5,
+    "interval": "paired bootstrap 10000 samples",
+    "test": "two-sided exact sign flip and Holm across three contrasts",
+    "decision": "delta>=5pp, CI lower>0, Holm p<.05; also require above random and no-channel for positive compositional claim"
+  },
+  "secondary": [
+    "canonical exact",
+    "valid typed parse",
+    "semantic agreement",
+    "per split including depth, train and dev",
+    "wire entropy",
+    "position ablation and message substitution at frozen evaluation",
+    "parameter count and wall time"
+  ],
+  "verification": [
+    "N0 immutable digest and disjointness via existing verifier",
+    "all declared seed-arm cases and fixed budgets",
+    "frozen prediction replay with saved weights; independent prefix semantics from verify_n0",
+    "substitution donor from same split with different denotation, compare donor semantic and recipient accuracy; replace each position with a different symbol; intervention audit",
+    "save raw message, predicted prefix, targets only observer side, metrics, weights, configs, environment, hashes"
+  ],
+  "limits": [
+    "model-assisted not isolated reward-only; explicit tree bias is supplied in observation encoder, not message grammar",
+    "equal steps and wire cap, unequal parameter/FLOP counts disclosed",
+    "pilot descriptive; confirmation remains partial if 20 seeds unavailable",
+    "holistic unknown-code control has no compositional mapping by design; stronger no-channel and learned comparators retained"
+  ],
+  "phase_policy": "Pilot first; no scientific tuning after pilot; only implementation repairs with failure preservation and separate confirmation execution."
+}

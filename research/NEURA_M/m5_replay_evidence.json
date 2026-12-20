@@ -1,0 +1,65 @@
+{
+  "run_id": 48177212017,
+  "job_id": 147870311690,
+  "source_commit": "512a4afea78e98b4538bc5762c4692de892f0908",
+  "result": "PASS",
+  "source_runs": [
+    48170308992,
+    48174505232,
+    48176015802
+  ],
+  "checks": [
+    {
+      "result": "PASS",
+      "cases": 110,
+      "metric_comparisons": 23760,
+      "exact_group_checks": 13200,
+      "training_events_replayed": 327680,
+      "empty_posterior_records": 684,
+      "scope": "independent reference code, same runner; no attested independent provider or formal proof checker"
+    },
+    {
+      "result": "PASS",
+      "canonical_records": 1434,
+      "cases": 320,
+      "training_feature_events_audited": 7372800,
+      "frozen_eval_replays": 458880,
+      "metric_groups_checked": 5600,
+      "finite_difference_checks": 4800,
+      "max_gradient_error": 1.159645957819061e-11,
+      "scope": "independent semantic/feature/split/metric/frozen model reference; first-step numerical gradients; not full independent optimizer trajectory or external replication"
+    },
+    {
+      "result": "PASS",
+      "cases": 600,
+      "engineered_control_cases": 600,
+      "training_events_audited": 4608000,
+      "frozen_eval_replays": 13125120,
+      "finite_difference_checks": 7200,
+      "max_gradient_error": 3.741733832496319e-11,
+      "analytic_vs_exact_control_checks": 1040,
+      "common_mask_plans": 300,
+      "scope": "independent reference code; same runner; local gradient and frozen replay, not independent full optimizer trajectory"
+    }
+  ],
+  "artifact": {
+    "id": 16226535957,
+    "name": "neura-m5-replay-evidence",
+    "size_in_bytes": 9656,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16226535957",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16226535957/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:32:24Z",
+    "expires_at": "2027-03-08T22:31:07Z",
+    "updated_at": "2026-12-08T22:32:24Z",
+    "digest": "sha256:172ac8a71d6fa8dc10f5dcb33acbfb4d6606246e60c20aab6e4c072644f84747",
+    "workflow_run": {
+      "id": 48177212017,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "512a4afea78e98b4538bc5762c4692de892f0908"
+    }
+  },
+  "scope": "Fresh GitHub-hosted runner; all original artifact SHA256SUMS pass; independent reference verification rerun, not independent full optimizer training or external provider."
+}

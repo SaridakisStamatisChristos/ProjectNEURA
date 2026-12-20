@@ -1,0 +1,1352 @@
+{
+  "summary": {
+    "gate": "M1",
+    "phase": "confirmatory",
+    "cases": 110,
+    "seeds": [
+      5201,
+      5202,
+      5203,
+      5204,
+      5205,
+      5206,
+      5207,
+      5208,
+      5209,
+      5210,
+      5211,
+      5212,
+      5213,
+      5214,
+      5215,
+      5216,
+      5217,
+      5218,
+      5219,
+      5220
+    ],
+    "duration_seconds": 3.802075924999997,
+    "commit": "eeb39e34269c24069cb0d086a14a775ea4656d5d",
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "cpu": "",
+    "source_sha256": "f6d19af12850fef8bf04b764bae3b6e613e7ff3095ca0ac36271b23fd342684f",
+    "pilot_mechanisms_sha256": "6d1d77554cff4bef758e756741fd59adcbf3ab63a24fd25ea9e6a848b9b2fe90",
+    "config_sha256": "4485190c122631fd3f125b9aec659eadc1fc7df793c9c8349c2a5f3145656259",
+    "archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
+    "cases_sha256": "eef530d26f7cf64e09a5ccf1728595fb759ca9c0585fc89266554f092e2323ae",
+    "summary": {
+      "historical_selected_perfect": {
+        "1": {
+          "random": {
+            "exact_message": 0.04375,
+            "exact_task": 0.04375,
+            "attribute_task": 0.3145833333333333
+          },
+          "diversity": {
+            "exact_message": 0.0375,
+            "exact_task": 0.0375,
+            "attribute_task": 0.32291666666666663
+          },
+          "information_gain": {
+            "exact_message": 0.0375,
+            "exact_task": 0.0375,
+            "attribute_task": 0.32291666666666663
+          }
+        },
+        "2": {
+          "random": {
+            "exact_message": 0.14375,
+            "exact_task": 0.14375,
+            "attribute_task": 0.4427083333333333
+          },
+          "diversity": {
+            "exact_message": 0.1375,
+            "exact_task": 0.1375,
+            "attribute_task": 0.39583333333333337
+          },
+          "information_gain": {
+            "exact_message": 0.175,
+            "exact_task": 0.175,
+            "attribute_task": 0.4864583333333333
+          }
+        },
+        "4": {
+          "random": {
+            "exact_message": 0.659375,
+            "exact_task": 0.659375,
+            "attribute_task": 0.840625
+          },
+          "diversity": {
+            "exact_message": 0.515625,
+            "exact_task": 0.515625,
+            "attribute_task": 0.646875
+          },
+          "information_gain": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          }
+        },
+        "8": {
+          "random": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "diversity": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "information_gain": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          }
+        },
+        "16": {
+          "random": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "diversity": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "information_gain": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          }
+        },
+        "24": {
+          "random": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "diversity": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "information_gain": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          }
+        }
+      },
+      "historical_unselected": {
+        "1": {
+          "random": {
+            "exact_message": 0.00625,
+            "exact_task": 0,
+            "attribute_task": 0.2791666666666667
+          },
+          "diversity": {
+            "exact_message": 0.0125,
+            "exact_task": 0.0125,
+            "attribute_task": 0.30416666666666664
+          },
+          "information_gain": {
+            "exact_message": 0.0125,
+            "exact_task": 0.0125,
+            "attribute_task": 0.30416666666666664
+          }
+        },
+        "2": {
+          "random": {
+            "exact_message": 0.0125,
+            "exact_task": 0.00625,
+            "attribute_task": 0.31666666666666665
+          },
+          "diversity": {
+            "exact_message": 0.03125,
+            "exact_task": 0.01875,
+            "attribute_task": 0.3208333333333333
+          },
+          "information_gain": {
+            "exact_message": 0.03125,
+            "exact_task": 0.01875,
+            "attribute_task": 0.3208333333333333
+          }
+        },
+        "4": {
+          "random": {
+            "exact_message": 0.075,
+            "exact_task": 0.06875,
+            "attribute_task": 0.4125
+          },
+          "diversity": {
+            "exact_message": 0.0875,
+            "exact_task": 0.0875,
+            "attribute_task": 0.38125
+          },
+          "information_gain": {
+            "exact_message": 0.05625,
+            "exact_task": 0.05625,
+            "attribute_task": 0.3416666666666667
+          }
+        },
+        "8": {
+          "random": {
+            "exact_message": 0.075,
+            "exact_task": 0.05,
+            "attribute_task": 0.4604166666666667
+          },
+          "diversity": {
+            "exact_message": 0.1125,
+            "exact_task": 0.0875,
+            "attribute_task": 0.5020833333333333
+          },
+          "information_gain": {
+            "exact_message": 0.18125,
+            "exact_task": 0.15625,
+            "attribute_task": 0.5333333333333333
+          }
+        },
+        "16": {
+          "random": {
+            "exact_message": 0.13125,
+            "exact_task": 0.1125,
+            "attribute_task": 0.5583333333333333
+          },
+          "diversity": {
+            "exact_message": 0.13125,
+            "exact_task": 0.0875,
+            "attribute_task": 0.5395833333333333
+          },
+          "information_gain": {
+            "exact_message": 0.2,
+            "exact_task": 0.15625,
+            "attribute_task": 0.5625
+          }
+        },
+        "24": {
+          "random": {
+            "exact_message": 0.13125,
+            "exact_task": 0.1125,
+            "attribute_task": 0.5708333333333334
+          },
+          "diversity": {
+            "exact_message": 0.11875,
+            "exact_task": 0.0875,
+            "attribute_task": 0.55625
+          },
+          "information_gain": {
+            "exact_message": 0.11875,
+            "exact_task": 0.0875,
+            "attribute_task": 0.55625
+          }
+        }
+      },
+      "fresh_reward_only": {
+        "1": {
+          "random": {
+            "exact_message": 0.009375,
+            "exact_task": 0.003125,
+            "attribute_task": 0.24583333333333335
+          },
+          "diversity": {
+            "exact_message": 0.015625,
+            "exact_task": 0.0125,
+            "attribute_task": 0.23541666666666666
+          },
+          "information_gain": {
+            "exact_message": 0.015625,
+            "exact_task": 0.0125,
+            "attribute_task": 0.23541666666666666
+          }
+        },
+        "2": {
+          "random": {
+            "exact_message": 0.015625,
+            "exact_task": 0.003125,
+            "attribute_task": 0.24375
+          },
+          "diversity": {
+            "exact_message": 0.0125,
+            "exact_task": 0.003125,
+            "attribute_task": 0.22291666666666665
+          },
+          "information_gain": {
+            "exact_message": 0.0125,
+            "exact_task": 0.003125,
+            "attribute_task": 0.22291666666666665
+          }
+        },
+        "4": {
+          "random": {
+            "exact_message": 0.015625,
+            "exact_task": 0.003125,
+            "attribute_task": 0.25
+          },
+          "diversity": {
+            "exact_message": 0.021875,
+            "exact_task": 0.009375,
+            "attribute_task": 0.24270833333333336
+          },
+          "information_gain": {
+            "exact_message": 0.0125,
+            "exact_task": 0.0125,
+            "attribute_task": 0.24479166666666666
+          }
+        },
+        "8": {
+          "random": {
+            "exact_message": 0.0125,
+            "exact_task": 0.009375,
+            "attribute_task": 0.26458333333333334
+          },
+          "diversity": {
+            "exact_message": 0.009375,
+            "exact_task": 0.009375,
+            "attribute_task": 0.240625
+          },
+          "information_gain": {
+            "exact_message": 0.009375,
+            "exact_task": 0.009375,
+            "attribute_task": 0.234375
+          }
+        },
+        "16": {
+          "random": {
+            "exact_message": 0.015625,
+            "exact_task": 0.021875,
+            "attribute_task": 0.253125
+          },
+          "diversity": {
+            "exact_message": 0.0125,
+            "exact_task": 0.009375,
+            "attribute_task": 0.240625
+          },
+          "information_gain": {
+            "exact_message": 0.0125,
+            "exact_task": 0.009375,
+            "attribute_task": 0.2375
+          }
+        },
+        "24": {
+          "random": {
+            "exact_message": 0.009375,
+            "exact_task": 0.021875,
+            "attribute_task": 0.25833333333333336
+          },
+          "diversity": {
+            "exact_message": 0.00625,
+            "exact_task": 0.01875,
+            "attribute_task": 0.23854166666666665
+          },
+          "information_gain": {
+            "exact_message": 0.00625,
+            "exact_task": 0.01875,
+            "attribute_task": 0.2375
+          }
+        }
+      },
+      "synthetic_nonbijective": {
+        "1": {
+          "random": {
+            "exact_message": 0.034375,
+            "exact_task": 0.0125,
+            "attribute_task": 0.32291666666666663
+          },
+          "diversity": {
+            "exact_message": 0.025,
+            "exact_task": 0.00625,
+            "attribute_task": 0.28645833333333337
+          },
+          "information_gain": {
+            "exact_message": 0.025,
+            "exact_task": 0.00625,
+            "attribute_task": 0.28645833333333337
+          }
+        },
+        "2": {
+          "random": {
+            "exact_message": 0.065625,
+            "exact_task": 0.03125,
+            "attribute_task": 0.3625
+          },
+          "diversity": {
+            "exact_message": 0.05,
+            "exact_task": 0.025,
+            "attribute_task": 0.33541666666666664
+          },
+          "information_gain": {
+            "exact_message": 0.05,
+            "exact_task": 0.025,
+            "attribute_task": 0.33541666666666664
+          }
+        },
+        "4": {
+          "random": {
+            "exact_message": 0.15625,
+            "exact_task": 0.08125,
+            "attribute_task": 0.4447916666666667
+          },
+          "diversity": {
+            "exact_message": 0.2875,
+            "exact_task": 0.14375,
+            "attribute_task": 0.5416666666666667
+          },
+          "information_gain": {
+            "exact_message": 0.25625,
+            "exact_task": 0.128125,
+            "attribute_task": 0.490625
+          }
+        },
+        "8": {
+          "random": {
+            "exact_message": 0.190625,
+            "exact_task": 0.09375,
+            "attribute_task": 0.5072916666666667
+          },
+          "diversity": {
+            "exact_message": 0.33125,
+            "exact_task": 0.15,
+            "attribute_task": 0.5854166666666667
+          },
+          "information_gain": {
+            "exact_message": 0.278125,
+            "exact_task": 0.13125,
+            "attribute_task": 0.5489583333333333
+          }
+        },
+        "16": {
+          "random": {
+            "exact_message": 0.178125,
+            "exact_task": 0.09375,
+            "attribute_task": 0.5197916666666667
+          },
+          "diversity": {
+            "exact_message": 0.20625,
+            "exact_task": 0.1,
+            "attribute_task": 0.5572916666666667
+          },
+          "information_gain": {
+            "exact_message": 0.15625,
+            "exact_task": 0.08125,
+            "attribute_task": 0.534375
+          }
+        },
+        "24": {
+          "random": {
+            "exact_message": 0.15625,
+            "exact_task": 0.084375,
+            "attribute_task": 0.5302083333333333
+          },
+          "diversity": {
+            "exact_message": 0.153125,
+            "exact_task": 0.078125,
+            "attribute_task": 0.5541666666666667
+          },
+          "information_gain": {
+            "exact_message": 0.15625,
+            "exact_task": 0.078125,
+            "attribute_task": 0.553125
+          }
+        }
+      },
+      "synthetic_nonpositional": {
+        "1": {
+          "random": {
+            "exact_message": 0.0125,
+            "exact_task": 0.0125,
+            "attribute_task": 0.24583333333333335
+          },
+          "diversity": {
+            "exact_message": 0.003125,
+            "exact_task": 0.003125,
+            "attribute_task": 0.24479166666666666
+          },
+          "information_gain": {
+            "exact_message": 0.003125,
+            "exact_task": 0.003125,
+            "attribute_task": 0.24479166666666666
+          }
+        },
+        "2": {
+          "random": {
+            "exact_message": 0.003125,
+            "exact_task": 0.003125,
+            "attribute_task": 0.25833333333333336
+          },
+          "diversity": {
+            "exact_message": 0.003125,
+            "exact_task": 0.003125,
+            "attribute_task": 0.23541666666666666
+          },
+          "information_gain": {
+            "exact_message": 0.003125,
+            "exact_task": 0.003125,
+            "attribute_task": 0.23541666666666666
+          }
+        },
+        "4": {
+          "random": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.259375
+          },
+          "diversity": {
+            "exact_message": 0.009375,
+            "exact_task": 0.009375,
+            "attribute_task": 0.23854166666666665
+          },
+          "information_gain": {
+            "exact_message": 0.009375,
+            "exact_task": 0.009375,
+            "attribute_task": 0.22604166666666664
+          }
+        },
+        "8": {
+          "random": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.2520833333333333
+          },
+          "diversity": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.23020833333333335
+          },
+          "information_gain": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.225
+          }
+        },
+        "16": {
+          "random": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.24375
+          },
+          "diversity": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.24270833333333336
+          },
+          "information_gain": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.24479166666666666
+          }
+        },
+        "24": {
+          "random": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.23333333333333334
+          },
+          "diversity": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.221875
+          },
+          "information_gain": {
+            "exact_message": 0,
+            "exact_task": 0,
+            "attribute_task": 0.22083333333333335
+          }
+        }
+      },
+      "synthetic_perfect_control": {
+        "1": {
+          "random": {
+            "exact_message": 0.034375,
+            "exact_task": 0.034375,
+            "attribute_task": 0.32083333333333336
+          },
+          "diversity": {
+            "exact_message": 0.046875,
+            "exact_task": 0.046875,
+            "attribute_task": 0.31354166666666666
+          },
+          "information_gain": {
+            "exact_message": 0.046875,
+            "exact_task": 0.046875,
+            "attribute_task": 0.31354166666666666
+          }
+        },
+        "2": {
+          "random": {
+            "exact_message": 0.134375,
+            "exact_task": 0.134375,
+            "attribute_task": 0.4416666666666667
+          },
+          "diversity": {
+            "exact_message": 0.121875,
+            "exact_task": 0.121875,
+            "attribute_task": 0.38020833333333337
+          },
+          "information_gain": {
+            "exact_message": 0.1625,
+            "exact_task": 0.1625,
+            "attribute_task": 0.4802083333333333
+          }
+        },
+        "4": {
+          "random": {
+            "exact_message": 0.6625,
+            "exact_task": 0.6625,
+            "attribute_task": 0.8520833333333334
+          },
+          "diversity": {
+            "exact_message": 0.515625,
+            "exact_task": 0.515625,
+            "attribute_task": 0.6458333333333333
+          },
+          "information_gain": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          }
+        },
+        "8": {
+          "random": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "diversity": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "information_gain": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          }
+        },
+        "16": {
+          "random": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "diversity": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "information_gain": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          }
+        },
+        "24": {
+          "random": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "diversity": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          },
+          "information_gain": {
+            "exact_message": 1,
+            "exact_task": 1,
+            "attribute_task": 1
+          }
+        }
+      }
+    },
+    "limitations": [
+      "Historical pairs descriptive, correlated or limited population",
+      "Fresh trained pairs not process isolated, alignment holdout only",
+      "Engineered perfect family is model-correctness control, not emergence",
+      "Paired grounding; positional hypothesis may fail"
+    ]
+  },
+  "verification": {
+    "result": "PASS",
+    "cases": 110,
+    "metric_comparisons": 23760,
+    "exact_group_checks": 13200,
+    "training_events_replayed": 327680,
+    "empty_posterior_records": 684,
+    "scope": "independent reference code, same runner; no attested independent provider or formal proof checker"
+  },
+  "inference": {
+    "historical_selected_perfect": {
+      "n": 20,
+      "seeds": [
+        5201,
+        5202,
+        5203,
+        5204,
+        5205,
+        5206,
+        5207,
+        5208,
+        5209,
+        5210,
+        5211,
+        5212,
+        5213,
+        5214,
+        5215,
+        5216,
+        5217,
+        5218,
+        5219,
+        5220
+      ],
+      "paired_success_count_deltas": [
+        0,
+        12,
+        9,
+        6,
+        6,
+        6,
+        2,
+        5,
+        4,
+        7,
+        0,
+        9,
+        7,
+        1,
+        9,
+        5,
+        8,
+        0,
+        5,
+        8
+      ],
+      "paired_message_count_deltas": [
+        0,
+        12,
+        9,
+        6,
+        6,
+        6,
+        2,
+        5,
+        4,
+        7,
+        0,
+        9,
+        7,
+        1,
+        9,
+        5,
+        8,
+        0,
+        5,
+        8
+      ],
+      "delta": 0.340625,
+      "message_delta": 0.340625,
+      "inference": "descriptive historical pairs; no independent confirmation claim"
+    },
+    "historical_unselected": {
+      "n": 10,
+      "seeds": [
+        5201,
+        5202,
+        5203,
+        5204,
+        5205,
+        5206,
+        5207,
+        5208,
+        5209,
+        5210
+      ],
+      "paired_success_count_deltas": [
+        1,
+        -3,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        -4
+      ],
+      "paired_message_count_deltas": [
+        1,
+        -1,
+        0,
+        0,
+        3,
+        -1,
+        0,
+        0,
+        -1,
+        -4
+      ],
+      "delta": -0.0125,
+      "message_delta": -0.01875,
+      "inference": "descriptive historical pairs; no independent confirmation claim"
+    },
+    "fresh_reward_only": {
+      "n": 20,
+      "seeds": [
+        5201,
+        5202,
+        5203,
+        5204,
+        5205,
+        5206,
+        5207,
+        5208,
+        5209,
+        5210,
+        5211,
+        5212,
+        5213,
+        5214,
+        5215,
+        5216,
+        5217,
+        5218,
+        5219,
+        5220
+      ],
+      "paired_success_count_deltas": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "paired_message_count_deltas": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "delta": 0.009375,
+      "message_delta": -0.003125,
+      "bootstrap95": [
+        -0.003125,
+        0.021875
+      ],
+      "p_exact_sign_flip": 0.375,
+      "inference": "independent pair seeds; paired sign-exchangeability null assumption",
+      "p_holm": 0.5,
+      "scientific_outcome": "NOT_SUPPORTED"
+    },
+    "synthetic_nonbijective": {
+      "n": 20,
+      "seeds": [
+        5201,
+        5202,
+        5203,
+        5204,
+        5205,
+        5206,
+        5207,
+        5208,
+        5209,
+        5210,
+        5211,
+        5212,
+        5213,
+        5214,
+        5215,
+        5216,
+        5217,
+        5218,
+        5219,
+        5220
+      ],
+      "paired_success_count_deltas": [
+        -1,
+        1,
+        1,
+        1,
+        4,
+        2,
+        0,
+        1,
+        2,
+        -3,
+        -1,
+        1,
+        -1,
+        0,
+        1,
+        2,
+        2,
+        4,
+        -1,
+        0
+      ],
+      "paired_message_count_deltas": [
+        1,
+        3,
+        1,
+        3,
+        6,
+        2,
+        -1,
+        4,
+        2,
+        -3,
+        3,
+        0,
+        -2,
+        0,
+        -1,
+        2,
+        6,
+        6,
+        0,
+        0
+      ],
+      "delta": 0.046875,
+      "message_delta": 0.1,
+      "bootstrap95": [
+        0.003125,
+        0.09375
+      ],
+      "p_exact_sign_flip": 0.086639404296875,
+      "inference": "independent pair seeds; paired sign-exchangeability null assumption",
+      "p_holm": 0.259918212890625,
+      "scientific_outcome": "NOT_SUPPORTED"
+    },
+    "synthetic_nonpositional": {
+      "n": 20,
+      "seeds": [
+        5201,
+        5202,
+        5203,
+        5204,
+        5205,
+        5206,
+        5207,
+        5208,
+        5209,
+        5210,
+        5211,
+        5212,
+        5213,
+        5214,
+        5215,
+        5216,
+        5217,
+        5218,
+        5219,
+        5220
+      ],
+      "paired_success_count_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paired_message_count_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta": 0.009375,
+      "message_delta": 0.009375,
+      "bootstrap95": [
+        0,
+        0.01875
+      ],
+      "p_exact_sign_flip": 0.25,
+      "inference": "independent pair seeds; paired sign-exchangeability null assumption",
+      "p_holm": 0.5,
+      "scientific_outcome": "NOT_SUPPORTED"
+    },
+    "synthetic_perfect_control": {
+      "n": 20,
+      "seeds": [
+        5201,
+        5202,
+        5203,
+        5204,
+        5205,
+        5206,
+        5207,
+        5208,
+        5209,
+        5210,
+        5211,
+        5212,
+        5213,
+        5214,
+        5215,
+        5216,
+        5217,
+        5218,
+        5219,
+        5220
+      ],
+      "paired_success_count_deltas": [
+        0,
+        10,
+        10,
+        6,
+        8,
+        6,
+        2,
+        5,
+        4,
+        8,
+        0,
+        7,
+        11,
+        1,
+        9,
+        4,
+        8,
+        0,
+        4,
+        5
+      ],
+      "paired_message_count_deltas": [
+        0,
+        10,
+        10,
+        6,
+        8,
+        6,
+        2,
+        5,
+        4,
+        8,
+        0,
+        7,
+        11,
+        1,
+        9,
+        4,
+        8,
+        0,
+        4,
+        5
+      ],
+      "delta": 0.3375,
+      "message_delta": 0.3375,
+      "bootstrap95": [
+        0.240625,
+        0.43125
+      ],
+      "p_exact_sign_flip": 0.0000152587890625,
+      "inference": "independent pair seeds; paired sign-exchangeability null assumption",
+      "p_holm": 0.00006103515625,
+      "scientific_outcome": "SUPPORTED_BOUNDED"
+    }
+  },
+  "certificate": {
+    "result": "PASS",
+    "claim": "Every pool of >=49 distinct source messages allows uniform-posterior greedy entropy selection to identify the restricted translation in <=4 paired observations, regardless of ties. 48 is insufficient for this universal guarantee.",
+    "group_size": 82944,
+    "pair_histogram": {
+      "48": 54,
+      "144": 9
+    },
+    "representative_tables": [
+      {
+        "normalized_pair": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "best_third_stabilizer": 4,
+        "best_third_count": 36,
+        "identifying_fourth_histogram": {
+          "16": 24,
+          "24": 12
+        }
+      },
+      {
+        "normalized_pair": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "best_third_stabilizer": 4,
+        "best_third_count": 36,
+        "identifying_fourth_histogram": {
+          "16": 12,
+          "24": 24
+        }
+      }
+    ],
+    "formula_vs_direct_checks": 4579,
+    "pool48_counterexample": {
+      "excluded": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "greedy_anchors": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "stabilizer_sizes": [
+        1296,
+        48,
+        4,
+        2
+      ],
+      "two_consistent_group_elements": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            [
+              0,
+              1,
+              3,
+              2
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ]
+        ]
+      ]
+    },
+    "scope": "restricted positional bijections; exact uniform posterior; paired observations; not arbitrary languages",
+    "proof_status": "finite certificate executed; no formal proof assistant; novelty unchecked"
+  },
+  "artifact": {
+    "id": 16220598094,
+    "name": "neura-m1-confirm-evidence",
+    "expires_at": "2027-03-08T21:53:46Z",
+    "digest": "sha256:432a4da1dba284e57a1ba4b781d447610ee4e2c0fa6a301afc3f3382e0506ed6",
+    "url": "https://github.com/SaridakisStamatisChristos/ProjectNEURA/actions/runs/48170308992/artifacts/16220598094",
+    "retention": "90 days; final durable raw package not yet released"
+  },
+  "run_id": 48170308992,
+  "job_id": 147846187701,
+  "curated_cases": [
+    "research/NEURA_M/m1_confirm_cases_historical_selected_perfect.json",
+    "research/NEURA_M/m1_confirm_cases_historical_unselected.json",
+    "research/NEURA_M/m1_confirm_cases_fresh_reward_only.json",
+    "research/NEURA_M/m1_confirm_cases_synthetic_nonbijective.json",
+    "research/NEURA_M/m1_confirm_cases_synthetic_nonpositional.json",
+    "research/NEURA_M/m1_confirm_cases_synthetic_perfect_control.json"
+  ]
+}

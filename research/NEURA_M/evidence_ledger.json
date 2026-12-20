@@ -1,0 +1,1735 @@
+{
+  "schema": 1,
+  "gates": [
+    {
+      "gate_id": "M0",
+      "predecessor_gate": null,
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_M/protocol.json",
+      "source_commit": "000fbf5c229bcca7f82a895b50be5fdda60bb34f",
+      "run_ids": [
+        48168192842
+      ],
+      "evidence": [
+        "research/NEURA_M/m0_verification.json",
+        "research/ARCHIVE_INDEX.json",
+        "research/NEURA_M/protocol.json"
+      ],
+      "verification": [
+        "Fresh release fetch; four nested SHA-256 and CRC checks; 869 manifest entries; 200 original curated byte matches; baseline ancestry and historical diff; compileall; job 147838693706 success."
+      ],
+      "failures": [
+        "Local git ls-remote: DNS resolution failed"
+      ],
+      "limitations": [
+        "Historical raw bytes verified on authorized GitHub runner, not mounted locally. External identity-safe scientific replication not established.",
+        "Gate-specific M1 split manifests must be frozen before M1 tests."
+      ],
+      "next_action": "M1: preregister and execute active-anchor experiment."
+    },
+    {
+      "gate_id": "M1",
+      "predecessor_gate": "M0",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Active paired grounding improves exact downstream reward at four anchors in the correctly specified finite positional family; generalization across arbitrary learned and engineered families not supported."
+      ],
+      "preregistration_ref": "research/NEURA_M/m1_pilot_config.json; research/NEURA_M/m1_confirm_config.json",
+      "source_commit": "eeb39e34269c24069cb0d086a14a775ea4656d5d",
+      "run_ids": [
+        48169445358,
+        48170308992
+      ],
+      "evidence": [
+        "research/NEURA_M/m1_pilot_evidence.json",
+        "research/NEURA_M/m1_confirm_evidence.json",
+        "research/NEURA_M/GREEDY_ANCHOR_THEOREM.md",
+        "research/NEURA_M/M1_PRIOR_ART.md"
+      ],
+      "verification": [
+        "25 pilot + 110 confirmation cases; all declared seeds preserved; independent metric replay, group enumeration and training-event replay; 409600 new training events; 4579 finite certificate count comparisons; 48-pool counterexample; Holm corrected primary analysis"
+      ],
+      "failures": [
+        "Nonbijective, nonpositional and fresh reward-only primary improvements not supported; model misspecification and empty posterior retained."
+      ],
+      "limitations": [
+        "Historical selected cases share lineages; descriptive only. Historical unselected confirmation has 10 disjoint pairs, not 20; main fresh and engineered arms each use 20 seeds.",
+        "No independent external provider or proof assistant; raw artifacts expire in March 2027 unless packaged separately; code/seed manifests, case data and raw hashes committed.",
+        "Established maximum-orbit greedy base selection is prior art; exact 49-state threshold priority unresolved."
+      ],
+      "next_action": "M2 strict isolated adaptive dialogue; preregister budget and heldout geometries."
+    },
+    {
+      "gate_id": "M2",
+      "predecessor_gate": "M1",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Strict local reward-only adaptive learned questions improve heldout query accuracy over trained one-way baseline at equal 5-bit maximum; >=5pp effect, adjusted paired inference."
+      ],
+      "preregistration_ref": "research/NEURA_M/m2_pilot_config.json; research/NEURA_M/m2_confirm_config.json",
+      "source_commit": "7f8a16d196525ca962a8e1da846cb4fbfd380c2e",
+      "run_ids": [
+        48172156249,
+        48172859324
+      ],
+      "evidence": [
+        "research/NEURA_M/m2_pilot_evidence.json",
+        "research/NEURA_M/m2_pilot_modular_cases.json",
+        "research/NEURA_M/m2_pilot_pair_equality_cases.json",
+        "research/NEURA_M/m2_confirm_evidence.json",
+        "research/NEURA_M/m2_confirm_modular_cases.json",
+        "research/NEURA_M/m2_confirm_pair_equality_cases.json"
+      ],
+      "verification": [
+        "Pilot 80 cases all passed, 1,612,800 sampled exposures, 230,400 exact exposures, 4,377,600 enumerated paths; independent wire replay, 140 peer-private interface rejections, 46,080 frozen eval replays, 100 first-gradient finite differences.",
+        "Confirmation 320 cases passed; 6,451,200 sampled exposures, 921,600 exact exposures, 17,510,400 exact paths; 184,320 frozen evaluation replays, 14,400 metric checks, 560 interface rejections, 400 numerical gradient checks."
+      ],
+      "failures": [
+        "Pilot independently learned questions did not outperform one-way on either geometry.",
+        "Primary modular effect -2.8125 pp, adjusted p=.162323; pair-equality +5 pp, adjusted p=.109627. Neither meets predeclared criterion. Direction-matched secondary +5.833 pp on pair equality, unadjusted descriptive only."
+      ],
+      "limitations": [
+        "No external replication or OS sandbox claim. Raw artifacts expire March 2027 unless packaged separately."
+      ],
+      "next_action": "M3 graph/set predicate pilot; independently audit canonical identities and frozen evaluations."
+    },
+    {
+      "gate_id": "M3",
+      "predecessor_gate": "M2",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Curriculum improves seed-paired exact four-predicate accuracy over uniform training across held-out splits by at least 5 pp, corrected across two domains."
+      ],
+      "preregistration_ref": "research/NEURA_M/m3_pilot_config.json; research/NEURA_M/m3_confirm_config.json",
+      "source_commit": "8289f4a8479a4500d3cac87fa8bb38e812d13921",
+      "run_ids": [
+        48174157939,
+        48174505232
+      ],
+      "evidence": [
+        "research/NEURA_M/m3_pilot_evidence.json",
+        "research/NEURA_M/m3_pilot_graph_cases.json",
+        "research/NEURA_M/m3_pilot_set_cases.json",
+        "research/NEURA_M/m3_confirm_evidence.json",
+        "research/NEURA_M/m3_confirm_graph_invariant_cases.json",
+        "research/NEURA_M/m3_confirm_graph_flattened_cases.json",
+        "research/NEURA_M/m3_confirm_set_invariant_cases.json",
+        "research/NEURA_M/m3_confirm_set_flattened_cases.json"
+      ],
+      "verification": [
+        "80 cases; 1434 canonical independently verified graph/set records; 1,843,200 training feature events, 114,720 frozen replay events, 1400 metric groups, 1200 numerical gradient checks.",
+        "Confirmation 320 cases; 7,372,800 train feature events; 458,880 frozen evaluation replays; 5,600 metric groups; 4,800 finite difference checks. Identical dataset digest across phases."
+      ],
+      "failures": [
+        "Pilot curriculum generally degraded graph size/relation transfer; confirmatory inference pending.",
+        "Curriculum primary graph -6.737 pp, Holm p=.0000076294; set +.774 pp, Holm p=.347351. No positive primary supported; graph degradation supported within fixed dataset. Invariant set and sparse set positive secondary descriptive only."
+      ],
+      "limitations": [
+        "Fixed graph/set predicate semantics and engineered features; centralized exact expectation; no graph reconstruction or concept invention. Directed relation-family shift, not novel predicate meanings. Same-host reference, fixed data distribution."
+      ],
+      "next_action": "M4 rate-distortion pilot from already committed prospective config."
+    },
+    {
+      "gate_id": "M4",
+      "predecessor_gate": "M3",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Noise-aware training improves heldout attribute reconstruction accuracy versus clean-trained model under same noisy channel, >=5 pp after Holm correction across architectures."
+      ],
+      "preregistration_ref": "research/NEURA_M/m4_pilot_config.json; research/NEURA_M/m4_confirm_config.json",
+      "source_commit": "1450fc47cb742de3a0be934ecdfef93663a409ee",
+      "run_ids": [
+        48175617338,
+        48176015802
+      ],
+      "evidence": [
+        "research/NEURA_M/m4_pilot_evidence.json",
+        "research/NEURA_M/m4_pilot_categorical_cases.json",
+        "research/NEURA_M/m4_pilot_quantized_latent_cases.json",
+        "research/NEURA_M/m4_pilot_controls.json",
+        "research/NEURA_M/m4_confirm_2bit_cases.json",
+        "research/NEURA_M/m4_confirm_4bit_cases.json",
+        "research/NEURA_M/m4_confirm_6bit_cases.json",
+        "research/NEURA_M/m4_confirm_8bit_cases.json",
+        "research/NEURA_M/m4_confirm_12bit_cases.json",
+        "research/NEURA_M/m4_confirm_controls.json",
+        "research/NEURA_M/m4_confirm_evidence.json"
+      ],
+      "verification": [
+        "Pilot 150 learned and 150 engineered controls; 1,152,000 training events, 3,281,280 frozen replay events, 1800 gradient checks, 260 analytic/exact control comparisons.",
+        "600 learned confirmation runs and 600 engineered controls; 4,608,000 training events, 13,125,120 frozen evaluation replays, 7200 gradient checks, 1040 analytic/exact control comparisons; all verification PASS."
+      ],
+      "failures": [
+        "Matching noise-aware training decreased rather than improved heldout mean attribute accuracy: categorical −2.9958 pp (Holm p=0.0000038147), quantized latent −0.9020 pp (Holm p=0.00165367)."
+      ],
+      "limitations": [
+        "Fixed binary rate, model-assisted receiver supervision, unequal parameter/compute counts, 12-bit noisy Monte Carlo masks shared across states, engineered adaptive allocation assumes known channel noise and uniform prior."
+      ],
+      "next_action": "M5 pinned external published benchmark; independent local replay; disclose external independence limits."
+    },
+    {
+      "gate_id": "M5",
+      "predecessor_gate": "M4",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Published Table 4 metrics match pinned upstream implementation and independent reference under predeclared all-symbol convention."
+      ],
+      "preregistration_ref": "research/NEURA_M/m5_protocol.json",
+      "source_commit": "b6c21792882892c93474d68b24ad47f3feed4fe8",
+      "run_ids": [
+        48177212017,
+        48177574819
+      ],
+      "evidence": [
+        "research/NEURA_M/m5_protocol.json",
+        "research/NEURA_M/m5_primary_evidence.json",
+        "research/NEURA_M/m5_replay_evidence.json",
+        "research/NEURA_M/m5_zero_evidence.json"
+      ],
+      "verification": [
+        "Pinned EGG v1.0 commit ed1f587d1ed0ef2c3a1d771ccd63027376dc9b2c acquired, MIT license and upstream unpinned requirements archived; Python 3.11.18/Torch 2.5.1 CPU/NumPy 1.26.4/SciPy 1.12.0/editdistance 0.8.1.",
+        "All 9 upstream vs independent numerical metrics match under all-symbol convention; 8/9 rounded published values match; exploratory zero-exclusion diagnostic matches all three published BOSDIS values, accounting for discrepancy.",
+        "Fresh same-provider runner redownloaded original M1/M3/M4 confirmation artifacts, checked every SHA256SUMS entry and passed all three reference verifiers without training.",
+        "Primary all-symbol hypothesis classified NOT_SUPPORTED; the separately labeled exploratory zero-exclusion explanation is supported. Gate execution VERIFIED does not mean the primary passed."
+      ],
+      "failures": [
+        "Primary preregistered comparison MISMATCH: Lang2 BOSDIS all symbols 0.1006954 vs published 0.13; primary job exit 2 intentionally preserved. Follow-up omission of symbol zero gives 0.13426055; post-hoc convention sensitivity is not a new preregistered confirmation."
+      ],
+      "limitations": [
+        "Qualification is of execution and narrow handcrafted published metric fixture, not learned-agent replication. Primary comparison not supported; bounded zero-exclusion explanation supported as exploratory. No exact paper-era environment or independent full training reproduction.",
+        "External independence attempt limited by lack of independently attested provider/runtime dependency roots. GitHub runner and independent reference implementations are not independent scientific teams. No Aether Synthesis external independence or formal proof-assistant claim.",
+        "Raw CI artifacts expire March 2027 unless independently archived; no release publication authorized."
+      ],
+      "next_action": "N0 typed expression semantics, independent evaluator, canonical disjoint systematic composition/depth holdouts. Preserve M evidence and frozen branch ancestry before further gates."
+    },
+    {
+      "gate_id": "N0",
+      "predecessor_gate": "M5",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [
+        "N0 defines the environment; no learned-language hypothesis tested."
+      ],
+      "preregistration_ref": "research/NEURA_N/n0_protocol.json",
+      "source_commit": "482e66323c9226cca4b63700898f9c088d18f2fd",
+      "run_ids": [
+        48195385163,
+        48195502278,
+        48195508486,
+        48195514019
+      ],
+      "evidence": [
+        "research/NEURA_N/n0_evidence.json",
+        "research/NEURA_N/n0_failed_generation_v1.json",
+        "research/NEURA_N/n0_environment.py",
+        "research/NEURA_N/verify_n0.py",
+        "research/NEURA_N/n0_intermediate_runs.json"
+      ],
+      "verification": [
+        "770 globally distinct canonical and semantic primary states; 40 excluded equivalence diagnostics; 87,480 exact truth-table comparisons; 22 strata; 8 invalid syntax rejections and 7 role/equivalence witnesses; deterministic byte regeneration."
+      ],
+      "failures": [
+        "V1 generation exhausted shallow Boolean composition quota; revised operator holdouts and quotas prospectively before learning. Original failure retained.",
+        "Intermediate generator/old verifier failed; new generator/new verifier with old quotas passed but was never used in N1. Final v2 dataset fixed before any learning."
+      ],
+      "limitations": [
+        "Fixed finite task algebra, deliberately restricted chain-shaped shallow train trees. Semantic deduplication creates a selected, nonuniform dataset. Same-provider independent reference, no external replication. Raw artifact expires unless separately archived."
+      ],
+      "next_action": "N1 autoregressive learned sender/receiver; freeze budgets, pilot and confirmatory seed policy and reward-only/model-assisted controls."
+    },
+    {
+      "gate_id": "N1",
+      "predecessor_gate": "N0",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Variable-length reward-only and model-assisted protocols improve held-out semantic reconstruction compared with same-mode fixed-length controls at equal 24-bit maximum, not necessarily realized rate."
+      ],
+      "preregistration_ref": "research/NEURA_N/n1_protocol.json",
+      "source_commit": "715fd9c2d4b6a12ed368ee360e4f94634de3de77",
+      "run_ids": [
+        48196414842,
+        48196656909
+      ],
+      "evidence": [
+        "research/NEURA_N/n1_autoregressive.py",
+        "research/NEURA_N/verify_n1.py",
+        "research/NEURA_N/n1_pilot_evidence.json",
+        "research/NEURA_N/n1_confirm_evidence.json"
+      ],
+      "verification": [
+        "Pilot 30 actual CPU models, 92,160 training events, 24,300 receiver and 16,200 sender frozen replays, 1,890 metric comparisons; all verification PASS.",
+        "Confirmation 120 cases, 368,640 training events, 97,200 receiver and 64,800 sender frozen replays, 7,560 metric comparisons; all verification PASS; all 20 paired seeds retained."
+      ],
+      "failures": [
+        "Pilot: zero held-out exact semantic accuracy for all six conditions; no valid parse in reward-only greedy evaluation. Exploratory, not final scientific inference.",
+        "Confirmation variable reward vs fixed reward delta 0 pp, Holm p=1; variable assisted vs fixed assisted +0.015625 pp, CI [0,0.046875] pp, Holm p=1. Zero canonical exact on all held-out arms; reward-only semantic exact zero; assisted variable 0.03125% equals random/no-channel control. Rate savings do not imply useful compression."
+      ],
+      "limitations": [
+        "Single-process trusted local reward policy updates, not separately spawned or OS sandboxed. Model-assisted receiver has supervised targets, counted separately.",
+        "Fixed initial 96 updates x32 exposures, poor training-set learning and broad greedy failure. Negative result limited to tested architecture and budget, not general impossibility.",
+        "Same-provider independent NumPy frozen inference/reference semantics and reward arithmetic, not independent full optimizer trajectory. All raw artifacts expire March 2027 unless separately archived."
+      ],
+      "next_action": "N2 systematic composition: use prospectively frozen stronger model-assisted gradient through discrete bottleneck, compare recurrent, attention, explicit tree structure and memorization controls; intervention audit."
+    },
+    {
+      "gate_id": "N2",
+      "predecessor_gate": "N1",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Tree structural inductive bias improves held-out exact denotation relative to recurrent, attention and holistic at matched wire cap."
+      ],
+      "preregistration_ref": "research/NEURA_N/n2_protocol.json",
+      "source_commit": "2e505e702a747f6f1e5f98fc464e2525539a5dfe",
+      "run_ids": [
+        48326593095,
+        48327400833
+      ],
+      "evidence": [
+        "research/NEURA_N/n2_protocol.json",
+        "research/NEURA_N/n2_composition.py",
+        "research/NEURA_N/verify_n2.py",
+        ".github/workflows/neura-n2-pilot.yml",
+        "research/NEURA_N/n2_pilot_evidence.json",
+        "research/NEURA_N/n2_erasure.py",
+        "research/NEURA_N/n2_inference.py",
+        ".github/workflows/neura-n2-confirm.yml",
+        "research/NEURA_N/n2_confirm_evidence.json",
+        "research/NEURA_N/n2_local_audit_summary.json"
+      ],
+      "verification": [
+        "Prospective protocol frozen before N2 learning; no results yet.",
+        "Observed five scoped CI jobs with N0 retrieval/verification successful; training in progress. No N2 gate pass.",
+        "Pilot 30/30 frozen model and independent semantic audits PASS; 460800 training exposures, 24300 frozen replays, 72000 perturbation/substitution replays; five artifact digests observed. Pilot scientific outcome descriptive, weak. All seeds retained.",
+        "Confirmation run ID 48327400833 observed; execution not yet qualified.",
+        "Confirmation 120 cases, 1843200 training events, 97200 frozen replays, 288000 intervention replays, 256000 fixed-position erasures, all CI jobs and exact aggregate PASS.",
+        "Local downloaded ZIP CRC and manifests, independent vector-stack semantic oracle, explicit GRU/attention/bottom-up tree frozen inference: 150 cases, 60750 sender and 121500 receiver replays, zero mismatches; independent exact sign-flip p-values agree."
+      ],
+      "failures": [
+        "No preregistered contrast supported: tree vs recurrent -0.09375 pp Holm p=1; tree vs attention -0.21875 pp Holm p=.1875; tree vs holistic +0.03125 pp Holm p=1. Learned tree primary 0.03125%; all tested arms near zero. No causal productivity claim.",
+        "Independent NumPy arithmetic initially used unsigned 8-bit subtraction/negation, failing N0 reference row check. Cast operands to signed int16 before modular arithmetic; full rerun passed. This was an audit implementation bug, not a production defect."
+      ],
+      "limitations": [
+        "Pilot +1 symbol perturbation is invertible, not information erasure; confirmation adds fixed-zero ablation on frozen weights, without tuning training, thresholds or hypotheses.",
+        "Train accuracy remains low; fixed 480-step model-assisted setting and unequal parameter counts; negative result does not establish impossibility. Raw artifacts expire; local nested archive offered but no release authorized."
+      ],
+      "next_action": "N3: frozen N2 networks, shallow-train provenance, new disjoint deeper expression stress cases with repeat operators, role swaps and scope reversals, no fitting; report depth and size, pair witnesses, matched within-arm context."
+    },
+    {
+      "gate_id": "N3",
+      "predecessor_gate": "N2",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Frozen learned N2 messages show bounded recursive productivity beyond strongest noncompositional controls on new depth 4–5 trees."
+      ],
+      "preregistration_ref": "research/NEURA_N/n3_protocol.json",
+      "source_commit": "6796d8d08da87b70b6fa993994cf49cb06a2a29b",
+      "run_ids": [
+        48330499613
+      ],
+      "evidence": [
+        "research/NEURA_N/n3_recursive.py",
+        "research/NEURA_N/verify_n3.py",
+        ".github/workflows/neura-n3.yml",
+        "research/NEURA_N/n3_evidence.json"
+      ],
+      "verification": [
+        "Scoped CI success; frozen input generation deterministic and disjoint from all N0 records/aliases; independent truth-table and pair checks",
+        "120 frozen cases, 23,040 predictions, 0 new training events; independent local 11,520 sender and 23,040 receiver replays, zero mismatches; exact sign-flip p=1 for all three contrasts"
+      ],
+      "failures": [],
+      "limitations": [
+        "Finite depth 4/5 only, supplied AST/task grammar, N2 model-assisted training",
+        "Unequal architecture parameter counts; fixed within-arm capacity/context, low N2 shallow training accuracy",
+        "Message discrimination alone not semantic productivity; all pair joint exact counts zero",
+        "Same weights in independent local replay; external scientific independence not established"
+      ],
+      "next_action": "N4 observer grammar induction, fit independent observers on training messages only."
+    },
+    {
+      "gate_id": "N4",
+      "predecessor_gate": "N3",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Sequential predictive observer exceeds matched non-grammar/shuffled models after selection cost",
+        "Training-only semantic observer generalizes denotations and causal message reuse beyond memorization and shuffled controls"
+      ],
+      "preregistration_ref": "research/NEURA_N/n4_protocol.json",
+      "source_commit": "a687afd9ab077589578ed93440cdcc0e9e6afc7b",
+      "run_ids": [
+        48332187625
+      ],
+      "evidence": [
+        "research/NEURA_N/n4_protocol.json",
+        "research/NEURA_N/n4_observer.py",
+        "research/NEURA_N/verify_n4.py",
+        ".github/workflows/neura-n4.yml",
+        "research/NEURA_N/n4_evidence.json"
+      ],
+      "verification": [
+        "120 observer cases; 45,600 fit rows and 664,240 query events; all six scoped CI jobs success",
+        "1,683,402 independent grammar probability checks, 4,986,560 semantic score checks, 1,280 semantic fit spot checks",
+        "Local archive manifests, 256,000 heldout grammar checks, 153,600 heldout semantic checks and 23,040 N3 pair checks; independent exact sign flips match all six contrasts"
+      ],
+      "failures": [],
+      "limitations": [
+        "Conditional Markov predictability is not semantic grammar; cost-inclusive comparisons fail for attention and tree; recurrent not significant",
+        "All learned semantic observer exact rates zero despite high type accuracy; observer predicts denotation, not AST",
+        "Fixed finite corpus, model-assisted wires, heldout identity disjointness makes nearest memory exact success structurally impossible; other matched shuffled and prior controls included",
+        "Rank stability close to zero; same-provider verification, not independent external replication"
+      ],
+      "next_action": "N5 qualification: independent cross-gate semantics, leakage/alias controls, adversarial substitutions and fixed engineered grammar."
+    },
+    {
+      "gate_id": "N5",
+      "predecessor_gate": "N4",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Independent cross-gate semantic replays agree with preserved evidence",
+        "Deliberate split leakage and fixed grammar demonstrate positive controls without confusing them with learned productivity"
+      ],
+      "preregistration_ref": "research/NEURA_N/n5_protocol.json",
+      "source_commit": "0486640ac9536753e4a654391521b95d12f89c66",
+      "run_ids": [
+        48334039639
+      ],
+      "evidence": [
+        "research/NEURA_N/n5_protocol.json",
+        "research/NEURA_N/n5_qualification.py",
+        "research/NEURA_N/n5_adversarial.py",
+        ".github/workflows/neura-n5.yml",
+        "research/NEURA_N/n5_evidence.json",
+        "research/NEURA_N/CAMPAIGN_N_QUALIFICATION.md"
+      ],
+      "verification": [
+        "Both scoped CI jobs success; 360 N1/N2/N3 cases, 217,440 independent prefix semantic replays; N4 raw heldout and pair checks",
+        "Clean split 0/320 vs deliberately contaminated 320/320; full-universe index 1002/1002 is deliberately invalid emergence comparator; full engineered typed grammar 1002/1002, 24-bit 203/1002, 799 overflows",
+        "100 adversarial cases, 1,600 fixed targets and 89,600 exhaustive one-symbol edits; local explicit GRU receiver replays zero mismatches",
+        "23 original raw artifact ZIPs verified by CRC/manifest and packaged with local audit scripts/results; digest recorded; no release"
+      ],
+      "failures": [],
+      "limitations": [
+        "N5 qualification/positive controls passed; NOT_SUPPORTED denotes Campaign N positive emergence standard, not a failed execution or failed control",
+        "All 1,600 original selected adversarial targets already incorrect; cannot estimate degradation from correct original outputs",
+        "Common-support depth/node/type strata only, not causal composition effect; deeper N3 no training depth support",
+        "Finite task/architecture/budget; model-assisted/reward policy distinction, no general impossibility; external independent scientific attestation not available",
+        "Raw artifact expiry and durable remote raw-byte archive unresolved; downloadable bundle not a release"
+      ],
+      "next_action": "O0 grounded continuous procedural world, latent/regime holdouts, intervention API and independent rendering/nuisance audit."
+    },
+    {
+      "gate_id": "O0",
+      "predecessor_gate": "N5",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [
+        "Grounded continuous procedural world has audited latent/regime holdouts and verified causal interventions; no agent learning hypothesis in O0"
+      ],
+      "preregistration_ref": "research/NEURA_O/o0_protocol.json",
+      "source_commit": "8ad72268656033aea283b90c9a5ee50fc1127895",
+      "run_ids": [
+        48335894411
+      ],
+      "evidence": [
+        "research/NEURA_O/o0_protocol.json",
+        "research/NEURA_O/o0_world.py",
+        "research/NEURA_O/verify_o0.py",
+        ".github/workflows/neura-o0.yml",
+        "research/NEURA_O/o0_evidence.json"
+      ],
+      "verification": [
+        "1,408 deterministic procedural scenes, all unique full latent vectors; exact stratified holdout counts and 128 paired causal interventions",
+        "67,584 independent scalar state-coordinate checks (max error 0), 14,080 exact independent raster frames, 1,408 affordance checks",
+        "Train max nuisance MI 0.0027609 bits, max abs initial-kinematics/latent correlation 0.0669827, both within preregistered limits",
+        "Downloaded artifact manifest and logical-array hashes verified; independent local vectorized replay and analytic recovery of all 4,224 object factors, max error 1.78e-15"
+      ],
+      "failures": [],
+      "limitations": [
+        "Idealized noncolliding planar dynamics; raw continuous sensor slots supplied and physical factors analytically identifiable in noiseless histories",
+        "Input/outcome/observer truth separation is a data contract, not OS-level security isolation; pixel rendering nuisance correlation audited in finite train sample",
+        "No learned concept evidence; no real-world physics or independent external scientific attestation"
+      ],
+      "next_action": "O1 learn nonlinguistic predictive representations with train-only objectives and capacity-matched opaque, raw, supervised-feature plus analytic oracle controls; probe and intervention transfer on frozen O0 splits."
+    },
+    {
+      "gate_id": "O1",
+      "predecessor_gate": "O0",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Frozen train-only learned representation improves combined held-out prediction and paired intervention error against equal-dimensional controls, and improves the held-out linear factor probe. Joint preregistered criterion not supported."
+      ],
+      "preregistration_ref": "research/NEURA_O/o1_protocol.json",
+      "source_commit": "f9559e8f520e02520208b896091913b188f68487",
+      "run_ids": [
+        48346431973,
+        48346667857,
+        48348242462
+      ],
+      "evidence": [
+        "research/NEURA_O/o1_predict.py",
+        "research/NEURA_O/verify_o1.py",
+        "research/NEURA_O/o1_local_evidence.json",
+        "research/NEURA_O/o1_capacity_protocol.json",
+        "research/NEURA_O/o1_capacity.py",
+        "research/NEURA_O/verify_o1_capacity.py",
+        "research/NEURA_O/o1_capacity_evidence.json",
+        ".github/workflows/neura-o1.yml",
+        "research/NEURA_O/o1_protocol.json",
+        "research/NEURA_O/o1_adversarial.py",
+        "research/NEURA_O/o1_qualification.json",
+        "research/NEURA_O/o1_confirm_protocol.json",
+        "research/NEURA_O/o1_confirm.py",
+        "research/NEURA_O/verify_o1_confirm.py",
+        ".github/workflows/neura-o1-confirm.yml",
+        "research/NEURA_O/o1_confirm_evidence.json"
+      ],
+      "verification": [
+        "25 local CPU runs",
+        "independent metric replay PASS",
+        "15 matched-trainable-count sensitivity CPU runs, replay PASS; primary outcome unchanged",
+        "primary producer and verifier blob identity matches locally executed source",
+        "Scoped CI passed; 10 SHA256SUMS entries and archive digest checked; 172/172 logical arrays bit-identical to local runs; independent replay matched all metrics exactly.",
+        "Poisoned observer values and held-out targets; identical predictions and representations in three discovery arms for seed 7101.",
+        "Predictive and intervention error advantages persisted in every paired seed against both primary and wider controls; no significance claim.",
+        "Prior bounded O1 execution qualified at 6b3e904c34286adb468bab8c43398c62baa06f5f; full §4.3 seed confirmation opened prospectively without changing the historical outcome.",
+        "Confirmation verifier locally exercised against complete existing pilot outputs (40 models / 172 arrays), replay PASS; this is a code check, not new confirmation evidence.",
+        "20 disjoint seeds x 8 arms executed (160 fits), exact source CI success; archive digest verified, 8 manifest entries checked, 652 logical arrays independently replayed and full report byte-identical. Four predictive/intervention contrasts supported; both factor-probe contrasts fail. Joint outcome NOT_SUPPORTED."
+      ],
+      "failures": [
+        "Preregistered factor probe criterion vs PCA failed",
+        "Verifier transcription omitted one closing parenthesis in previous commit; corrected to match executed original; confirm blob identity",
+        {
+          "run_id": 48346431973,
+          "job_id": 148454678089,
+          "source_commit": "7a3ca8cc3013b232e83db133acbb29de8a440ead",
+          "status": "FAILED_SETUP",
+          "cause": "Python 3.13.5 x64 not available for ubuntu-latest resolved to Ubuntu 26.04; no training executed",
+          "repair": "Pin ubuntu-24.04; retain exact local Python version and dependencies."
+        }
+      ],
+      "limitations": [
+        "Primary scientific outcome stays NOT_SUPPORTED; predictive advantage does not establish semantic factor abstraction.",
+        "Kinematic histories only, no visual invariance or external independent scientific attestation.",
+        "Capacity sensitivity uses same data and seeds; 0.55% trainable parameter difference, different architecture.",
+        "CI raw artifact expires 2027-03-09; retain/download or durably archive before expiry. All source, preregistration, compact results and checksums committed."
+      ],
+      "next_action": "O2: preregister bounded symbolic communication, independently initialized sender/receiver, reconstruction/reference/affordance tasks, cross-view transfer, nuisance controls and causal interventions; run pilot and disjoint confirmation.",
+      "confirmation_status": "VERIFIED"
+    },
+    {
+      "gate_id": "O2",
+      "predecessor_gate": "O1",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "On combined split learned representation improves reconstruction at least 10% and reference/affordance accuracies at least 0.05 absolute vs silent; report comparison with raw PCA without asserting superiority.",
+        "On combined split pixel arm in view1 improves reconstruction at least 10%, reference/affordance at least 0.05 absolute vs shuffled-pixel and silent controls, and exact three-symbol cross-view agreement at least 0.8. Report intervention delta error, not proof of concept semantics."
+      ],
+      "preregistration_ref": "research/NEURA_O/o2_protocol.json",
+      "source_commit": "bac4eff3c7d0a92da191454f463c56afa2467cea",
+      "run_ids": [
+        48349736703,
+        48350779761
+      ],
+      "evidence": [
+        "research/NEURA_O/o2_communicate.py",
+        "research/NEURA_O/verify_o2.py",
+        ".github/workflows/neura-o2.yml",
+        "research/NEURA_O/o2_pilot_evidence.json",
+        "research/NEURA_O/audit_o2.py",
+        "research/NEURA_O/o2_confirm_protocol.json",
+        "research/NEURA_O/o2_confirm.py",
+        "research/NEURA_O/verify_o2_confirm.py",
+        ".github/workflows/neura-o2-confirm.yml",
+        "research/NEURA_O/o2_confirm_evidence.json"
+      ],
+      "verification": [
+        "Pilot exact-source CI success, 25 fits, 276 arrays. Archive SHA256 and six manifest entries verified; local independent metric audit 3185 comparisons (400 entropy), max error 8.88e-16.",
+        "Confirmation exact-source CI success: 20 seeds, 100 fits, two held-out target poisoning checks; archive digest, eight manifest entries and all 1989 logical arrays locally verified.",
+        "Independent local NumPy model replay: 844800 exact symbols, 563200 receiver rows, max abs error 4.3238651468158196e-6; all 12635 metric comparisons and 10 paired inference contrasts reproduced. Independent metric report byte-identical.",
+        "Both preregistered hypotheses fail; all ten confirmation contrasts unsupported. Valid negative scientific result, not a workflow failure."
+      ],
+      "failures": [],
+      "limitations": [
+        "Negative result in the preregistered joint straight-through task with strong receiver context and shared frozen world; no general communication impossibility result. Duplicated kinematic input is not visual invariance. Poison tests executed in CI; local replay independently checked preserved model outputs, metrics and inference. No external independence.",
+        "Raw CI artifact expires March 2027 unless independently retained."
+      ],
+      "next_action": "O3: recover the governing O3 novel concept exposure requirements, preregister a prospective protocol, introduce a genuinely new factor, relation or affordance after baseline training, and compare frozen, limited-adaptation, continual learning and oracle controls on unused combinations with no test leakage.",
+      "confirmation_status": "VERIFIED"
+    },
+    {
+      "gate_id": "O3",
+      "predecessor_gate": "O2",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "At budget128 on HH new_test, continual MSE <= 90% frozen MSE.",
+        "At budget128 on old_test, continual MSE <= frozen MSE + .001 (absolute units)."
+      ],
+      "preregistration_ref": "research/NEURA_O/o3_protocol.json",
+      "source_commit": "a2a29a91ac3a8212a8585e2ad81cedfba33ef922",
+      "run_ids": [
+        48359253330
+      ],
+      "evidence": [
+        "research/NEURA_O/o3_protocol.json",
+        "research/NEURA_O/o3_exposure.py",
+        "research/NEURA_O/verify_o3.py",
+        ".github/workflows/neura-o3.yml",
+        "research/NEURA_O/o3_evidence.json"
+      ],
+      "verification": [
+        "Exact-source scoped CI PASS; archive digest and 30 manifest entries verified; source blobs match.",
+        "Independent scalar evaluator 492312 checks, 22400 disjoint latent/action identities, full paired inference PASS.",
+        "Full local producer replay 2450/2450 arrays bit exact. Both preregistered contrasts supported on all 20 confirm seeds; 175 poison-repeat fits equal."
+      ],
+      "failures": [],
+      "limitations": [
+        "Controlled two-object extension, not neural O1/O2 weights. Known calibration protocol and action-feature product impose strong physical inductive bias. Linear ridge, no communication, no autonomous semantic or ontology claim. Oracle uses exact observer truth. Retention margin .001 is absolute: old median error increases from .000143 to .000200 (about 40%). No external provider independence. CI artifact expires March 2027."
+      ],
+      "next_action": "O4: freeze candidate coupling direction from O3 continual model; test held-out cross-task transfer, nuisance/random/oracle controls, and paired causal interventions with no encoder retraining."
+    },
+    {
+      "gate_id": "O4",
+      "predecessor_gate": "O3",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "At budget32 on heldout HH, learned scalar classification accuracy exceeds each of random, nuisance, own-response by .05.",
+        "At budget32, learned scalar energy MSE <=90% of each same scalar control.",
+        "Heldout learned cluster permutation-invariant accuracy >.8.",
+        "Causal flip direction agreement >.9."
+      ],
+      "preregistration_ref": "research/NEURA_O/o4_protocol.json",
+      "source_commit": "5371bb1f6a6d50079ae88d0aefeee687b26750f0",
+      "run_ids": [
+        48360329947
+      ],
+      "evidence": [
+        "research/NEURA_O/o4_protocol.json",
+        "research/NEURA_O/o4_transfer.py",
+        "research/NEURA_O/verify_o4.py",
+        ".github/workflows/neura-o4.yml",
+        "research/NEURA_O/o4_evidence.json"
+      ],
+      "verification": [
+        "Exact-source scoped CI PASS; predecessor O3 digest recovered; new artifact digest and 30 manifest entries verified; source blobs match.",
+        "Independent evaluator 820823 checks, 12800 new latent identities disjoint from 22400 prior identities, all eight paired contrasts supported.",
+        "Full local producer replay 4150/4150 arrays bit exact. 900 head poisoning repeats passed."
+      ],
+      "failures": [],
+      "limitations": [
+        "Candidate extracted by prescribed cross-response weight alignment; physical calibration, sensor mixing, action-product inductive bias and task family constrain abstraction. Both downstream targets are functions of same scalar reciprocal coupling. Cluster matching is permutation-invariant observer evaluation, not unsupervised semantics or label-free downstream training. Raw arm uses larger heads; oracle uses observer factor; scale and ridge may explain oracle comparison. No communication, ontology discovery or external provider independence. CI artifacts expire March 2027."
+      ],
+      "next_action": "O5: preregister stress under misleading nuisance correlation, reversal, independent nuisance and extrapolation; preserve explicit observational alias witnesses and independent evaluator."
+    },
+    {
+      "gate_id": "O5",
+      "predecessor_gate": "O4",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Deconfounded vs spurious on reversal prediction MSE >=10% reduction.",
+        "Deconfounded vs spurious on independent nuisance prediction MSE >=10% reduction.",
+        "Frozen O3 predictor reduces MSE >=10% versus no-coupling oracle on extrapolation.",
+        "Frozen O4 classification on reversal >.80 accuracy.",
+        "Frozen O4 energy prediction on reversal reduces MSE >=10% vs constant baseline."
+      ],
+      "preregistration_ref": "research/NEURA_O/o5_protocol.json",
+      "source_commit": "c06d3f291a4633f282ea68b3274a24c378ae7122",
+      "run_ids": [
+        48361404035
+      ],
+      "evidence": [
+        "research/NEURA_O/o5_protocol.json",
+        "research/NEURA_O/o5_stress.py",
+        "research/NEURA_O/verify_o5.py",
+        "research/NEURA_O/o5_alias_theorem.md",
+        ".github/workflows/neura-o5.yml",
+        "research/NEURA_O/o5_evidence.json",
+        "research/NEURA_O/CAMPAIGN_O_QUALIFICATION.md"
+      ],
+      "verification": [
+        "Exact-source scoped CI PASS; predecessor O3/O4 archive digests and manifest verified; artifact digest, 31 manifest entries and exact source blobs locally checked.",
+        "Independent scalar evaluator 547755 checks; 22400 new latent states disjoint from 35200 prior states; 3200 exact aliases and midpoint lower bound/equality PASS.",
+        "Full local producer replay 3150/3150 arrays bit exact, 50 poisoning repeats passed. All five preregistered stress contrasts supported across all 20 confirmation seeds."
+      ],
+      "failures": [],
+      "limitations": [
+        "Fourfold sensor-noise stress in same controlled linear world. Nuisance reversal also shifts mass composition relative to IID; matched within-split comparisons isolate train-control effect, not pure reversal effect relative to IID. Permutation preserves nuisance marginal but does not guarantee sample independence. O3/O4 weights frozen, O5 fresh data but paired prior model lineages. Exact alias theorem conditional on balanced opposite signs and no extra correlated information; does not prohibit learning with additional observations. No unrestricted concept or language claim, novelty unchecked, no proof-assistant certificate or external provider independence. CI artifacts expire March 2027."
+      ],
+      "next_action": "P0: freeze nonstationary environment stream, novelty, costs, leakage audits and stopping rule. Supplement O+ completed outside original denominator."
+    },
+    {
+      "gate_id": "P0",
+      "predecessor_gate": "O5",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Stable opaque object IDs, instance-level splits"
+      ],
+      "next_action": "P1 — Adaptive utility exceeds random"
+    },
+    {
+      "gate_id": "P1",
+      "predecessor_gate": "P0",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Adaptive utility exceeds random"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Supervised dictionary, engineered allocation"
+      ],
+      "next_action": "P2 — Rehearsal improves retention"
+    },
+    {
+      "gate_id": "P2",
+      "predecessor_gate": "P1",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Rehearsal improves retention"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "All ties under active-set eviction"
+      ],
+      "next_action": "P3 — Aligned transfer exceeds lookup"
+    },
+    {
+      "gate_id": "P3",
+      "predecessor_gate": "P2",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Aligned transfer exceeds lookup"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Imposed slot alignment, supervised learning"
+      ],
+      "next_action": "P4 — Scalar feedback beats frozen"
+    },
+    {
+      "gate_id": "P4",
+      "predecessor_gate": "P3",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Scalar feedback beats frozen"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Frozen sender, bounded permutation inference"
+      ],
+      "next_action": "P5 — Adaptive eight beats fixed four"
+    },
+    {
+      "gate_id": "P5",
+      "predecessor_gate": "P4",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Adaptive eight beats fixed four"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Unequal addressable capacities"
+      ],
+      "next_action": "Q0: preregister finite population topologies, turnover, lineage and scheduler isolation tests."
+    },
+    {
+      "gate_id": "Q0",
+      "predecessor_gate": "P5",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_Q/PROTOCOL.md",
+      "source_commit": "b9647e2b847dea866388f5c62f8efe1131a033cc",
+      "run_ids": [
+        50656530069
+      ],
+      "evidence": [
+        "research/NEURA_Q/PROTOCOL.md",
+        "research/NEURA_Q/REPORT.md",
+        "research/NEURA_Q/results/lineage.json",
+        "research/NEURA_Q/results/tests.json",
+        "research/NEURA_Q/results/means.json",
+        "research/NEURA_Q/SHA256SUMS",
+        "research/NEURA_Q/population.py",
+        "research/NEURA_Q/run.py"
+      ],
+      "verification": [
+        "research/NEURA_Q/observer.py",
+        "research/NEURA_Q/audit.py",
+        "research/NEURA_Q/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Finite permutation game"
+      ],
+      "next_action": "Q1 — Complete beats ring"
+    },
+    {
+      "gate_id": "Q1",
+      "predecessor_gate": "Q0",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Complete beats ring"
+      ],
+      "preregistration_ref": "research/NEURA_Q/PROTOCOL.md",
+      "source_commit": "b9647e2b847dea866388f5c62f8efe1131a033cc",
+      "run_ids": [
+        50656530069
+      ],
+      "evidence": [
+        "research/NEURA_Q/PROTOCOL.md",
+        "research/NEURA_Q/REPORT.md",
+        "research/NEURA_Q/results/lineage.json",
+        "research/NEURA_Q/results/tests.json",
+        "research/NEURA_Q/results/means.json",
+        "research/NEURA_Q/SHA256SUMS",
+        "research/NEURA_Q/population.py",
+        "research/NEURA_Q/run.py"
+      ],
+      "verification": [
+        "research/NEURA_Q/observer.py",
+        "research/NEURA_Q/audit.py",
+        "research/NEURA_Q/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "All connected arms saturated on first schedule"
+      ],
+      "next_action": "Q2 — Mixed beats strict by at least five points"
+    },
+    {
+      "gate_id": "Q2",
+      "predecessor_gate": "Q1",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Mixed beats strict by at least five points"
+      ],
+      "preregistration_ref": "research/NEURA_Q/PROTOCOL.md",
+      "source_commit": "b9647e2b847dea866388f5c62f8efe1131a033cc",
+      "run_ids": [
+        50656530069
+      ],
+      "evidence": [
+        "research/NEURA_Q/PROTOCOL.md",
+        "research/NEURA_Q/REPORT.md",
+        "research/NEURA_Q/results/lineage.json",
+        "research/NEURA_Q/results/tests.json",
+        "research/NEURA_Q/results/means.json",
+        "research/NEURA_Q/SHA256SUMS",
+        "research/NEURA_Q/population.py",
+        "research/NEURA_Q/run.py"
+      ],
+      "verification": [
+        "research/NEURA_Q/observer.py",
+        "research/NEURA_Q/audit.py",
+        "research/NEURA_Q/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "4.64 pp below effect threshold"
+      ],
+      "next_action": "Q3 — Paired alignment beats frozen contact"
+    },
+    {
+      "gate_id": "Q3",
+      "predecessor_gate": "Q2",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Paired alignment beats frozen contact"
+      ],
+      "preregistration_ref": "research/NEURA_Q/PROTOCOL.md",
+      "source_commit": "b9647e2b847dea866388f5c62f8efe1131a033cc",
+      "run_ids": [
+        50656530069
+      ],
+      "evidence": [
+        "research/NEURA_Q/PROTOCOL.md",
+        "research/NEURA_Q/REPORT.md",
+        "research/NEURA_Q/results/lineage.json",
+        "research/NEURA_Q/results/tests.json",
+        "research/NEURA_Q/results/means.json",
+        "research/NEURA_Q/SHA256SUMS",
+        "research/NEURA_Q/population.py",
+        "research/NEURA_Q/run.py"
+      ],
+      "verification": [
+        "research/NEURA_Q/observer.py",
+        "research/NEURA_Q/audit.py",
+        "research/NEURA_Q/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Teaching adds explicit referent feedback"
+      ],
+      "next_action": "Q4 — Homogeneous beats heterogeneous for minority"
+    },
+    {
+      "gate_id": "Q4",
+      "predecessor_gate": "Q3",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Homogeneous beats heterogeneous for minority"
+      ],
+      "preregistration_ref": "research/NEURA_Q/PROTOCOL.md",
+      "source_commit": "b9647e2b847dea866388f5c62f8efe1131a033cc",
+      "run_ids": [
+        50656530069
+      ],
+      "evidence": [
+        "research/NEURA_Q/PROTOCOL.md",
+        "research/NEURA_Q/REPORT.md",
+        "research/NEURA_Q/results/lineage.json",
+        "research/NEURA_Q/results/tests.json",
+        "research/NEURA_Q/results/means.json",
+        "research/NEURA_Q/SHA256SUMS",
+        "research/NEURA_Q/population.py",
+        "research/NEURA_Q/run.py"
+      ],
+      "verification": [
+        "research/NEURA_Q/observer.py",
+        "research/NEURA_Q/audit.py",
+        "research/NEURA_Q/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Directional hypothesis unsupported"
+      ],
+      "next_action": "Q5 — Paired transmission beats random tokens"
+    },
+    {
+      "gate_id": "Q5",
+      "predecessor_gate": "Q4",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Paired transmission beats random tokens"
+      ],
+      "preregistration_ref": "research/NEURA_Q/PROTOCOL.md",
+      "source_commit": "b9647e2b847dea866388f5c62f8efe1131a033cc",
+      "run_ids": [
+        50656530069
+      ],
+      "evidence": [
+        "research/NEURA_Q/PROTOCOL.md",
+        "research/NEURA_Q/REPORT.md",
+        "research/NEURA_Q/results/lineage.json",
+        "research/NEURA_Q/results/tests.json",
+        "research/NEURA_Q/results/means.json",
+        "research/NEURA_Q/SHA256SUMS",
+        "research/NEURA_Q/population.py",
+        "research/NEURA_Q/run.py"
+      ],
+      "verification": [
+        "research/NEURA_Q/observer.py",
+        "research/NEURA_Q/audit.py",
+        "research/NEURA_Q/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Internal perturbations only"
+      ],
+      "next_action": "R0: preregister bit-exact codec, headers, quantization, saturation and error tests for matched discrete, latent and hybrid channels."
+    },
+    {
+      "gate_id": "R0",
+      "predecessor_gate": "Q5",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Fixed boundaries and no framing"
+      ],
+      "next_action": "R1 — Half hybrid beats better pure"
+    },
+    {
+      "gate_id": "R1",
+      "predecessor_gate": "R0",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Half hybrid beats better pure"
+      ],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Unequal native readout widths"
+      ],
+      "next_action": "R2 — Selected allocation beats half hybrid"
+    },
+    {
+      "gate_id": "R2",
+      "predecessor_gate": "R1",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Selected allocation beats half hybrid"
+      ],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "13 wins out of 20, Holm threshold missed"
+      ],
+      "next_action": "R3 — Selected code beats Hamming at .12"
+    },
+    {
+      "gate_id": "R3",
+      "predecessor_gate": "R2",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Selected code beats Hamming at .12"
+      ],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
+      "failures": [
+        "research/NEURA_R/attempts/first.log"
+      ],
+      "limitations": [
+        "Finite codebook search"
+      ],
+      "next_action": "R4 — Hybrid beats better pure on N0 shape"
+    },
+    {
+      "gate_id": "R4",
+      "predecessor_gate": "R3",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Hybrid beats better pure on N0 shape"
+      ],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Lossy prefix features and fixed N0 tasks"
+      ],
+      "next_action": "R5 — Independent replay"
+    },
+    {
+      "gate_id": "R5",
+      "predecessor_gate": "R4",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Internal replication only"
+      ],
+      "next_action": "S0: preregister the architecture and interface matrix, independent initialization and observable-wire compatibility tests."
+    },
+    {
+      "gate_id": "S0",
+      "predecessor_gate": "R5",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Fixed features, supervised readouts"
+      ],
+      "next_action": "S1 — See Campaign S report"
+    },
+    {
+      "gate_id": "S1",
+      "predecessor_gate": "S0",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Identity beats chance"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Private code permutations on eight familiar objects"
+      ],
+      "next_action": "S2 — See Campaign S report"
+    },
+    {
+      "gate_id": "S2",
+      "predecessor_gate": "S1",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Active beats passive at eight trials"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Active requests cost more than passive sampling"
+      ],
+      "next_action": "S3 — See Campaign S report"
+    },
+    {
+      "gate_id": "S3",
+      "predecessor_gate": "S2",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Active beats histogram alignment"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Uniform symmetry bound only"
+      ],
+      "next_action": "S4 — See Campaign S report"
+    },
+    {
+      "gate_id": "S4",
+      "predecessor_gate": "S3",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Active improves joint known success at moderate noise"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Shared task rules and engineered rejection"
+      ],
+      "next_action": "S5 — See Campaign S report"
+    },
+    {
+      "gate_id": "S5",
+      "predecessor_gate": "S4",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Fresh active beats identity"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
+      "failures": [],
+      "limitations": [
+        "Same-author replay, external replication open"
+      ],
+      "next_action": "T0 — Reconcile the A–S claim–evidence graph, hashes, runs, limitations and archive lineage."
+    },
+    {
+      "gate_id": "T0",
+      "predecessor_gate": "S5",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/graph.py",
+        "research/NEURA_T/graph.sha256",
+        "research/NEURA_T/inventory.json",
+        "research/NEURA_T/runtimes.json"
+      ],
+      "verification": [
+        "research/NEURA_T/graph.py",
+        "research/NEURA_T/integrity.py"
+      ],
+      "failures": [],
+      "limitations": [
+        "Imported A–I prehistory and some early machine versions unavailable."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
+    },
+    {
+      "gate_id": "T1",
+      "predecessor_gate": "T0",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "PARTIAL",
+      "scientific_outcome": "INCONCLUSIVE",
+      "hypotheses": [
+        "S1 identity beats chance (unsupported)",
+        "S2 active exceeds passive at eight (supported locally)"
+      ],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/pilot.json",
+        "research/NEURA_T/confirm.json",
+        "research/NEURA_T/replicate.py",
+        "research/NEURA_T/compare.log"
+      ],
+      "verification": [
+        "research/NEURA_T/replicate.py",
+        "research/NEURA_T/audit.py",
+        "research/NEURA_T/compare.py"
+      ],
+      "failures": [],
+      "limitations": [
+        "Same author and shared NumPy dependency. External independent replication absent."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
+    },
+    {
+      "gate_id": "T2",
+      "predecessor_gate": "T1",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/MATH.md",
+        "research/NEURA_T/finite.log"
+      ],
+      "verification": [
+        "research/NEURA_T/finite.py"
+      ],
+      "failures": [],
+      "limitations": [
+        "Finite assumptions only. No proof assistant certificate."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
+    },
+    {
+      "gate_id": "T3",
+      "predecessor_gate": "T2",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/PRIOR_ART.md"
+      ],
+      "verification": [
+        "research/NEURA_T/PRIOR_ART.md"
+      ],
+      "failures": [],
+      "limitations": [
+        "Targeted literature comparison. Exact threshold priority unresolved."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
+    },
+    {
+      "gate_id": "T4",
+      "predecessor_gate": "T3",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/restore.log",
+        "research/NEURA_T/compare.log",
+        "research/NEURA_T/ubuntu.log",
+        "research/NEURA_T/windows.log",
+        "research/NEURA_T/REPRODUCE.md",
+        "research/NEURA_T/graph.sha256"
+      ],
+      "verification": [
+        "research/NEURA_T/restore.py",
+        "research/NEURA_T/compare.py",
+        "research/NEURA_T/integrity.py"
+      ],
+      "failures": [],
+      "limitations": [
+        "Restored retained inner ZIPs and manifest sets. No external attestation or historical retraining."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
+    },
+    {
+      "gate_id": "T5",
+      "predecessor_gate": "T4",
+      "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_TESTED",
+      "hypotheses": [],
+      "preregistration_ref": "research/NEURA_T/PROTOCOL.md",
+      "source_commit": "55221c3a71d00b07af7a13a94df0dd6ccb511071",
+      "run_ids": [
+        50669460797
+      ],
+      "evidence": [
+        "research/NEURA_T/PROTOCOL.md",
+        "research/NEURA_T/EVIDENCE.md",
+        "research/NEURA_T/MANUSCRIPT.md",
+        "research/NEURA_T/DRAFT_PR.md",
+        "research/NEURA_T/REPRODUCE.md"
+      ],
+      "verification": [
+        "research/NEURA_T/REPRODUCE.md",
+        "research/NEURA_T/DRAFT_PR.md"
+      ],
+      "failures": [],
+      "limitations": [
+        "Private candidate and draft text only. License and release decisions reserved."
+      ],
+      "next_action": "T1 — Obtain an independently authored, prospectively frozen S1/S2 reproduction with disjoint populations, attributable runtime and dependency provenance. See research/NEURA_T/EVIDENCE.md."
+    }
+  ]
+}

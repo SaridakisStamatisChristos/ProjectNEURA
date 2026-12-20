@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "gate": "O4",
+  "predecessor": "7301c186e883685229157862c2a7497566c64c08",
+  "scope": "Freeze one-dimensional candidate from O3 model weights, not observer labels. Different downstream tasks in the same reciprocal coupling world, not unrestricted semantics. Raw controls have larger heads; random, nuisance, own-response and oracle scalar heads are capacity matched.",
+  "input_artifact": {
+    "id": 16310528421,
+    "sha256": "64b3f8ed732af7a1ea3190cfa735b9814074f81b5533cf0cd961c3bad973ae93",
+    "source": "a2a29a91ac3a8212a8585e2ad81cedfba33ef922"
+  },
+  "pilot_seeds": [
+    7401,
+    7402,
+    7403,
+    7404,
+    7405
+  ],
+  "confirm_seeds": [
+    7411,
+    7412,
+    7413,
+    7414,
+    7415,
+    7416,
+    7417,
+    7418,
+    7419,
+    7420,
+    7421,
+    7422,
+    7423,
+    7424,
+    7425,
+    7426,
+    7427,
+    7428,
+    7429,
+    7430
+  ],
+  "paired_o3_seed_offset": -100,
+  "split": {
+    "train": 128,
+    "test": 128,
+    "shift": 128,
+    "pairs": 128,
+    "description": "Fresh independently seeded scenes, same O3 opaque Hadamard sensor with noise .02. Train LL/LH/HL, test HH, shift HH c magnitude .7-.9. Train/test identities disjoint from O3 and each other except explicitly paired interventions."
+  },
+  "candidate": "Let W be O3 baseline 14x2, C128 full continual residual. Reshape sensor block of W+C128 into action x sensor x outcome. Normalize sum of cross-response coefficient vectors Wnew[0,:,1]+Wnew[1,:,0]. No observer truth, no adaptation to new tasks. Own-response control uses W[0,:,0]+W[1,:,1]; random unit Gaussian 6-vector, nuisance x4, raw identity 6 features, oracle true c. Cluster scalar values into two groups via deterministic 1D kmeans on O3 new_train only; evaluate sign partition accuracy allowing permutation, no heldout selection.",
+  "tasks": [
+    "Classification: binary success of novel intervention with external offset: sign(q*c+b), q in {-1,1}, b uniform[-.5,.5].",
+    "Regression: coupling-energy proxy under new load, target scale*c^2, scale uniform[.5,1.5]."
+  ],
+  "head": "Fixed ridge lambda=.1. Classification design [1,b,q,z,q*z]; regress signed labels +/-1, classify score>0. Energy design [1,scale,z,all unique quadratic monomials z_i*z_j,scale*quadratics]. Scalar arms same features/parameters. Raw all 6 sensor features. Training budgets nested [8,32,128]; no encoder retraining. Preserve model directions, cluster centers, all head coefficients, features, outputs, labels and observer truth.",
+  "interventions": "128 pairs of HH scenes held fixed nuisance/noise/masses/context; flip c sign; separate nuisance-only change (add 1 to both nuisance values). Evaluate sign of learned z delta versus true coupling delta; nuisance sensitivity ratio median abs nuisance delta / abs causal delta (denominator max 1e-12). Evaluate cluster accuracy in heldout test and shifted split. Full matched observations recorded.",
+  "hypotheses": [
+    "At budget32 on heldout HH, learned scalar classification accuracy exceeds each of random, nuisance, own-response by .05.",
+    "At budget32, learned scalar energy MSE <=90% of each same scalar control.",
+    "Heldout learned cluster permutation-invariant accuracy >.8.",
+    "Causal flip direction agreement >.9."
+  ],
+  "inference": "Eight paired margins: learned classification minus each control minus .05; .9*control energy MSE - learned MSE for 3 controls; cluster accuracy-.8; flip direction agreement-.9. 20 confirm seeds, exact sign test, 10000 paired bootstrap draws seed7499, Holm eight. Support per contrast if median>0, 95% CI lower>0, adjusted p<.05. Joint outcome supported only if all eight. Pilot descriptive; no tuning. Raw/oracle and nuisance ratios descriptive secondary.",
+  "verification": "Verify artifact digest and manifest before reading predecessor. Independent evaluator rederive direction from original O3 weights; replay all heads from raw records, verify physical outcomes and paired interventions, exact split rules, ridge residual normal equations, cluster centers, inference and no heldout training leakage. Save exact arrays, SHA manifest, source commit, runtime; independent provider not claimed.",
+  "next_gate": "O5 after O4 verified."
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "gate": "N3",
+  "specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md §6 N3 and §4",
+  "predecessor": "56f3d8b7cb9c42dc7f7d287c5f03d1575a69994d",
+  "n0_dataset_sha256": "6ffb4501249ab66d9d2f2ae7e99a58da7c54f81cec3d5114e22db258b342e276",
+  "n2_confirmation_run": 48327400833,
+  "training": "Reuse every frozen N2 confirmation model; all trained only on 380 N0 train rows of depth 1–3. No new optimization or evaluation-time fitting.",
+  "dataset": {
+    "seed": 6801,
+    "max_attempts_per_quota": 150000,
+    "depths": [
+      4,
+      5
+    ],
+    "max_nodes": 25,
+    "quotas_per_depth": {
+      "repeat": {
+        "I": 12,
+        "B": 12
+      },
+      "novel_branch": {
+        "I": 12,
+        "B": 12
+      },
+      "scope_reversal": {
+        "B_pairs": 12
+      },
+      "role_swap": {
+        "I_pairs": 6,
+        "B_pairs": 6
+      }
+    },
+    "scope_pair": "not(and(a,b)) versus and(not(a),b), exact typed non-equivalent denotations, a depth d-2, b at most d-2",
+    "role_pair": "sub(a,b) vs sub(b,a) for integer, lt(a,b) vs lt(b,a) for Boolean, a depth d-1, b depth at most d-1",
+    "repeat": "at least one root-to-leaf path repeats an operator",
+    "novel_branch": "at least two nonleaf children at root and structural signature unseen in shallow train",
+    "identity_policy": "All 192 primary N3 trees and typed denotations mutually distinct and disjoint from all N0 records and aliases. Paired stressors require different denotation. Preserve counts and rejected generation attempts."
+  },
+  "arms": [
+    "recurrent",
+    "attention",
+    "tree",
+    "holistic",
+    "random",
+    "no_channel"
+  ],
+  "seeds": [
+    6601,
+    6602,
+    6603,
+    6604,
+    6605,
+    6606,
+    6607,
+    6608,
+    6609,
+    6610,
+    6611,
+    6612,
+    6613,
+    6614,
+    6615,
+    6616,
+    6617,
+    6618,
+    6619,
+    6620
+  ],
+  "random_eval_generator": "seed*100+35",
+  "wire": "same N2 cap 8 symbols x3 bits (24 bits); no channel zero bits; frozen exact input tensor width 25, output cap 26 and depth cap 5; same weights and capacity per arm across all depths",
+  "controls": "Holistic unknown code fixed all zeros; random and no channel as N2. Cross-architecture parameter counts unequal, report N2 counts.",
+  "primary": {
+    "metric": "equal-weight exact denotation across depth4 and depth5 novel test set (96 each)",
+    "contrasts": [
+      "recurrent",
+      "attention",
+      "tree"
+    ],
+    "comparator": "per-seed maximum exact accuracy among holistic, random, no_channel; conservative paired comparator",
+    "criterion": "delta >=5pp, paired bootstrap 95% lower >0, exact two-sided sign flip Holm p<.05 across three learned arms; pair-level causal evidence required for productivity claim",
+    "bootstrap_seed": 6802,
+    "bootstrap_samples": 10000
+  },
+  "secondary": [
+    "per family, depth and size-bin exact semantic, canonical, validity, semantic agreement and entropy",
+    "paired scope/role joint exact and message discrimination",
+    "fixed N0 depth4/depth5 outcomes from N2, no retraining",
+    "retain actual failed expressions, predictions, messages, weights references and seeds"
+  ],
+  "verification": [
+    "N0 immutable digest and independent verify_n0 semantics",
+    "N3 generation counts, exact semantic/canonical identities, depth, size, repeat/branch property and pair relations",
+    "verify all 120 frozen cases, no evaluation-time fitting, exact bit budgets",
+    "separate parser/reference metrics and paired inference; frozen reference replay in local runtime where available"
+  ],
+  "phase_policy": "No training pilot required for frozen-model evaluation. Generation and prospective dataset hash frozen before model evaluation. Any generator repair recorded; no learning outputs used for quota decisions.",
+  "scope": "Finite depth 4–5 stress only; supplied task AST, model-assisted trained N2 networks. Does not test unbounded recursion or reward-only isolation."
+}

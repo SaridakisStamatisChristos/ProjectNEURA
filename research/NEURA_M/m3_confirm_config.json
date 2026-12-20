@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "gate": "M3",
+  "phase": "confirmation",
+  "predecessor_required": "M2 VERIFIED",
+  "prospective_before_M3_execution": true,
+  "seeds": [
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7206,
+    7207,
+    7208,
+    7209,
+    7210,
+    7211,
+    7212,
+    7213,
+    7214,
+    7215,
+    7216,
+    7217,
+    7218,
+    7219,
+    7220
+  ],
+  "domains": [
+    "graph",
+    "set"
+  ],
+  "architecture": [
+    "invariant",
+    "flattened"
+  ],
+  "schedule": [
+    "curriculum",
+    "uniform"
+  ],
+  "objective": [
+    "sparse_exact",
+    "dense_bit"
+  ],
+  "steps": 240,
+  "batch": 96,
+  "channel_bits": 4,
+  "alphabet_size": 16,
+  "learning_rate": 0.018,
+  "graph": {
+    "train_sizes": [
+      3,
+      4
+    ],
+    "test_size": 5,
+    "train_relation": "symmetric undirected adjacency",
+    "test_relation": "asymmetric directed adjacency at size 4",
+    "motif_holdout": "connected induced path P4 on four vertices, irrespective of marks",
+    "vertex_marks": "binary",
+    "output_schema": [
+      "an arc connects two marked vertices",
+      "directed three-cycle exists",
+      "some vertex has at least two outgoing neighbors",
+      "odd marked-vertex count"
+    ],
+    "canonical": "lexicographic minimum of marks and full directed adjacency over all node permutations; no cross-partition canonical duplicates",
+    "dataset_seed": 71901,
+    "max_per_partition": 320
+  },
+  "set": {
+    "train_sizes": [
+      3,
+      4
+    ],
+    "test_size": 5,
+    "unseen_motif": "contains both membership patterns 000 and 111, withheld for training sizes",
+    "element_features": "binary membership in A,B,C; no object IDs",
+    "output_schema": [
+      "A intersects B",
+      "A subset of C",
+      "B larger than C",
+      "even cardinality of A symmetric difference C"
+    ],
+    "canonical": "sorted membership-pattern multiset; no cross-partition canonical duplicates",
+    "max_per_partition": 320,
+    "dataset_seed": 71902
+  },
+  "encoder": {
+    "shared_features": "Graph per-node binary mark, active flag, incoming/outgoing normalized degree, incoming/outgoing marked-neighbor counts, reciprocal-neighbor count; set per-element three membership bits and active flag; zero padding; features do not directly include target labels.",
+    "invariant": "shared node MLP followed by sum pooling, fixed 16-symbol output",
+    "flattened": "same padded node features flattened in arbitrary randomized vertex order and MLP to fixed 16-symbol output",
+    "note": "Engineered local graph descriptors and membership bits are inductive biases; not raw relational discovery. Match parameter counts as closely as practical and report exact counts."
+  },
+  "training": {
+    "mode": "centralized model-assisted exact expectation across 16 symbols; no strict reward-only claim",
+    "decoder": "symbol-conditioned four Bernoulli predictions, fixed output schema for all sizes",
+    "curriculum": "first 120 steps train only size 3; remaining 120 all train sizes; uniform arm all sizes throughout; same steps and batch",
+    "sparse": "probability all four predicate bits correct",
+    "dense": "mean per-bit correctness probability; explicit auxiliary reward shaping",
+    "ordering": "independently random permutation for each sampled training item",
+    "controls": [
+      "no-channel training mode",
+      "constant channel symbol",
+      "uniform random channel",
+      "heldout node relabeling/permutation"
+    ]
+  },
+  "metrics": {
+    "primary": "heldout exact four-predicate accuracy by split",
+    "secondary": [
+      "balanced accuracy per predicate only if both labels present",
+      "exact no-channel Bayes oracle and training-mode accuracy",
+      "label prevalence",
+      "permutation exact agreement of message and prediction",
+      "entropy",
+      "actual four-bit channel budget",
+      "parameters",
+      "wall time"
+    ],
+    "note": "Exact structured metrics refer to four predicates, not reconstruction of graphs or sets."
+  },
+  "analysis": {
+    "primary": "Curriculum minus uniform exact structured heldout accuracy; per independent seed average equally over architectures, reward objectives, and all heldout partitions in each domain. Two-sided sign-flip under exchangeability, Holm across graph and set, effect >=0.05, paired bootstrap 95% lower bound >0.",
+    "secondary": "Invariant versus flattened and sparse versus dense contrasts descriptive, plus per-split balanced metrics and intervention/control scores. No cherry-picking. Fixed pilot dataset and unchanged model/training settings, so uncertainty across training seeds only.",
+    "bootstrap_seed": 33801,
+    "bootstrap_draws": 10000
+  }
+}

@@ -1,0 +1,46 @@
+name: NEURA M3 graph set predicates confirm
+on:
+  push:
+    branches: [research/campaign-m-t]
+    paths:
+      - '.github/workflows/neura-m3-confirm.yml'
+      - 'research/NEURA_M/m3_confirm_config.json'
+      - 'research/NEURA_M/m3_inference.py'
+permissions:
+  contents: read
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Pin numerical runtime
+        run: |
+          python3 -m venv "$RUNNER_TEMP/neura-venv"
+          "$RUNNER_TEMP/neura-venv/bin/python" -m pip install --only-binary=:all: numpy==2.3.5
+          "$RUNNER_TEMP/neura-venv/bin/python" -m pip freeze
+      - name: Enforce predecessor qualification
+        run: |
+          python3 -c "import json; d=json.load(open('research/NEURA_M/evidence_ledger.json')); assert next(g for g in d['gates'] if g['gate_id']=='M2')['execution_status']=='VERIFIED'"
+      - name: Execute canonical graph and set confirm and independent audit
+        run: |
+          "$RUNNER_TEMP/neura-venv/bin/python" research/NEURA_M/m3_predicates.py research/NEURA_M/m3_confirm_config.json "$RUNNER_TEMP/neura-m3-confirm"
+          "$RUNNER_TEMP/neura-venv/bin/python" research/NEURA_M/verify_m3.py "$RUNNER_TEMP/neura-m3-confirm" research/NEURA_M/m3_confirm_config.json
+          "$RUNNER_TEMP/neura-venv/bin/python" research/NEURA_M/m3_inference.py research/NEURA_M/m3_confirm_config.json "$RUNNER_TEMP/neura-m3-confirm"
+          cd "$RUNNER_TEMP/neura-m3-confirm"
+          sha256sum *.json *.npz > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - name: Preserve canonical dataset, safe parameters, tapes and evaluations
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: neura-m3-confirm-evidence
+          path: ${{ runner.temp }}/neura-m3-confirm
+          retention-days: 90
+          if-no-files-found: warn

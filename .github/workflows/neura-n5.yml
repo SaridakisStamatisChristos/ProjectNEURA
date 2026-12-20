@@ -1,0 +1,90 @@
+name: NEURA N5 campaign qualification
+on:
+  push:
+    branches: [research/campaign-m-t]
+    paths:
+      - '.github/workflows/neura-n5.yml'
+      - 'research/NEURA_N/n5_qualification.py'
+      - 'research/NEURA_N/n5_adversarial.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  crossgate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Recover immutable N0-N4 confirmation evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p n0-data n1-data n2-data n3-data n4-data n5-evidence
+          gh run download 48195514019 --repo "$GITHUB_REPOSITORY" --name neura-n0-evidence --dir n0-data
+          gh run download 48196656909 --repo "$GITHUB_REPOSITORY" --name neura-n1-confirm-evidence --dir n1-data
+          gh run download 48327400833 --repo "$GITHUB_REPOSITORY" --pattern 'neura-n2-confirm-*' --dir n2-data
+          gh run download 48330499613 --repo "$GITHUB_REPOSITORY" --name neura-n3-evidence --dir n3-data
+          gh run download 48332187625 --repo "$GITHUB_REPOSITORY" --pattern 'neura-n4-observer-*' --dir n4-data
+          find n0-data n1-data n2-data n3-data n4-data -name SHA256SUMS -print0 | while IFS= read -r -d '' manifest; do (cd "$(dirname "$manifest")" && sha256sum -c SHA256SUMS); done
+          python research/NEURA_N/verify_n0.py n0-data
+      - name: Independent semantic qualification and engineered controls
+        run: |
+          python -m pip install --only-binary=:all: numpy==1.26.4
+          git rev-parse HEAD > n5-evidence/runtime.txt
+          python --version >> n5-evidence/runtime.txt
+          python -m pip freeze > n5-evidence/environment.txt
+          cp research/NEURA_N/n5_protocol.json n5-evidence/
+          python research/NEURA_N/n5_qualification.py --n0 n0-data/dataset.json --n1 n1-data --n2 n2-data --n3 n3-data --n4 n4-data --out n5-evidence
+          (cd n5-evidence && sha256sum * > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: neura-n5-crossgate
+          path: n5-evidence/
+          retention-days: 90
+  adversarial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Recover immutable N0 and N2 weights
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p n0-data n2-data n5-evidence
+          gh run download 48195514019 --repo "$GITHUB_REPOSITORY" --name neura-n0-evidence --dir n0-data
+          gh run download 48327400833 --repo "$GITHUB_REPOSITORY" --pattern 'neura-n2-confirm-*' --dir n2-data
+          find n0-data n2-data -name SHA256SUMS -print0 | while IFS= read -r -d '' manifest; do (cd "$(dirname "$manifest")" && sha256sum -c SHA256SUMS); done
+      - name: Exhaustive bounded frozen edits and reference replay
+        run: |
+          python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --only-binary=:all: numpy==1.26.4
+          git rev-parse HEAD > n5-evidence/runtime.txt
+          python --version >> n5-evidence/runtime.txt
+          python -m pip freeze > n5-evidence/environment.txt
+          cp research/NEURA_N/n5_protocol.json n5-evidence/
+          python research/NEURA_N/n5_adversarial.py --n0 n0-data/dataset.json --root n2-data --out n5-evidence
+          (cd n5-evidence && sha256sum * > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: neura-n5-adversarial
+          path: n5-evidence/
+          retention-days: 90

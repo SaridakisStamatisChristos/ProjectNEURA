@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "gate": "O1",
+  "qualification": "VERIFIED",
+  "scientific_outcome": "NOT_SUPPORTED",
+  "source_commit": "bdb28e7c22430e4cc90fa18f4a85f3041a361e7c",
+  "run_id": 48346667857,
+  "job_id": 148455538324,
+  "conclusion": "success",
+  "artifact": {
+    "id": 16306222981,
+    "name": "neura-o1-full-reproduction",
+    "size_in_bytes": 9447111,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16306222981",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16306222981/zip",
+    "expired": false,
+    "created_at": "2026-12-09T16:16:18Z",
+    "expires_at": "2027-03-09T16:15:19Z",
+    "updated_at": "2026-12-09T16:16:18Z",
+    "digest": "sha256:a201a63c7c5afaec63707416e85631e7e757608a775cf7c4d6b9225942eb2cf6",
+    "workflow_run": {
+      "id": 48346667857,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "bdb28e7c22430e4cc90fa18f4a85f3041a361e7c"
+    }
+  },
+  "archive_sha256_verified": true,
+  "manifest_entries_verified": 10,
+  "local_vs_ci": {
+    "primary_arrays_exact": 106,
+    "primary_arrays_total": 106,
+    "capacity_arrays_exact": 66,
+    "capacity_arrays_total": 66,
+    "max_prediction_absolute_difference": 0,
+    "max_median_metric_difference": 0,
+    "primary_raw_npz_sha256": "cdcb0278db0e11bf533ed7340de46fa8f6ee052a40e0588275bb4bdacc27c155",
+    "capacity_raw_npz_sha256": "f6acf981368148b5e54442c97959c74dbc300994a3d802a9ccbd5dcb6cc61b70",
+    "primary_summary_sha256": "45df70ae9992edd858aa152febc55c7eef78243bc4cd7738918013e674272316",
+    "capacity_summary_sha256": "0a26601bd3d1020e3515cf98e438d3f9db94d4ffd821d29b88a19f0c062e23ce",
+    "independent_metric_replay": "PASS"
+  },
+  "adversarial": {
+    "result": "PASS",
+    "poisoning": {
+      "learned": {
+        "poisoned_observer_and_heldout_targets_prediction_equal": true,
+        "representation_equal": true,
+        "seed": 7101
+      },
+      "opaque": {
+        "poisoned_observer_and_heldout_targets_prediction_equal": true,
+        "representation_equal": true,
+        "seed": 7101
+      },
+      "raw": {
+        "poisoned_observer_and_heldout_targets_prediction_equal": true,
+        "representation_equal": true,
+        "seed": 7101
+      }
+    },
+    "train_objects": 1536,
+    "heldout_objects": 2688,
+    "paired_seed_descriptive_wins": {
+      "primary_opaque": {
+        "prediction_wins": 5,
+        "intervention_wins": 5,
+        "n": 5
+      },
+      "primary_raw": {
+        "prediction_wins": 5,
+        "intervention_wins": 5,
+        "n": 5
+      },
+      "wide_opaque": {
+        "prediction_wins": 5,
+        "intervention_wins": 5,
+        "n": 5
+      },
+      "wide_raw": {
+        "prediction_wins": 5,
+        "intervention_wins": 5,
+        "n": 5
+      }
+    },
+    "audit_source_sha256": "4072fb06f72551d7bcfb9430f71d5c5c3f2f15c1f31957f87f9ff1e2db310cba",
+    "audit_result_sha256": "8e990753fd4f4ef0b89e3240fcd0734588fbf278b0a0ea794d5faa421443664b",
+    "scope": "Same runtime and one seed per poisoning arm; independent input indexing; no external provider independence."
+  },
+  "downloadable_local_archive": {
+    "name": "NEURA_O1_qualified_evidence.zip",
+    "sha256": "5174c659e7e4ec8ca58f3c5bb3867932ecdfcbdf69f38b7b1d186995848cdbed"
+  },
+  "limits": [
+    "Primary scientific outcome stays NOT_SUPPORTED; predictive advantage does not establish semantic factor abstraction.",
+    "Kinematic histories only, no visual invariance or external independent scientific attestation.",
+    "Capacity sensitivity uses same data and seeds; 0.55% trainable parameter difference, different architecture.",
+    "CI raw artifact expires 2027-03-09; retain/download or durably archive before expiry. All source, preregistration, compact results and checksums committed."
+  ]
+}

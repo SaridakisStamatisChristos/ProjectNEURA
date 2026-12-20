@@ -6,16 +6,14 @@
 | J | Causal replication, independent implementation, transfer and relational messages | Executed, conditional findings |
 | K | Generational transmission, relational complexity, noise and dialogue | Executed, conditional findings |
 | L | Interactive credit assignment, grounded abstraction, translation and noise | Executed, partial qualification |
-| M | Active grounding and adaptive interoperability | Next, not executed |
-| N–T | Productive grammar, concept formation, vocabulary growth, linguistic populations, hybrid channels, interoperability and scientific qualification | Proposed only |
+| M | Active grounding and adaptive interoperability | 6/6 executed. Published benchmark reproduction incomplete |
+| N | Productive grammar and composition | 6/6 executed. Productivity unsupported |
+| O | Grounded concepts | 6/6 executed. O2 negative, O3–O5 bounded |
+| O+ | Communication necessity and transfer | 8/8 executed locally, see [continuation](../CONTINUATION.md), outside denominator |
+| P | Open-ended vocabulary evolution | 6/6 executed, bounded adaptive allocation and structured transfer, P2 negative |
+| Q | Linguistic populations | 6/6 executed, Q3 and Q5 supported in finite naming games |
+| R | Hybrid channels | 6/6 executed, no primary advantage supported |
+| S | Cross-architecture interoperability | 6/6 executed, supervised alignment supported, unadapted advantage unsupported |
+| T | Independent qualification and publication | 5/6 verified, T1 partial. Internal draft only |
 
-## Campaign M
-
-1. M0: verify nested archive hashes and freeze historical evidence.
-2. M1: active anchor selection versus random selection; extend to nonbijective/nonpositional codes and unselected populations.
-3. M2: strictly reward-only interactive repair with matched directed and total bits, independent processes, and exact-expectation control.
-4. M3: graph and set predicates under new sizes and relations, architecture and reward controls.
-5. M4: matched rate–distortion curves, learned redundancy and noise sensitivity.
-6. M5: published benchmark acquisition, pinned reproduction, independent external verification where genuinely available.
-
-Record negative findings, seeds, configuration, raw messages, metrics and resource budgets. No empirical claim without executed evidence; no automatic promotion of a learned code to a complete language.
+See the [frozen v2.0 specification](MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md) for design requirements and the [ledger](../research/NEURA_M/evidence_ledger.json) for live execution status. Earlier reports describe their own checkpoints.

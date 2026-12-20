@@ -1,0 +1,154 @@
+{
+  "gate": "O5",
+  "source_commit": "c06d3f291a4633f282ea68b3274a24c378ae7122",
+  "preregistration_commit": "14ef323a959e38bf6712c895b9774f4037798a06",
+  "run_id": 48361404035,
+  "artifact_id": 16314085724,
+  "artifact_digest": "sha256:35eca96a6edc4a7f342e9e06f177dc4f183a5df6930c8d46a87a22fafb98045b",
+  "expires_at": "2027-03-09T17:25:16Z",
+  "input_o3_artifact": 16310528421,
+  "input_o4_artifact": 16311784751,
+  "manifest_entries": 31,
+  "summary_sha256": "d18d1939678123c12419b351e41e9c504a20f2353d588e73dfc676b025ff2cd2",
+  "verification_sha256": "6cd78f083288bb049cff0ee65971668d43101356210c3329d602ffff57db905f",
+  "manifest_sha256": "2726f414e90cf99751a5e081fdec14488a83f372711e467c50924b16832acea6",
+  "scientific_outcome": "SUPPORTED_BOUNDED",
+  "seeds": {
+    "pilot": 5,
+    "confirmation": 20
+  },
+  "new_fits": 50,
+  "poison_repeat_fits": 50,
+  "verification": {
+    "ci": "PASS",
+    "archive_and_manifest": "PASS",
+    "git_blob_source_match": "PASS",
+    "independent_scalar_checks": 547755,
+    "max_abs_error": 9.823912516804256e-14,
+    "new_unique_latent_identities": 22400,
+    "prior_latent_identities": 35200,
+    "local_full_reexecution_exact_arrays": 3150,
+    "nonexact_arrays": 0
+  },
+  "supported_contrasts": 5,
+  "total_contrasts": 5,
+  "confirmation_contrasts": [
+    {
+      "name": "deconfounded_reversal",
+      "mean": 0.18825128743465608,
+      "median": 0.19483857379360273,
+      "ci": [
+        0.17816329332725422,
+        0.19776197523874647
+      ],
+      "positive": 20,
+      "p": 9.5367431640625e-7,
+      "holm": 0.00000476837158203125
+    },
+    {
+      "name": "deconfounded_independent",
+      "mean": 0.09055509543531584,
+      "median": 0.08703413931839502,
+      "ci": [
+        0.08244664594965721,
+        0.09998603308528868
+      ],
+      "positive": 20,
+      "p": 9.5367431640625e-7,
+      "holm": 0.00000476837158203125
+    },
+    {
+      "name": "frozen_o3_extrapolation",
+      "mean": 0.18898949701385223,
+      "median": 0.18966106285760603,
+      "ci": [
+        0.18359659350498073,
+        0.19442657047249506
+      ],
+      "positive": 20,
+      "p": 9.5367431640625e-7,
+      "holm": 0.00000476837158203125
+    },
+    {
+      "name": "frozen_o4_class_reversal",
+      "mean": 0.116015625,
+      "median": 0.11796874999999996,
+      "ci": [
+        0.09648437499999996,
+        0.135546875
+      ],
+      "positive": 20,
+      "p": 9.5367431640625e-7,
+      "holm": 0.00000476837158203125
+    },
+    {
+      "name": "frozen_o4_energy_reversal",
+      "mean": 0.008289699999795017,
+      "median": 0.008399342147848776,
+      "ci": [
+        0.00773878014884323,
+        0.008817235217170956
+      ],
+      "positive": 20,
+      "p": 9.5367431640625e-7,
+      "holm": 0.00000476837158203125
+    }
+  ],
+  "median": {
+    "train_corr": 0.9997091249342372,
+    "deconfounded_train_corr": -0.0007567077969442719,
+    "columns": [
+      "spurious",
+      "deconfounded",
+      "frozen_o3",
+      "no_coupling"
+    ],
+    "iid_mse": [
+      0.0021336003073504388,
+      0.00307626910573315,
+      0.00310835159871103,
+      0.05644502397597452
+    ],
+    "reversal_mse": [
+      0.22134817490269357,
+      0.0040518005172380505,
+      0.003178747521852406,
+      0.0590822270585175
+    ],
+    "independent_mse": [
+      0.10035353235099183,
+      0.0036901573950621092,
+      0.003121719149672777,
+      0.05667801948201772
+    ],
+    "extrapolation_mse": [
+      0.24158429190023478,
+      0.0042092654449073326,
+      0.0032161033641684047,
+      0.21423107079072842
+    ],
+    "reversal_class": 0.91796875,
+    "reversal_energy": 0.0020229103935513228,
+    "reversal_constant_energy": 0.011627238832782822,
+    "alias_pair_mse": [
+      0.12087693422887044,
+      0.06095636770512586,
+      0.06035775179091839,
+      0.05717009065834129
+    ]
+  },
+  "alias": {
+    "outcome": "REFUTED_WITH_WITNESS: universal identifiability under masked observations",
+    "theorem_status": "PROVED",
+    "novelty": "UNCHECKED",
+    "proof": "research/NEURA_O/o5_alias_theorem.md",
+    "pairs": 3200,
+    "minimum_positive_pair_mse_bound": 0.000017618826171769377,
+    "median_bound": 0.05717009065834129,
+    "unit_cross_action_sign_accuracy_ceiling": 0.5,
+    "bound_and_equality": "PASS"
+  },
+  "limitations": [
+    "Fourfold sensor-noise stress in same controlled linear world. Nuisance reversal also shifts mass composition relative to IID; matched within-split comparisons isolate train-control effect, not pure reversal effect relative to IID. Permutation preserves nuisance marginal but does not guarantee sample independence. O3/O4 weights frozen, O5 fresh data but paired prior model lineages. Exact alias theorem conditional on balanced opposite signs and no extra correlated information; does not prohibit learning with additional observations. No unrestricted concept or language claim, novelty unchecked, no proof-assistant certificate or external provider independence. CI artifacts expire March 2027."
+  ]
+}

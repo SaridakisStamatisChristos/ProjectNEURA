@@ -1,0 +1,255 @@
+{
+  ".github/workflows/neura-m2-confirm.yml": {
+    "ref": "7f8a16d196525ca962a8e1da846cb4fbfd380c2e",
+    "gate": "M2",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "\"$RUNNER_TEMP/neura-venv/bin/python\" -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-m1-confirm.yml": {
+    "ref": "eeb39e34269c24069cb0d086a14a775ea4656d5d",
+    "gate": "M1",
+    "lines": [
+      "runs-on: ubuntu-latest"
+    ]
+  },
+  ".github/workflows/neura-m1-pilot.yml": {
+    "ref": "eeb39e34269c24069cb0d086a14a775ea4656d5d",
+    "gate": "M1",
+    "lines": [
+      "runs-on: ubuntu-latest"
+    ]
+  },
+  ".github/workflows/neura-m0.yml": {
+    "ref": "000fbf5c229bcca7f82a895b50be5fdda60bb34f",
+    "gate": "M0",
+    "lines": [
+      "runs-on: ubuntu-latest"
+    ]
+  },
+  ".github/workflows/neura-m4-confirm.yml": {
+    "ref": "1450fc47cb742de3a0be934ecdfef93663a409ee",
+    "gate": "M4",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "\"$RUNNER_TEMP/neura-venv/bin/python\" -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-m3-pilot.yml": {
+    "ref": "8289f4a8479a4500d3cac87fa8bb38e812d13921",
+    "gate": "M3",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "\"$RUNNER_TEMP/neura-venv/bin/python\" -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-m2-pilot.yml": {
+    "ref": "7f8a16d196525ca962a8e1da846cb4fbfd380c2e",
+    "gate": "M2",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "\"$RUNNER_TEMP/neura-venv/bin/python\" -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-m3-confirm.yml": {
+    "ref": "8289f4a8479a4500d3cac87fa8bb38e812d13921",
+    "gate": "M3",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "\"$RUNNER_TEMP/neura-venv/bin/python\" -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-n0.yml": {
+    "ref": "482e66323c9226cca4b63700898f9c088d18f2fd",
+    "gate": "N0",
+    "lines": [
+      "runs-on: ubuntu-latest"
+    ]
+  },
+  ".github/workflows/neura-m4-pilot.yml": {
+    "ref": "1450fc47cb742de3a0be934ecdfef93663a409ee",
+    "gate": "M4",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "\"$RUNNER_TEMP/neura-venv/bin/python\" -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-m5.yml": {
+    "ref": "b6c21792882892c93474d68b24ad47f3feed4fe8",
+    "gate": "M5",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4 scipy==1.12.0 editdistance==0.8.1",
+      "runs-on: ubuntu-latest",
+      "\"$RUNNER_TEMP/neura-venv/bin/python\" -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-m5-zero.yml": {
+    "ref": "b6c21792882892c93474d68b24ad47f3feed4fe8",
+    "gate": "M5",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4 scipy==1.12.0 editdistance==0.8.1"
+    ]
+  },
+  ".github/workflows/neura-n1-confirm.yml": {
+    "ref": "715fd9c2d4b6a12ed368ee360e4f94634de3de77",
+    "gate": "N1",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4"
+    ]
+  },
+  ".github/workflows/neura-n2-confirm.yml": {
+    "ref": "2e505e702a747f6f1e5f98fc464e2525539a5dfe",
+    "gate": "N2",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4",
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4"
+    ]
+  },
+  ".github/workflows/neura-n1-pilot.yml": {
+    "ref": "715fd9c2d4b6a12ed368ee360e4f94634de3de77",
+    "gate": "N1",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4"
+    ]
+  },
+  ".github/workflows/neura-n2-pilot.yml": {
+    "ref": "2e505e702a747f6f1e5f98fc464e2525539a5dfe",
+    "gate": "N2",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4"
+    ]
+  },
+  ".github/workflows/neura-n5.yml": {
+    "ref": "0486640ac9536753e4a654391521b95d12f89c66",
+    "gate": "N5",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: numpy==1.26.4",
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4"
+    ]
+  },
+  ".github/workflows/neura-n3.yml": {
+    "ref": "6796d8d08da87b70b6fa993994cf49cb06a2a29b",
+    "gate": "N3",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==1.26.4"
+    ]
+  },
+  ".github/workflows/neura-n4.yml": {
+    "ref": "a687afd9ab077589578ed93440cdcc0e9e6afc7b",
+    "gate": "N4",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: numpy==1.26.4",
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: numpy==1.26.4"
+    ]
+  },
+  ".github/workflows/neura-o0.yml": {
+    "ref": "8ad72268656033aea283b90c9a5ee50fc1127895",
+    "gate": "O0",
+    "lines": [
+      "runs-on: ubuntu-latest",
+      "python-version: '3.11'",
+      "python -m pip install --only-binary=:all: numpy==1.26.4"
+    ]
+  },
+  ".github/workflows/neura-o1-confirm.yml": {
+    "ref": "f9559e8f520e02520208b896091913b188f68487",
+    "gate": "O1",
+    "lines": [
+      "runs-on: ubuntu-24.04",
+      "python-version: '3.13.5'",
+      "python -m pip install --only-binary=:all: torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-o2-confirm.yml": {
+    "ref": "bac4eff3c7d0a92da191454f463c56afa2467cea",
+    "gate": "O2",
+    "lines": [
+      "runs-on: ubuntu-24.04",
+      "python-version: '3.13.5'",
+      "python -m pip install --only-binary=:all: torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-o1.yml": {
+    "ref": "f9559e8f520e02520208b896091913b188f68487",
+    "gate": "O1",
+    "lines": [
+      "runs-on: ubuntu-24.04",
+      "python-version: '3.13.5'",
+      "python -m pip install --only-binary=:all: torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-o2.yml": {
+    "ref": "bac4eff3c7d0a92da191454f463c56afa2467cea",
+    "gate": "O2",
+    "lines": [
+      "runs-on: ubuntu-24.04",
+      "python-version: '3.13.5'",
+      "python -m pip install --only-binary=:all: torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu",
+      "python -m pip install --only-binary=:all: numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-o3.yml": {
+    "ref": "a2a29a91ac3a8212a8585e2ad81cedfba33ef922",
+    "gate": "O3",
+    "lines": [
+      "runs-on: ubuntu-24.04",
+      "python-version: '3.13.5'",
+      "python -m pip install numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-o5.yml": {
+    "ref": "c06d3f291a4633f282ea68b3274a24c378ae7122",
+    "gate": "O5",
+    "lines": [
+      "runs-on: ubuntu-24.04",
+      "python-version: '3.13.5'",
+      "python -m pip install numpy==2.3.5"
+    ]
+  },
+  ".github/workflows/neura-o4.yml": {
+    "ref": "5371bb1f6a6d50079ae88d0aefeee687b26750f0",
+    "gate": "O4",
+    "lines": [
+      "runs-on: ubuntu-24.04",
+      "python-version: '3.13.5'",
+      "python -m pip install numpy==2.3.5"
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "run_id": 48174157939,
+  "job_id": 147859615836,
+  "summary": {
+    "gate": "M3",
+    "phase": "pilot",
+    "cases": 80,
+    "total_exposures": 1843200,
+    "exact_message_evaluations": 29491200,
+    "dataset_sha256": "e2ef4b9fee94617454804528efa3bc753353602e2457abd1bcafef0264987edc",
+    "config_sha256": "e473a8becc5675ab714980b042edfe9cdfa83e839280b0ca0e00846f58adc822",
+    "source_sha256": "4979bb728eb78e5177802b0139e17c5e77ac52231f385b7544b5be077b231fb1",
+    "dataset_source_sha256": "fd29e73d85922612f545bf755e274af2cfa8886f4a6fe39fcefdbe5851a93944",
+    "cases_sha256": "3c6a06f555dfb5852366e5b2540e9113130a886706cd3946966aaf02c0d77391",
+    "commit": "1ba42f5692405417967d21c268f074c599c8bd10",
+    "duration_seconds": 30.437491857999998,
+    "dataset_counts": {
+      "graph": {
+        "motif": 10,
+        "relation": 320,
+        "size": 320,
+        "train": 100
+      },
+      "set": {
+        "motif": 44,
+        "size": 320,
+        "train": 320
+      }
+    },
+    "summary": {
+      "graph": {
+        "invariant/curriculum/sparse_exact": {
+          "motif": {
+            "exact": 0.2,
+            "balanced_mean": 0.655,
+            "bit_accuracy": 0.7350000000000001
+          },
+          "relation": {
+            "exact": 0.20375000000000001,
+            "balanced_mean": 0.7005244888371521,
+            "bit_accuracy": 0.67890625
+          },
+          "size": {
+            "exact": 0.24937499999999999,
+            "balanced_mean": 0.7292661462675256,
+            "bit_accuracy": 0.72
+          },
+          "train": {
+            "exact": 0.324,
+            "balanced_mean": 0.7361303412647622,
+            "bit_accuracy": 0.7605000000000001
+          }
+        },
+        "invariant/curriculum/dense_bit": {
+          "motif": {
+            "exact": 0.28,
+            "balanced_mean": 0.6866666666666666,
+            "bit_accuracy": 0.7699999999999999
+          },
+          "relation": {
+            "exact": 0.16,
+            "balanced_mean": 0.6897798377875523,
+            "bit_accuracy": 0.6646875
+          },
+          "size": {
+            "exact": 0.23125,
+            "balanced_mean": 0.7139840637159843,
+            "bit_accuracy": 0.7115625
+          },
+          "train": {
+            "exact": 0.29600000000000004,
+            "balanced_mean": 0.7231706512290496,
+            "bit_accuracy": 0.754
+          }
+        },
+        "invariant/uniform/sparse_exact": {
+          "motif": {
+            "exact": 0.24,
+            "balanced_mean": 0.6916666666666667,
+            "bit_accuracy": 0.745
+          },
+          "relation": {
+            "exact": 0.29874999999999996,
+            "balanced_mean": 0.7463165616169124,
+            "bit_accuracy": 0.7474999999999999
+          },
+          "size": {
+            "exact": 0.31062500000000004,
+            "balanced_mean": 0.7569652290259485,
+            "bit_accuracy": 0.7756249999999999
+          },
+          "train": {
+            "exact": 0.39399999999999996,
+            "balanced_mean": 0.789573312021464,
+            "bit_accuracy": 0.8149999999999998
+          }
+        },
+        "invariant/uniform/dense_bit": {
+          "motif": {
+            "exact": 0.16,
+            "balanced_mean": 0.7383333333333333,
+            "bit_accuracy": 0.7
+          },
+          "relation": {
+            "exact": 0.28375000000000006,
+            "balanced_mean": 0.7488028484021775,
+            "bit_accuracy": 0.72265625
+          },
+          "size": {
+            "exact": 0.283125,
+            "balanced_mean": 0.756304440010992,
+            "bit_accuracy": 0.76109375
+          },
+          "train": {
+            "exact": 0.35400000000000004,
+            "balanced_mean": 0.7904067152059084,
+            "bit_accuracy": 0.799
+          }
+        },
+        "flattened/curriculum/sparse_exact": {
+          "motif": {
+            "exact": 0.24,
+            "balanced_mean": 0.5983333333333334,
+            "bit_accuracy": 0.74
+          },
+          "relation": {
+            "exact": 0.16312500000000002,
+            "balanced_mean": 0.6343742614231015,
+            "bit_accuracy": 0.634375
+          },
+          "size": {
+            "exact": 0.17875,
+            "balanced_mean": 0.6479675896244705,
+            "bit_accuracy": 0.64625
+          },
+          "train": {
+            "exact": 0.29,
+            "balanced_mean": 0.683774211681881,
+            "bit_accuracy": 0.7224999999999999
+          }
+        },
+        "flattened/curriculum/dense_bit": {
+          "motif": {
+            "exact": 0.3,
+            "balanced_mean": 0.5883333333333333,
+            "bit_accuracy": 0.7699999999999999
+          },
+          "relation": {
+            "exact": 0.109375,
+            "balanced_mean": 0.6328373872716343,
+            "bit_accuracy": 0.6103124999999999
+          },
+          "size": {
+            "exact": 0.15875,
+            "balanced_mean": 0.6500008798616725,
+            "bit_accuracy": 0.6384375000000001
+          },
+          "train": {
+            "exact": 0.26599999999999996,
+            "balanced_mean": 0.673598734651153,
+            "bit_accuracy": 0.7230000000000001
+          }
+        },
+        "flattened/uniform/sparse_exact": {
+          "motif": {
+            "exact": 0.2,
+            "balanced_mean": 0.6916666666666667,
+            "bit_accuracy": 0.725
+          },
+          "relation": {
+            "exact": 0.265,
+            "balanced_mean": 0.7042528135521997,
+            "bit_accuracy": 0.728125
+          },
+          "size": {
+            "exact": 0.27125000000000005,
+            "balanced_mean": 0.7144463057881492,
+            "bit_accuracy": 0.75078125
+          },
+          "train": {
+            "exact": 0.33799999999999997,
+            "balanced_mean": 0.7648022552907039,
+            "bit_accuracy": 0.7855
+          }
+        },
+        "flattened/uniform/dense_bit": {
+          "motif": {
+            "exact": 0.1,
+            "balanced_mean": 0.6366666666666667,
+            "bit_accuracy": 0.635
+          },
+          "relation": {
+            "exact": 0.196875,
+            "balanced_mean": 0.704452742157327,
+            "bit_accuracy": 0.67109375
+          },
+          "size": {
+            "exact": 0.22562499999999996,
+            "balanced_mean": 0.7149204754685566,
+            "bit_accuracy": 0.7193750000000001
+          },
+          "train": {
+            "exact": 0.3,
+            "balanced_mean": 0.7532696776498164,
+            "bit_accuracy": 0.7615000000000001
+          }
+        }
+      },
+      "set": {
+        "invariant/curriculum/sparse_exact": {
+          "motif": {
+            "exact": 0.1772727272727273,
+            "balanced_mean": 0.7674571883711668,
+            "bit_accuracy": 0.6852272727272728
+          },
+          "size": {
+            "exact": 0.34562499999999996,
+            "balanced_mean": 0.787499853375379,
+            "bit_accuracy": 0.78828125
+          },
+          "train": {
+            "exact": 0.369375,
+            "balanced_mean": 0.7974527421776253,
+            "bit_accuracy": 0.7982812499999999
+          }
+        },
+        "invariant/curriculum/dense_bit": {
+          "motif": {
+            "exact": 0.17272727272727273,
+            "balanced_mean": 0.7768583481549958,
+            "bit_accuracy": 0.6988636363636364
+          },
+          "size": {
+            "exact": 0.3275,
+            "balanced_mean": 0.7785701560627956,
+            "bit_accuracy": 0.77734375
+          },
+          "train": {
+            "exact": 0.350625,
+            "balanced_mean": 0.7924498891791874,
+            "bit_accuracy": 0.7925000000000001
+          }
+        },
+        "invariant/uniform/sparse_exact": {
+          "motif": {
+            "exact": 0.17272727272727273,
+            "balanced_mean": 0.7658297022512709,
+            "bit_accuracy": 0.7
+          },
+          "size": {
+            "exact": 0.3575,
+            "balanced_mean": 0.7810583802345918,
+            "bit_accuracy": 0.79
+          },
+          "train": {
+            "exact": 0.37750000000000006,
+            "balanced_mean": 0.7969857394480917,
+            "bit_accuracy": 0.8020312500000001
+          }
+        },
+        "invariant/uniform/dense_bit": {
+          "motif": {
+            "exact": 0.09999999999999999,
+            "balanced_mean": 0.7432801780761933,
+            "bit_accuracy": 0.6761363636363636
+          },
+          "size": {
+            "exact": 0.2975,
+            "balanced_mean": 0.7598617062437275,
+            "bit_accuracy": 0.7582812500000001
+          },
+          "train": {
+            "exact": 0.3175,
+            "balanced_mean": 0.7739171470834613,
+            "bit_accuracy": 0.7775000000000001
+          }
+        },
+        "flattened/curriculum/sparse_exact": {
+          "motif": {
+            "exact": 0.17272727272727273,
+            "balanced_mean": 0.7201246281069177,
+            "bit_accuracy": 0.6772727272727274
+          },
+          "size": {
+            "exact": 0.27125,
+            "balanced_mean": 0.6918129972103204,
+            "bit_accuracy": 0.7125
+          },
+          "train": {
+            "exact": 0.30812500000000004,
+            "balanced_mean": 0.7403944199442918,
+            "bit_accuracy": 0.74375
+          }
+        },
+        "flattened/curriculum/dense_bit": {
+          "motif": {
+            "exact": 0.1318181818181818,
+            "balanced_mean": 0.6890261672171855,
+            "bit_accuracy": 0.6375
+          },
+          "size": {
+            "exact": 0.23125,
+            "balanced_mean": 0.6893438758544957,
+            "bit_accuracy": 0.6795312499999999
+          },
+          "train": {
+            "exact": 0.266875,
+            "balanced_mean": 0.7330402236262407,
+            "bit_accuracy": 0.7234375
+          }
+        },
+        "flattened/uniform/sparse_exact": {
+          "motif": {
+            "exact": 0.17272727272727273,
+            "balanced_mean": 0.7363850821093072,
+            "bit_accuracy": 0.6852272727272727
+          },
+          "size": {
+            "exact": 0.2725,
+            "balanced_mean": 0.7091450566893428,
+            "bit_accuracy": 0.7201562499999999
+          },
+          "train": {
+            "exact": 0.31375000000000003,
+            "balanced_mean": 0.7526309004770603,
+            "bit_accuracy": 0.7548437499999999
+          }
+        },
+        "flattened/uniform/dense_bit": {
+          "motif": {
+            "exact": 0.11363636363636362,
+            "balanced_mean": 0.6971948719750743,
+            "bit_accuracy": 0.6738636363636364
+          },
+          "size": {
+            "exact": 0.23812499999999998,
+            "balanced_mean": 0.686902078479514,
+            "bit_accuracy": 0.69171875
+          },
+          "train": {
+            "exact": 0.265625,
+            "balanced_mean": 0.7356231335544635,
+            "bit_accuracy": 0.7345312500000001
+          }
+        }
+      }
+    },
+    "limitations": [
+      "Centralized exact model-assisted expectation, not independent reward-only agents.",
+      "Supplied graph local descriptors and set membership; no concept discovery claim.",
+      "Directed asymmetric relation-family transfer, not invention of new predicate meanings.",
+      "Four predicates only, not graph reconstruction.",
+      "Parameter counts approximate, actual counts logged; curriculum changes training distribution.",
+      "Some motif predicates may have only one class; balanced accuracy undefined per such predicate."
+    ]
+  },
+  "audit": {
+    "result": "PASS",
+    "canonical_records": 1434,
+    "cases": 80,
+    "training_feature_events_audited": 1843200,
+    "frozen_eval_replays": 114720,
+    "metric_groups_checked": 1400,
+    "finite_difference_checks": 1200,
+    "max_gradient_error": 8.763115775557717e-12,
+    "scope": "independent semantic/feature/split/metric/frozen model reference; first-step numerical gradients; not full independent optimizer trajectory or external replication"
+  },
+  "artifact": {
+    "id": 16223588170,
+    "name": "neura-m3-pilot-evidence",
+    "size_in_bytes": 17470069,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16223588170",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16223588170/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:15:06Z",
+    "expires_at": "2027-03-08T22:14:17Z",
+    "updated_at": "2026-12-08T22:15:06Z",
+    "digest": "sha256:c8e5cb3527c2834bf86872cdb2a84d886ce1334efe823e683719be1ec1d6b886",
+    "workflow_run": {
+      "id": 48174157939,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "1ba42f5692405417967d21c268f074c599c8bd10"
+    }
+  },
+  "case_records": [
+    "m3_pilot_graph_cases.json",
+    "m3_pilot_set_cases.json"
+  ]
+}

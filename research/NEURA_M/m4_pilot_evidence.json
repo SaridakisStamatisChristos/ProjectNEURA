@@ -1,0 +1,98 @@
+{
+  "run_id": 48175617338,
+  "job_id": 147864717838,
+  "summary": {
+    "gate": "M4",
+    "phase": "pilot",
+    "cases": 150,
+    "engineered_control_cases": 150,
+    "no_channel_trainmode": {
+      "train": {
+        "exact_accuracy": 0.020833333333333332,
+        "attribute_distortion": 0.75,
+        "bit_error": 0.5,
+        "corruption_rate": 0,
+        "transmitted_bits": 0,
+        "erasure_rate": 0
+      },
+      "test": {
+        "exact_accuracy": 0,
+        "attribute_distortion": 0.75,
+        "bit_error": 0.49999999999999994,
+        "corruption_rate": 0,
+        "transmitted_bits": 0,
+        "erasure_rate": 0
+      },
+      "full": {
+        "exact_accuracy": 0.015625,
+        "attribute_distortion": 0.75,
+        "bit_error": 0.49999999999999994,
+        "corruption_rate": 0,
+        "transmitted_bits": 0,
+        "erasure_rate": 0
+      }
+    },
+    "exposures": 1152000,
+    "config_sha256": "9604f315a6d6b85c4c48ce41ae87a55a16356341d3ce56792080cea1410821a8",
+    "source_sha256": "efb0687c475f6b14be9859570794e43639b7ef20b7bd2cd05c975aba84612c38",
+    "cases_sha256": "a45f6375a812a9d7b7d656a2ebfbb241dfffac68b34fe20faf6de768039fd861",
+    "controls_sha256": "d28af3c49cb472ed5fbf3919d3ac90f19dffc1293c844b65ae708e4d4bb37936",
+    "commit": "c8cacdcc63cf34e0acbbab041c2d86bbd59d1f2b",
+    "duration_seconds": 19.193384371000008,
+    "training_columns": [
+      "state",
+      "sent_index",
+      "mask_index",
+      "received_index",
+      "pred_a",
+      "pred_b",
+      "pred_c",
+      "p_correct_a",
+      "p_correct_b",
+      "p_correct_c"
+    ],
+    "limitations": [
+      "Model-assisted decoder supervision; not strict reward-only.",
+      "Categorical and quantized latent parameter counts not matched; identical cases and wire budget.",
+      "For 12-bit noisy evaluation common 512 masks across states and arms, Monte Carlo estimate.",
+      "Adaptive engineered allocation uses assumed known noise and uniform prior, no test label fit.",
+      "No interactive retransmission or universal robustness claim."
+    ]
+  },
+  "audit": {
+    "result": "PASS",
+    "cases": 150,
+    "engineered_control_cases": 150,
+    "training_events_audited": 1152000,
+    "frozen_eval_replays": 3281280,
+    "finite_difference_checks": 1800,
+    "max_gradient_error": 3.092702829943228e-11,
+    "analytic_vs_exact_control_checks": 260,
+    "common_mask_plans": 75,
+    "scope": "independent reference code; same runner; local gradient and frozen replay, not independent full optimizer trajectory"
+  },
+  "artifact": {
+    "id": 16223884091,
+    "name": "neura-m4-pilot-evidence",
+    "size_in_bytes": 56891403,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16223884091",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16223884091/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:22:53Z",
+    "expires_at": "2027-03-08T22:22:14Z",
+    "updated_at": "2026-12-08T22:22:53Z",
+    "digest": "sha256:6bd3e93669b7c5a2ee6f1977716c440cfe84ba19e24449b5e32ef26562606352",
+    "workflow_run": {
+      "id": 48175617338,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "c8cacdcc63cf34e0acbbab041c2d86bbd59d1f2b"
+    }
+  },
+  "case_records": [
+    "m4_pilot_categorical_cases.json",
+    "m4_pilot_quantized_latent_cases.json",
+    "m4_pilot_controls.json"
+  ]
+}

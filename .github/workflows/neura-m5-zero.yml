@@ -1,0 +1,35 @@
+name: NEURA M5 zero-symbol convention sensitivity
+on:
+  push:
+    branches: [research/campaign-m-t]
+    paths:
+      - '.github/workflows/neura-m5-zero.yml'
+      - 'research/NEURA_M/m5_zero_sensitivity.py'
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - run: |
+          git clone --quiet https://github.com/facebookresearch/EGG.git "$RUNNER_TEMP/egg"
+          git -C "$RUNNER_TEMP/egg" checkout --detach ed1f587d1ed0ef2c3a1d771ccd63027376dc9b2c
+          python -m pip install --only-binary=:all: torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --only-binary=:all: numpy==1.26.4 scipy==1.12.0 editdistance==0.8.1
+          PYTHONPATH="$RUNNER_TEMP/egg" python research/NEURA_M/m5_zero_sensitivity.py research/NEURA_M/m5_primary_evidence.json "$RUNNER_TEMP/m5-zero.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: neura-m5-zero-sensitivity
+          path: ${{ runner.temp }}/m5-zero.json
+          retention-days: 90

@@ -1,0 +1,550 @@
+{
+  "schema": 1,
+  "source_commit": "0486640ac9536753e4a654391521b95d12f89c66",
+  "run_id": 48334039639,
+  "jobs": [
+    {
+      "id": 148410008760,
+      "name": "adversarial",
+      "conclusion": "success"
+    },
+    {
+      "id": 148410009434,
+      "name": "crossgate",
+      "conclusion": "success"
+    }
+  ],
+  "crossgate": {
+    "schema": 1,
+    "result": "PASS",
+    "truth_table_rows": 1002,
+    "replays": [
+      {
+        "gate": "N1",
+        "cases": 120,
+        "semantic_replays": 97200,
+        "metric_checks": 3360,
+        "heldout_by_arm": {
+          "fixed_assisted": {
+            "success": 1,
+            "n": 6400
+          },
+          "fixed_reward": {
+            "success": 0,
+            "n": 6400
+          },
+          "no_channel_assisted": {
+            "success": 2,
+            "n": 6400
+          },
+          "random_fixed_assisted": {
+            "success": 2,
+            "n": 6400
+          },
+          "variable_assisted": {
+            "success": 2,
+            "n": 6400
+          },
+          "variable_reward": {
+            "success": 0,
+            "n": 6400
+          }
+        },
+        "alias_by_arm": {
+          "fixed_assisted": {
+            "pairs": 800,
+            "same_message": 720,
+            "both_semantically_correct": 1,
+            "same_prediction_denotation": 800
+          },
+          "fixed_reward": {
+            "pairs": 800,
+            "same_message": 710,
+            "both_semantically_correct": 1,
+            "same_prediction_denotation": 62
+          },
+          "no_channel_assisted": {
+            "pairs": 800,
+            "same_message": 800,
+            "both_semantically_correct": 0,
+            "same_prediction_denotation": 720
+          },
+          "random_fixed_assisted": {
+            "pairs": 800,
+            "same_message": 0,
+            "both_semantically_correct": 1,
+            "same_prediction_denotation": 694
+          },
+          "variable_assisted": {
+            "pairs": 800,
+            "same_message": 702,
+            "both_semantically_correct": 1,
+            "same_prediction_denotation": 791
+          },
+          "variable_reward": {
+            "pairs": 800,
+            "same_message": 683,
+            "both_semantically_correct": 2,
+            "same_prediction_denotation": 80
+          }
+        }
+      },
+      {
+        "gate": "N2",
+        "cases": 120,
+        "semantic_replays": 97200,
+        "metric_checks": 3360,
+        "heldout_by_arm": {
+          "attention": {
+            "success": 8,
+            "n": 6400
+          },
+          "holistic": {
+            "success": 0,
+            "n": 6400
+          },
+          "no_channel": {
+            "success": 0,
+            "n": 6400
+          },
+          "random": {
+            "success": 0,
+            "n": 6400
+          },
+          "recurrent": {
+            "success": 4,
+            "n": 6400
+          },
+          "tree": {
+            "success": 2,
+            "n": 6400
+          }
+        },
+        "alias_by_arm": {
+          "attention": {
+            "pairs": 800,
+            "same_message": 65,
+            "both_semantically_correct": 9,
+            "same_prediction_denotation": 91
+          },
+          "holistic": {
+            "pairs": 800,
+            "same_message": 0,
+            "both_semantically_correct": 1,
+            "same_prediction_denotation": 3
+          },
+          "no_channel": {
+            "pairs": 800,
+            "same_message": 800,
+            "both_semantically_correct": 0,
+            "same_prediction_denotation": 800
+          },
+          "random": {
+            "pairs": 800,
+            "same_message": 0,
+            "both_semantically_correct": 0,
+            "same_prediction_denotation": 599
+          },
+          "recurrent": {
+            "pairs": 800,
+            "same_message": 92,
+            "both_semantically_correct": 4,
+            "same_prediction_denotation": 112
+          },
+          "tree": {
+            "pairs": 800,
+            "same_message": 9,
+            "both_semantically_correct": 4,
+            "same_prediction_denotation": 25
+          }
+        }
+      },
+      {
+        "gate": "N3",
+        "cases": 120,
+        "semantic_replays": 23040,
+        "metric_checks": 5760,
+        "heldout_by_arm": {
+          "attention": {
+            "success": 0,
+            "n": 3840
+          },
+          "holistic": {
+            "success": 0,
+            "n": 3840
+          },
+          "no_channel": {
+            "success": 0,
+            "n": 3840
+          },
+          "random": {
+            "success": 0,
+            "n": 3840
+          },
+          "recurrent": {
+            "success": 0,
+            "n": 3840
+          },
+          "tree": {
+            "success": 0,
+            "n": 3840
+          }
+        },
+        "alias_by_arm": {}
+      }
+    ],
+    "observer": {
+      "cases": 120,
+      "heldout_semantic_checks": 153600,
+      "pair_checks": 23040,
+      "result": "PASS"
+    },
+    "leakage": {
+      "train": 380,
+      "clean_heldout": 320,
+      "clean_canonical_lookup_exact": 0,
+      "clean_semantic_key_oracle_exact": 0,
+      "deliberately_contaminated_canonical_lookup_exact": 320,
+      "alias_count": 40,
+      "alias_canonical_lookup_exact": 0,
+      "alias_semantic_key_oracle_exact": 40,
+      "full_universe_index_oracle": {
+        "bits": 10,
+        "rows": 1002,
+        "exact": 1002,
+        "side_information": "full test vocabulary known in advance; deliberately invalid emergence comparator"
+      },
+      "N3_depth_common_support_with_training": 0
+    },
+    "engineered": {
+      "groups": {
+        "N3_depth4": {
+          "n": 96,
+          "full_exact": 96,
+          "full_bits": 5972,
+          "frame_bits": 2304,
+          "overflow": 96
+        },
+        "N3_depth5": {
+          "n": 96,
+          "full_exact": 96,
+          "full_bits": 7360,
+          "frame_bits": 2304,
+          "overflow": 96
+        },
+        "alias_diagnostic": {
+          "n": 40,
+          "full_exact": 40,
+          "full_bits": 876,
+          "frame_bits": 960,
+          "fixed_exact": 37,
+          "overflow": 3
+        },
+        "composition": {
+          "n": 80,
+          "full_exact": 80,
+          "full_bits": 2096,
+          "frame_bits": 1920,
+          "fixed_exact": 37,
+          "overflow": 43
+        },
+        "depth4": {
+          "n": 80,
+          "full_exact": 80,
+          "full_bits": 5448,
+          "frame_bits": 1920,
+          "overflow": 80
+        },
+        "depth5": {
+          "n": 80,
+          "full_exact": 80,
+          "full_bits": 6164,
+          "frame_bits": 1920,
+          "overflow": 80
+        },
+        "dev": {
+          "n": 70,
+          "full_exact": 70,
+          "full_bits": 1932,
+          "frame_bits": 1680,
+          "fixed_exact": 14,
+          "overflow": 56
+        },
+        "shape": {
+          "n": 80,
+          "full_exact": 80,
+          "full_bits": 3056,
+          "frame_bits": 1920,
+          "overflow": 79,
+          "fixed_exact": 1
+        },
+        "train": {
+          "n": 380,
+          "full_exact": 380,
+          "full_bits": 9828,
+          "frame_bits": 9120,
+          "fixed_exact": 114,
+          "overflow": 266
+        }
+      },
+      "full_roundtrip": 1002,
+      "fixed_roundtrip": 203,
+      "fixed_overflow": 799,
+      "nonoverflow_collisions": 0,
+      "single_bit_tests": 4872,
+      "single_bit_outcomes": {
+        "invalid": 3861,
+        "valid": 1011,
+        "valid_changed_semantics": 1000,
+        "valid_same_semantics": 11
+      },
+      "malformed_rejections": 6,
+      "scope": "Hand-engineered typed grammar, not emergent; overflow counted as unsuccessful under 24-bit cap."
+    },
+    "common_support": {
+      "attention": {
+        "shared_strata": 11,
+        "dev_rows": 69,
+        "test_rows": 103,
+        "common_weight": 54,
+        "dev_exact": 0.0023148148148148147,
+        "test_exact": 0.003518518518518518,
+        "dev_agreement": 0.453215663580247,
+        "test_agreement": 0.41031359548849267
+      },
+      "holistic": {
+        "shared_strata": 11,
+        "dev_rows": 69,
+        "test_rows": 103,
+        "common_weight": 54,
+        "dev_exact": 0,
+        "test_exact": 0,
+        "dev_agreement": 0.19686856995884774,
+        "test_agreement": 0.19174592287761014
+      },
+      "no_channel": {
+        "shared_strata": 11,
+        "dev_rows": 69,
+        "test_rows": 103,
+        "common_weight": 54,
+        "dev_exact": 0,
+        "test_exact": 0,
+        "dev_agreement": 0.21906464334705075,
+        "test_agreement": 0.20410093735711016
+      },
+      "random": {
+        "shared_strata": 11,
+        "dev_rows": 69,
+        "test_rows": 103,
+        "common_weight": 54,
+        "dev_exact": 0,
+        "test_exact": 0,
+        "dev_agreement": 0.21339056069958845,
+        "test_agreement": 0.20260516689529035
+      },
+      "recurrent": {
+        "shared_strata": 11,
+        "dev_rows": 69,
+        "test_rows": 103,
+        "common_weight": 54,
+        "dev_exact": 0.0013888888888888887,
+        "test_exact": 0.0006481481481481482,
+        "dev_agreement": 0.45058020404663923,
+        "test_agreement": 0.41528887555250726
+      },
+      "tree": {
+        "shared_strata": 11,
+        "dev_rows": 69,
+        "test_rows": 103,
+        "common_weight": 54,
+        "dev_exact": 0.004768518518518518,
+        "test_exact": 0,
+        "dev_agreement": 0.46785150891632377,
+        "test_agreement": 0.41303512231367173
+      }
+    }
+  },
+  "adversarial": {
+    "result": "PASS",
+    "cases": 100,
+    "targets": 1600,
+    "single_symbol_edits": 89600,
+    "reference_semantic_checks": 89600,
+    "new_training_events": 0,
+    "armstats": {
+      "recurrent": {
+        "targets": 320,
+        "original_exact": 0,
+        "originally_wrong": 320,
+        "exact_preserved_all": 0,
+        "exact_flip_if_originally_correct": 0,
+        "any_correct_edit_if_originally_wrong": 2,
+        "edit_exact_total": 10,
+        "edits": 17920,
+        "nearest_donor_collision": 288,
+        "nearest_donor_target_exact": 0,
+        "nearest_donor_own_exact": 0,
+        "nearest_donor_distance_sum": 39,
+        "mean_original_agreement": 0.3578125,
+        "mean_worst_edit_agreement": 0.20072337962962966,
+        "mean_best_edit_agreement": 0.4792534722222223,
+        "mean_donor_target_agreement": 0.3592881944444445
+      },
+      "attention": {
+        "targets": 320,
+        "original_exact": 0,
+        "originally_wrong": 320,
+        "exact_preserved_all": 0,
+        "exact_flip_if_originally_correct": 0,
+        "any_correct_edit_if_originally_wrong": 3,
+        "edit_exact_total": 5,
+        "edits": 17920,
+        "nearest_donor_collision": 194,
+        "nearest_donor_target_exact": 0,
+        "nearest_donor_own_exact": 0,
+        "nearest_donor_distance_sum": 173,
+        "mean_original_agreement": 0.3402199074074074,
+        "mean_worst_edit_agreement": 0.16145833333333331,
+        "mean_best_edit_agreement": 0.47034143518518523,
+        "mean_donor_target_agreement": 0.342650462962963
+      },
+      "tree": {
+        "targets": 320,
+        "original_exact": 0,
+        "originally_wrong": 320,
+        "exact_preserved_all": 0,
+        "exact_flip_if_originally_correct": 0,
+        "any_correct_edit_if_originally_wrong": 8,
+        "edit_exact_total": 25,
+        "edits": 17920,
+        "nearest_donor_collision": 104,
+        "nearest_donor_target_exact": 1,
+        "nearest_donor_own_exact": 0,
+        "nearest_donor_distance_sum": 375,
+        "mean_original_agreement": 0.3355034722222222,
+        "mean_worst_edit_agreement": 0.13967013888888885,
+        "mean_best_edit_agreement": 0.4962384259259259,
+        "mean_donor_target_agreement": 0.34314236111111107
+      },
+      "holistic": {
+        "targets": 320,
+        "original_exact": 0,
+        "originally_wrong": 320,
+        "exact_preserved_all": 0,
+        "exact_flip_if_originally_correct": 0,
+        "any_correct_edit_if_originally_wrong": 4,
+        "edit_exact_total": 4,
+        "edits": 17920,
+        "nearest_donor_collision": 320,
+        "nearest_donor_target_exact": 0,
+        "nearest_donor_own_exact": 0,
+        "nearest_donor_distance_sum": 0,
+        "mean_original_agreement": 0.16898148148148148,
+        "mean_worst_edit_agreement": 0,
+        "mean_best_edit_agreement": 0.47743055555555547,
+        "mean_donor_target_agreement": 0.16898148148148148
+      },
+      "random": {
+        "targets": 320,
+        "original_exact": 0,
+        "originally_wrong": 320,
+        "exact_preserved_all": 0,
+        "exact_flip_if_originally_correct": 0,
+        "any_correct_edit_if_originally_wrong": 0,
+        "edit_exact_total": 0,
+        "edits": 17920,
+        "nearest_donor_collision": 0,
+        "nearest_donor_target_exact": 0,
+        "nearest_donor_own_exact": 0,
+        "nearest_donor_distance_sum": 1389,
+        "mean_original_agreement": 0.2555266203703704,
+        "mean_worst_edit_agreement": 0.1945601851851852,
+        "mean_best_edit_agreement": 0.3040509259259259,
+        "mean_donor_target_agreement": 0.2583622685185185
+      }
+    },
+    "scope": "Exhaustive single-symbol edit set on prospectively fixed 16 heldout rows per seed-arm; not global robustness or evidence of useful original communication."
+  },
+  "local_audit": {
+    "result": "PASS",
+    "N1_confirm_semantic_replays": 97200,
+    "N1_metric_checks": 3360,
+    "engineered_full_roundtrips": 1002,
+    "engineered_fixed_roundtrips": 203,
+    "engineered_bit_flip_checks": 4872,
+    "adversarial_cases": 100,
+    "adversarial_targets": 1600,
+    "independent_receiver_edit_replays": 89600,
+    "prediction_mismatches": 0,
+    "edit_semantic_success": {
+      "attention": 5,
+      "holistic": 4,
+      "random": 0,
+      "recurrent": 10,
+      "tree": 25
+    },
+    "audit_source_sha256": "90847a2832fa3624c0243b480f04d7eb83f9371b41fea6ba01501d485a8c844f",
+    "audit_result_sha256": "4a8ec380a74d87cf6d4114b12579638dbebdc15a8457fe751d9177bf575218fe",
+    "torch": "2.10.0+cpu",
+    "scope": "Same weights, independent explicit local GRU receiver, separate semantic vector parser and typed codec; no external scientific replication."
+  },
+  "dimensions": {
+    "positional_semantics": {
+      "outcome": "PARTIAL_TASK_INFORMATION_ONLY",
+      "evidence": [
+        "N4 supervised type probe accuracy 92–97% learned arms; exact denotation zero",
+        "N2 alias/source same message rates recurrent 92/800, attention 65/800, tree 9/800; no-channel 800/800 but no both-correct"
+      ],
+      "limit": "Discrimination/invariance does not by itself establish semantics."
+    },
+    "systematic_productivity": {
+      "outcome": "NOT_SUPPORTED",
+      "evidence": [
+        "N2 learned arms exact compositional/shape heldout 0.125%,0.25%,0.03125%; all preregistered contrasts fail",
+        "N5 clean identity lookup 0/320 vs contaminated 320/320; full-universe index 1002/1002 uses prohibited test vocabulary"
+      ],
+      "limit": "Finite supervised model-assisted architecture, low training success; no universal impossibility claim."
+    },
+    "recursive_extrapolation": {
+      "outcome": "NOT_SUPPORTED",
+      "evidence": [
+        "N3 all 23,040 predictions zero exact semantics; 48 novel pair types per seed-arm; zero joint correct",
+        "N5 fixed hand-engineered 24-bit grammar overflows all depth4/5 stress cases; full variable code roundtrips 1002/1002"
+      ],
+      "limit": "Only depths 4 and 5, fixed capacity and 24-bit limit; no train depth common support."
+    },
+    "observer_interpretation": {
+      "outcome": "NOT_SUPPORTED",
+      "evidence": [
+        "N4 tree predictive saving 6.398 bits/message and attention 4.340, but cost-inclusive differences -5.542 and -2.608; recurrent not significant",
+        "All semantic probe exact contrast deltas zero; mean rank stability near zero"
+      ],
+      "limit": "Conditional statistical predictability and supervised denotation probes do not demonstrate a productive symbolic grammar."
+    }
+  },
+  "archive": {
+    "name": "NEURA_Campaign_N_Verified_Evidence.zip",
+    "sha256": "e7f31fd781f5952b64e0600f20766c26160beee1428fe816f53dced44a036b29",
+    "bytes": 89735869,
+    "nested_original_artifacts": 23,
+    "manifest_entries": 33,
+    "location": "Downloadable chat artifact, not committed to repository and not a release. Local audit scripts/results included. GitHub raw artifact expiry remains unresolved unless bundle independently retained."
+  },
+  "artifacts": [
+    {
+      "id": 16300633270,
+      "name": "neura-n5-crossgate",
+      "digest": "sha256:e9a7eccf2970f5d9618f73855107bf979fa75ad9e7f78520b9ab1dacacc01141",
+      "size_in_bytes": 24576,
+      "expires_at": "2027-03-09T15:15:41Z"
+    },
+    {
+      "id": 16298494226,
+      "name": "neura-n5-adversarial",
+      "digest": "sha256:0a0c6001b60510c5131d50be3b5274c1a1772e90e53f7eac389535aa3279a3e9",
+      "size_in_bytes": 264461,
+      "expires_at": "2027-03-09T15:15:41Z"
+    }
+  ],
+  "scope": "Campaign N execution qualified, not a successful emergent productive-grammar discovery. Qualification and deliberate positive controls passed; N1–N4 learned hypotheses not supported. No external attestation."
+}

@@ -1,0 +1,247 @@
+{
+  "7401": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.251953125,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.23046875
+  },
+  "7402": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 0.75,
+    "utility": 0.6187499999999999,
+    "never": 0.4375,
+    "always": 0.6,
+    "request": 0.875,
+    "corrupt_error": 0.25,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.2431640625,
+    "confusion": [
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.26171875
+  },
+  "7403": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.251953125,
+    "confusion": [
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        128,
+        0,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 0.6666666666666666,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.244140625
+  },
+  "7404": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 0.75,
+    "utility": 0.6468749999999999,
+    "never": 0.5,
+    "always": 0.6,
+    "request": 0.6875,
+    "corrupt_error": 0.25,
+    "cyclic": 0.25,
+    "deleted": 0.25,
+    "shuffled": 0.224609375,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.2421875
+  },
+  "7405": {
+    "learned1": 0.25,
+    "learned1_hold_seen": 0.3333333333333333,
+    "learned1_hold_new": 0.0,
+    "learned2": 0.5,
+    "learned2_hold_seen": 0.6666666666666666,
+    "learned2_hold_new": 0.0,
+    "learned4": 1.0,
+    "utility": 0.8499999999999998,
+    "never": 0.5625,
+    "always": 0.85,
+    "request": 1.0,
+    "corrupt_error": 0.0,
+    "cyclic": 0.0,
+    "deleted": 0.25,
+    "shuffled": 0.248046875,
+    "confusion": [
+      [
+        128,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0,
+        0
+      ]
+    ],
+    "learned4_hold_seen": 1.0,
+    "learned4_hold_new": 0.0,
+    "learned8": 1.0,
+    "learned8_hold_seen": 1.0,
+    "learned8_hold_new": 0.0,
+    "nuisance4": 0.26171875
+  }
+}

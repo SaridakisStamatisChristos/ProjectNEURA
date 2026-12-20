@@ -1,0 +1,556 @@
+{
+  "run_id": 48172859324,
+  "job_id": 147855097783,
+  "summary": {
+    "gate": "M2",
+    "phase": "confirmation",
+    "cases": 320,
+    "sampled_cases": 280,
+    "sampled_exposures": 6451200,
+    "exact_case_exposures": 921600,
+    "exact_path_count": 17510400,
+    "commit": "7f8a16d196525ca962a8e1da846cb4fbfd380c2e",
+    "config_sha256": "eaf8221b99dd8efb8a38672917c8289614e128eb2ed4b8af1d0b3a81ada48b49",
+    "source_sha256": "45ab6b1acc1e0f2130560ed02f8abbd9cd97492ecd5843871d51685329aad852",
+    "cases_sha256": "013964e0926d4a84cb847c35e4c1240c6904076437565a43abfe07a651218eba",
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "duration_seconds": 196.571873578,
+    "wire_columns": [
+      "state",
+      "query",
+      "sent_qtoken",
+      "received_qtoken",
+      "sent_a1_or_message",
+      "received_a1_or_message",
+      "continue",
+      "sent_a2",
+      "received_a2",
+      "guess",
+      "reward",
+      "forward_bits",
+      "reverse_bits"
+    ],
+    "summary": {
+      "modular": {
+        "one_way32": {
+          "normal": {
+            "accuracy": 0.528125,
+            "forward_bits": 5,
+            "reverse_bits": 0,
+            "mean_total_bits": 5
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.528125,
+            "forward_bits": 5,
+            "reverse_bits": 0,
+            "mean_total_bits": 5
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 5,
+            "reverse_bits": 0,
+            "mean_total_bits": 5
+          }
+        },
+        "direction_dummy4": {
+          "normal": {
+            "accuracy": 0.490625,
+            "forward_bits": 2,
+            "reverse_bits": 3,
+            "mean_total_bits": 5
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.490625,
+            "forward_bits": 2,
+            "reverse_bits": 3,
+            "mean_total_bits": 5
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 2,
+            "reverse_bits": 3,
+            "mean_total_bits": 5
+          }
+        },
+        "fixed_questions": {
+          "normal": {
+            "accuracy": 0.7708333333333333,
+            "forward_bits": 1.796875,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.796875
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.25416666666666665,
+            "forward_bits": 1.7208333333333332,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.720833333333333
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 1.8,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.8
+          }
+        },
+        "random_questions": {
+          "normal": {
+            "accuracy": 0.37395833333333334,
+            "forward_bits": 1.1645833333333333,
+            "reverse_bits": 2.7416666666666667,
+            "mean_total_bits": 3.90625
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.2677083333333333,
+            "forward_bits": 1.1572916666666666,
+            "reverse_bits": 2.7416666666666667,
+            "mean_total_bits": 3.8989583333333337
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.24791666666666665,
+            "forward_bits": 1.196875,
+            "reverse_bits": 2.76875,
+            "mean_total_bits": 3.965625
+          }
+        },
+        "frozen_questions": {
+          "normal": {
+            "accuracy": 0.36979166666666663,
+            "forward_bits": 1.1104166666666666,
+            "reverse_bits": 2.7,
+            "mean_total_bits": 3.8104166666666663
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.24166666666666664,
+            "forward_bits": 1.0958333333333332,
+            "reverse_bits": 2.7,
+            "mean_total_bits": 3.7958333333333334
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 1.05,
+            "reverse_bits": 2.7,
+            "mean_total_bits": 3.75
+          }
+        },
+        "learned_questions": {
+          "normal": {
+            "accuracy": 0.5,
+            "forward_bits": 1.5135416666666666,
+            "reverse_bits": 2.966666666666667,
+            "mean_total_bits": 4.480208333333334
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.259375,
+            "forward_bits": 1.4270833333333335,
+            "reverse_bits": 2.966666666666667,
+            "mean_total_bits": 4.39375
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 1.55,
+            "reverse_bits": 2.966666666666667,
+            "mean_total_bits": 4.516666666666667
+          }
+        },
+        "no_channel": {
+          "normal": {
+            "accuracy": 0.25,
+            "forward_bits": 0,
+            "reverse_bits": 0,
+            "mean_total_bits": 0
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.25,
+            "forward_bits": 0,
+            "reverse_bits": 0,
+            "mean_total_bits": 0
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 0,
+            "reverse_bits": 0,
+            "mean_total_bits": 0
+          }
+        },
+        "exact_expectation": {
+          "normal": {
+            "accuracy": 0.9572916666666667,
+            "forward_bits": 1.9708333333333332,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.970833333333333
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.24479166666666666,
+            "forward_bits": 1.9666666666666668,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.966666666666667
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 1.9666666666666668,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.966666666666667
+          }
+        }
+      },
+      "pair_equality": {
+        "one_way32": {
+          "normal": {
+            "accuracy": 0.4416666666666667,
+            "forward_bits": 5,
+            "reverse_bits": 0,
+            "mean_total_bits": 5
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.4416666666666667,
+            "forward_bits": 5,
+            "reverse_bits": 0,
+            "mean_total_bits": 5
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 5,
+            "reverse_bits": 0,
+            "mean_total_bits": 5
+          }
+        },
+        "direction_dummy4": {
+          "normal": {
+            "accuracy": 0.4333333333333333,
+            "forward_bits": 2,
+            "reverse_bits": 3,
+            "mean_total_bits": 5
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.4333333333333333,
+            "forward_bits": 2,
+            "reverse_bits": 3,
+            "mean_total_bits": 5
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 2,
+            "reverse_bits": 3,
+            "mean_total_bits": 5
+          }
+        },
+        "fixed_questions": {
+          "normal": {
+            "accuracy": 0.7520833333333333,
+            "forward_bits": 1.7708333333333333,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.770833333333334
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.2375,
+            "forward_bits": 1.7,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.7
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 1.6666666666666667,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.666666666666666
+          }
+        },
+        "random_questions": {
+          "normal": {
+            "accuracy": 0.340625,
+            "forward_bits": 1.2489583333333334,
+            "reverse_bits": 2.7583333333333333,
+            "mean_total_bits": 4.007291666666666
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.2635416666666667,
+            "forward_bits": 1.19375,
+            "reverse_bits": 2.746875,
+            "mean_total_bits": 3.940625
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.26458333333333334,
+            "forward_bits": 1.13125,
+            "reverse_bits": 2.7270833333333333,
+            "mean_total_bits": 3.8583333333333334
+          }
+        },
+        "frozen_questions": {
+          "normal": {
+            "accuracy": 0.3385416666666667,
+            "forward_bits": 1.009375,
+            "reverse_bits": 2.7,
+            "mean_total_bits": 3.709375
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.27604166666666663,
+            "forward_bits": 1.0354166666666667,
+            "reverse_bits": 2.7,
+            "mean_total_bits": 3.7354166666666666
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 0.9666666666666666,
+            "reverse_bits": 2.7,
+            "mean_total_bits": 3.6666666666666665
+          }
+        },
+        "learned_questions": {
+          "normal": {
+            "accuracy": 0.4916666666666667,
+            "forward_bits": 1.653125,
+            "reverse_bits": 2.9833333333333334,
+            "mean_total_bits": 4.636458333333334
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.2635416666666667,
+            "forward_bits": 1.6197916666666667,
+            "reverse_bits": 2.9833333333333334,
+            "mean_total_bits": 4.603125
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 1.65,
+            "reverse_bits": 2.9833333333333334,
+            "mean_total_bits": 4.633333333333334
+          }
+        },
+        "no_channel": {
+          "normal": {
+            "accuracy": 0.25,
+            "forward_bits": 0,
+            "reverse_bits": 0,
+            "mean_total_bits": 0
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.25,
+            "forward_bits": 0,
+            "reverse_bits": 0,
+            "mean_total_bits": 0
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 0,
+            "reverse_bits": 0,
+            "mean_total_bits": 0
+          }
+        },
+        "exact_expectation": {
+          "normal": {
+            "accuracy": 0.9270833333333334,
+            "forward_bits": 1.9666666666666668,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.966666666666667
+          },
+          "query_cyclic_corruption": {
+            "accuracy": 0.221875,
+            "forward_bits": 1.9604166666666667,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.960416666666666
+          },
+          "constant_forward_answer": {
+            "accuracy": 0.25,
+            "forward_bits": 1.95,
+            "reverse_bits": 3,
+            "mean_total_bits": 4.95
+          }
+        }
+      }
+    },
+    "limitations": [
+      "Process boundary is not security sandbox; trusted worker code, shared OS/filesystem/timing; no peer-private data in interface",
+      "Factorized Alpha features and tabular Beta architecture supplied; no language grammar claim",
+      "Equal maximum total bits, not equal realized bits; one-way and dialogue directional allocations differ",
+      "Exact marginalization is centralized model-assisted, unequal path compute",
+      "Random question control samples at evaluation; other policies greedy"
+    ]
+  },
+  "audit": {
+    "result": "PASS",
+    "cases": 320,
+    "training_events_audited": 6451200,
+    "frozen_eval_events_replayed": 184320,
+    "metrics_checked": 14400,
+    "interface_rejections": 560,
+    "finite_difference_checks": 400,
+    "max_gradient_error": 5.5505303997651506e-12,
+    "oracles": {
+      "modular": {
+        "full_grid_oneway32_optimum": 0.8333333333333334,
+        "full_grid_interactive_engineered": 1,
+        "test_no_channel_bayes": 0.25,
+        "train_no_channel_bayes": 0.25
+      },
+      "pair_equality": {
+        "full_grid_oneway32_optimum": 0.8333333333333334,
+        "full_grid_interactive_engineered": 1,
+        "test_no_channel_bayes": 0.25,
+        "train_no_channel_bayes": 0.25
+      }
+    },
+    "scope": "independent reference code, same runner; OS side channels and external independence not qualified"
+  },
+  "inference": {
+    "method": "exact two-sided sign-flip under paired sign-exchangeability; Holm two geometries; percentile paired bootstrap; secondary unadjusted descriptive",
+    "result": {
+      "modular": {
+        "primary": {
+          "integer_differences": [
+            1,
+            4,
+            0,
+            -3,
+            2,
+            0,
+            -6,
+            -7,
+            -6,
+            -6,
+            3,
+            -2,
+            1,
+            -2,
+            8,
+            -1,
+            0,
+            -7,
+            -4,
+            -2
+          ],
+          "n": 20,
+          "effect": -0.028125,
+          "ci95": [
+            -0.06250000000000001,
+            0.008333333333333333
+          ],
+          "p_exact": 0.162322998046875,
+          "p_holm": 0.162322998046875,
+          "supported": false
+        },
+        "direction_matched_secondary": {
+          "integer_differences": [
+            2,
+            2,
+            5,
+            -1,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            -6,
+            4,
+            -2,
+            2,
+            2,
+            11,
+            0,
+            0,
+            -4,
+            -2,
+            -2
+          ],
+          "n": 20,
+          "effect": 0.009375,
+          "ci95": [
+            -0.020833333333333336,
+            0.04270833333333333
+          ],
+          "p_exact": 0.645751953125
+        }
+      },
+      "pair_equality": {
+        "primary": {
+          "integer_differences": [
+            5,
+            0,
+            1,
+            12,
+            11,
+            -3,
+            7,
+            3,
+            3,
+            4,
+            -4,
+            8,
+            3,
+            -4,
+            -4,
+            -6,
+            -1,
+            7,
+            4,
+            2
+          ],
+          "n": 20,
+          "effect": 0.05,
+          "ci95": [
+            0.004166666666666671,
+            0.09583333333333331
+          ],
+          "p_exact": 0.054813385009765625,
+          "p_holm": 0.10962677001953125,
+          "supported": false
+        },
+        "direction_matched_secondary": {
+          "integer_differences": [
+            4,
+            1,
+            4,
+            10,
+            11,
+            -1,
+            9,
+            2,
+            4,
+            -2,
+            1,
+            6,
+            3,
+            -6,
+            1,
+            -2,
+            1,
+            7,
+            0,
+            3
+          ],
+          "n": 20,
+          "effect": 0.05833333333333333,
+          "ci95": [
+            0.020833333333333336,
+            0.096875
+          ],
+          "p_exact": 0.010044097900390625
+        }
+      }
+    },
+    "primary_supported_any": false
+  },
+  "artifact": {
+    "id": 16221334915,
+    "name": "neura-m2-confirm-evidence",
+    "size_in_bytes": 159181335,
+    "url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16221334915",
+    "archive_download_url": "https://api.github.com/repos/SaridakisStamatisChristos/ProjectNEURA/actions/artifacts/16221334915/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:11:04Z",
+    "expires_at": "2027-03-08T22:07:24Z",
+    "updated_at": "2026-12-08T22:11:04Z",
+    "digest": "sha256:9fd39dc9d629098e7377830860d0140baae459279e84b06fef3e6d1a52c48247",
+    "workflow_run": {
+      "id": 48172859324,
+      "repository_id": 1488989173,
+      "head_repository_id": 1488989173,
+      "head_branch": "research/campaign-m-t",
+      "head_sha": "7f8a16d196525ca962a8e1da846cb4fbfd380c2e"
+    }
+  },
+  "case_records": [
+    "m2_confirm_modular_cases.json",
+    "m2_confirm_pair_equality_cases.json"
+  ],
+  "raw_event_location": "artifact; exact tapes, raw wire, frozen evaluations, models and SHA256SUMS; retention 90 days"
+}

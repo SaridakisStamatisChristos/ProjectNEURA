@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "gate": "N1",
+  "dataset_sha256": "6ffb4501249ab66d9d2f2ae7e99a58da7c54f81cec3d5114e22db258b342e276",
+  "pilot_seeds": [
+    6201,
+    6202,
+    6203,
+    6204,
+    6205
+  ],
+  "confirm_seeds": [
+    6301,
+    6302,
+    6303,
+    6304,
+    6305,
+    6306,
+    6307,
+    6308,
+    6309,
+    6310,
+    6311,
+    6312,
+    6313,
+    6314,
+    6315,
+    6316,
+    6317,
+    6318,
+    6319,
+    6320
+  ],
+  "reserved_replication_seeds": [
+    6401,
+    6402,
+    6403,
+    6404,
+    6405,
+    6406,
+    6407,
+    6408,
+    6409,
+    6410
+  ],
+  "arms": [
+    "variable_reward",
+    "fixed_reward",
+    "variable_assisted",
+    "fixed_assisted",
+    "random_fixed_assisted",
+    "no_channel_assisted"
+  ],
+  "model": {
+    "embedding": 24,
+    "hidden": 48,
+    "encoder": "single-layer GRU on prefix tokens",
+    "sender": "autoregressive GRU categorical policy",
+    "receiver": "autoregressive GRU prefix reconstruction, unconstrained grammar",
+    "alphabet": 8,
+    "eos": 0,
+    "max_message_symbols": 8,
+    "max_output_tokens": 26
+  },
+  "training": {
+    "steps": 96,
+    "batch": 32,
+    "learning_rate": 0.003,
+    "gradient_clip": 2,
+    "optimizer": "Adam",
+    "device": "CPU",
+    "threads": 1,
+    "sampling": "paired train indices drawn with replacement; separate sender and receiver generators; seeds retained",
+    "reward_only": "shared scalar uint8 round(255*(0.5 exact-prefix-with-EOS + 0.5 aligned fraction over max target/predicted length)); no target teacher forcing, peer gradients, labels or states",
+    "assisted": "teacher-forced receiver cross entropy over actual target tokens including EOS; sender only sees per-example quantized exp(-mean CE) scalar; no differentiation across wire",
+    "feedback": "8 bits per scalar delivered to each learning recipient, receiver supervised targets separately counted as 5 bits/token; communication bits counted separately",
+    "baseline": "leave-one-out scalar reward baseline; log probability sum including EOS; no centralized entropy",
+    "model_selection": "last step fixed; no test-dependent tuning"
+  },
+  "wire": {
+    "bits_per_symbol": 3,
+    "variable": "EOS=0 transmitted; at most 8 symbols, length inferred from EOS or exhausted cap. Internal padding not transmitted",
+    "fixed": "all 8 symbols data, no EOS, exactly 8 symbols",
+    "no_channel": "zero symbols",
+    "random_fixed": "uniform random, independent of input",
+    "corruption": "none",
+    "framing": "fixed episode schedule, no timing or silence channel; no length field beyond EOS or cap"
+  },
+  "primary": {
+    "metric": "seed mean exact denotation accuracy equally weighting composition, shape, depth4, depth5",
+    "contrasts": [
+      [
+        "variable_reward",
+        "fixed_reward"
+      ],
+      [
+        "variable_assisted",
+        "fixed_assisted"
+      ]
+    ],
+    "threshold_pp": 5,
+    "interval": "paired percentile bootstrap 10000 resamples",
+    "test": "two-sided exact paired sign-flip p-values with Holm across two contrasts",
+    "decision": "delta>=5pp, CI lower>0, Holm p<.05; report rate separately (equal cap, not actual rate)"
+  },
+  "secondary": [
+    "exact canonical reconstruction",
+    "valid typed parse",
+    "per-token aligned accuracy",
+    "semantic agreement by assignment among all predictions with invalid counted zero",
+    "per-split depth, aliases and train/dev",
+    "mean realized wire bits and message entropy",
+    "random/no-channel controls; variable length savings descriptive"
+  ],
+  "verification": [
+    "N0 dataset digest and splits",
+    "all train and frozen evaluation records wire audit, termination, clean equals received",
+    "independent prefix stack semantic metrics",
+    "manual recurrent reference frozen greedy sender and receiver; compare saved weights",
+    "full seed and arm coverage"
+  ],
+  "scope": "Single-process trusted training with separate model and optimizer objects and detached symbols; no process-isolation claim. Model-assisted has supervised receiver. Finite environment grammar is given as observation and target, not assigned to messages. No claim of novel language. Pilot code fixes only, confirmatory config frozen before evaluation."
+}
