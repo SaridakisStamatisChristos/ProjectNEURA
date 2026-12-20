@@ -2,16 +2,16 @@
   "schema": "NEURA-continuation-v2.2",
   "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
   "branch": "research/campaign-m-t",
-  "verified_evidence_parent": "b9647e2b847dea866388f5c62f8efe1131a033cc",
+  "verified_evidence_parent": "0a692a913e5f8406770886b91593540df9133eaa",
   "historical_release": "research-v1.3",
   "historical_archive_sha256": "0fff0987c05933a3368f9e74f2bd40f0cc8ddea3286cde02a2abe7b732122017",
   "gate_count": 48,
-  "verified_count": 30,
+  "verified_count": 36,
   "partial_count": 0,
   "blocked_count": 0,
-  "pending_count": 18,
-  "last_verified": "Q5",
-  "next_gate": "R0",
+  "pending_count": 12,
+  "last_verified": "R5",
+  "next_gate": "S0",
   "ledger": "research/NEURA_M/evidence_ledger.json",
   "gates": [
     {
@@ -608,6 +608,138 @@
         50656530069
       ],
       "source_commit": "b9647e2b847dea866388f5c62f8efe1131a033cc"
+    },
+    {
+      "gate": "R0",
+      "status": "VERIFIED",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_R/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "run_ids": [
+        50657521517
+      ],
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa"
+    },
+    {
+      "gate": "R1",
+      "status": "VERIFIED",
+      "outcome": "NOT_SUPPORTED",
+      "preregistration": "research/NEURA_R/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "run_ids": [
+        50657521517
+      ],
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa"
+    },
+    {
+      "gate": "R2",
+      "status": "VERIFIED",
+      "outcome": "NOT_SUPPORTED",
+      "preregistration": "research/NEURA_R/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "run_ids": [
+        50657521517
+      ],
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa"
+    },
+    {
+      "gate": "R3",
+      "status": "VERIFIED",
+      "outcome": "NOT_SUPPORTED",
+      "preregistration": "research/NEURA_R/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "run_ids": [
+        50657521517
+      ],
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa"
+    },
+    {
+      "gate": "R4",
+      "status": "VERIFIED",
+      "outcome": "NOT_SUPPORTED",
+      "preregistration": "research/NEURA_R/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "run_ids": [
+        50657521517
+      ],
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa"
+    },
+    {
+      "gate": "R5",
+      "status": "VERIFIED",
+      "outcome": "NOT_TESTED",
+      "preregistration": "research/NEURA_R/PROTOCOL.md",
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "run_ids": [
+        50657521517
+      ],
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa"
     }
   ],
   "artifacts": [
@@ -1197,14 +1329,14 @@
       "volume": "N-O"
     }
   ],
-  "scope": "M0–Q5 verified, O+ tracked separately. Q3 and Q5 supported with bounded paired transmission.",
+  "scope": "M0–R5 verified, O+ tracked separately. R1–R4 primary advantages unsupported.",
   "limits": [
     "External independent scientific replication not established; no attested independent provider dependency roots.",
     "Source artifacts expire March 2027. See docs/EVIDENCE.md for verified private backup volumes.",
     "No merge to main, release creation/publication, force push or alteration of historical research.",
     "M5 primary fixture mismatch preserved, exploratory zero omission explains discrepancy; no complete learned benchmark reproduction."
   ],
-  "next_action": "R0: preregister bit-exact codec, headers, quantization, saturation and error tests for matched discrete, latent and hybrid channels.",
+  "next_action": "S0: preregister the architecture and interface matrix, independent initialization and observable-wire compatibility tests.",
   "governing_specification": "docs/MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md",
   "recovery": {
     "baseline": "2b265d51c190f25ff24670db028955bb0b0115d9",
@@ -1312,6 +1444,24 @@
     "sha256": "0e9c2fb66ef3700dc90ac3aa91c9bba4e20780032fc58efa84d7261ab003f3f5",
     "manifest": "research/NEURA_Q/SHA256SUMS",
     "location": "Private evidence backup with 150 observer traces and associated scores",
+    "status": "Local and GitHub replay passed"
+  },
+  "campaign_r": {
+    "protocol": "5f948d625fc76d9669bab81741450e6b9ae25880",
+    "source": "0a692a913e5f8406770886b91593540df9133eaa",
+    "ci": 50657521517,
+    "pilot": [
+      10101,
+      10105
+    ],
+    "confirm": [
+      10111,
+      10130
+    ],
+    "archive": "NEURA-Campaign-R.zip",
+    "sha256": "81f5a48c7001e7f35e37c6edc6b4b5f3891bb3b58bbea7ae402a9029d50a7dc8",
+    "manifest": "research/NEURA_R/SHA256SUMS",
+    "location": "Private evidence backup with 25 seed states, raw wires and N0/O4 dependencies",
     "status": "Local and GitHub replay passed"
   }
 }

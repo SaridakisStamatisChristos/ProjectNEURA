@@ -1104,97 +1104,221 @@
       "gate_id": "R0",
       "predecessor_gate": "Q5",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "R0: preregister bit-exact codec, headers, quantization, saturation and error tests for matched discrete, latent and hybrid channels."
+      "limitations": [
+        "Fixed boundaries and no framing"
+      ],
+      "next_action": "R1 — Half hybrid beats better pure"
     },
     {
       "gate_id": "R1",
       "predecessor_gate": "R0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Half hybrid beats better pure"
+      ],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Unequal native readout widths"
+      ],
+      "next_action": "R2 — Selected allocation beats half hybrid"
     },
     {
       "gate_id": "R2",
       "predecessor_gate": "R1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Selected allocation beats half hybrid"
+      ],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "13 wins out of 20, Holm threshold missed"
+      ],
+      "next_action": "R3 — Selected code beats Hamming at .12"
     },
     {
       "gate_id": "R3",
       "predecessor_gate": "R2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
-      "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Selected code beats Hamming at .12"
+      ],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
+      "failures": [
+        "research/NEURA_R/attempts/first.log"
+      ],
+      "limitations": [
+        "Finite codebook search"
+      ],
+      "next_action": "R4 — Hybrid beats better pure on N0 shape"
     },
     {
       "gate_id": "R4",
       "predecessor_gate": "R3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Hybrid beats better pure on N0 shape"
+      ],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Lossy prefix features and fixed N0 tasks"
+      ],
+      "next_action": "R5 — Independent replay"
     },
     {
       "gate_id": "R5",
       "predecessor_gate": "R4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_R/PROTOCOL.md",
+      "source_commit": "0a692a913e5f8406770886b91593540df9133eaa",
+      "run_ids": [
+        50657521517
+      ],
+      "evidence": [
+        "research/NEURA_R/PROTOCOL.md",
+        "research/NEURA_R/REPORT.md",
+        "research/NEURA_R/results/lineage.json",
+        "research/NEURA_R/results/tests.json",
+        "research/NEURA_R/results/means.json",
+        "research/NEURA_R/SHA256SUMS",
+        "research/NEURA_R/codec.py",
+        "research/NEURA_R/run.py",
+        "research/NEURA_R/experiment.py",
+        "research/NEURA_R/results/profile.json"
+      ],
+      "verification": [
+        "research/NEURA_R/verify.py",
+        "research/NEURA_R/audit.py",
+        "research/NEURA_R/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Internal replication only"
+      ],
+      "next_action": "S0: preregister the architecture and interface matrix, independent initialization and observable-wire compatibility tests."
     },
     {
       "gate_id": "S0",
@@ -1210,7 +1334,7 @@
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "S0: preregister the architecture and interface matrix, independent initialization and observable-wire compatibility tests."
     },
     {
       "gate_id": "S1",

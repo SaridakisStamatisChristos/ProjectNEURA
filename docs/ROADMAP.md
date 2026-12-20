@@ -12,7 +12,7 @@
 | O+ | Communication necessity and transfer | 8/8 executed locally, see [continuation](../CONTINUATION.md), outside denominator |
 | P | Open-ended vocabulary evolution | 6/6 executed, bounded adaptive allocation and structured transfer, P2 negative |
 | Q | Linguistic populations | 6/6 executed, Q3 and Q5 supported in finite naming games |
-| R | Hybrid channels | Pending |
+| R | Hybrid channels | 6/6 executed, no primary advantage supported |
 | S | Cross-architecture interoperability | Pending |
 | T | Independent qualification and publication | Pending |
 
