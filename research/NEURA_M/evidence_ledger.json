@@ -694,97 +694,203 @@
       "gate_id": "P0",
       "predecessor_gate": "O5",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "P0: freeze nonstationary environment stream, novelty, costs, leakage audits and stopping rule. Supplement O+ completed outside original denominator."
+      "limitations": [
+        "Stable opaque object IDs, instance-level splits"
+      ],
+      "next_action": "P1 — Adaptive utility exceeds random"
     },
     {
       "gate_id": "P1",
       "predecessor_gate": "P0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Adaptive utility exceeds random"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Supervised dictionary, engineered allocation"
+      ],
+      "next_action": "P2 — Rehearsal improves retention"
     },
     {
       "gate_id": "P2",
       "predecessor_gate": "P1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Rehearsal improves retention"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "All ties under active-set eviction"
+      ],
+      "next_action": "P3 — Aligned transfer exceeds lookup"
     },
     {
       "gate_id": "P3",
       "predecessor_gate": "P2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Aligned transfer exceeds lookup"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Imposed slot alignment, supervised learning"
+      ],
+      "next_action": "P4 — Scalar feedback beats frozen"
     },
     {
       "gate_id": "P4",
       "predecessor_gate": "P3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Scalar feedback beats frozen"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Frozen sender, bounded permutation inference"
+      ],
+      "next_action": "P5 — Adaptive eight beats fixed four"
     },
     {
       "gate_id": "P5",
       "predecessor_gate": "P4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Adaptive eight beats fixed four"
+      ],
+      "preregistration_ref": "research/NEURA_P/PROTOCOL.md",
+      "source_commit": "bf11fc546fbaf0d33ce191bf89c019eeded2674f",
+      "run_ids": [
+        50655852455
+      ],
+      "evidence": [
+        "research/NEURA_P/PROTOCOL.md",
+        "research/NEURA_P/REPORT.md",
+        "research/NEURA_P/results/lineage.json",
+        "research/NEURA_P/results/tests.json",
+        "research/NEURA_P/results/means.json",
+        "research/NEURA_P/SHA256SUMS",
+        "research/NEURA_P/TRACE.md"
+      ],
+      "verification": [
+        "research/NEURA_P/check.py",
+        "research/NEURA_P/audit.py",
+        "research/NEURA_P/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Unequal addressable capacities"
+      ],
+      "next_action": "Q0: preregister finite population topologies, turnover, lineage and scheduler isolation tests."
     },
     {
       "gate_id": "Q0",
@@ -800,7 +906,7 @@
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "Q0: preregister finite population topologies, turnover, lineage and scheduler isolation tests."
     },
     {
       "gate_id": "Q1",

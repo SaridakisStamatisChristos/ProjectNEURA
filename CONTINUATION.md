@@ -1,5 +1,7 @@
 # Project NEURA continuation
 
-M0–O5 VERIFIED (18/48). Campaign O complete (6/6). O3/O4/O5 SUPPORTED_BOUNDED, O2 NOT_SUPPORTED, restricted alias non-identifiability REFUTED_WITH_WITNESS. [O5 CI](https://github.com/SaridakisStamatisChristos/ProjectNEURA/actions/runs/48361404035) · [Campaign O report](research/NEURA_O/CAMPAIGN_O_QUALIFICATION.md).
+M0–P5 execution verified (24/48). O+ 8/8 outside denominator. [Campaign P report](research/NEURA_P/REPORT.md) · [CI replay](https://github.com/SaridakisStamatisChristos/ProjectNEURA/actions/runs/50655852455). P2 unsupported. P3 transfer under prescribed alignment does not establish productive grammar. P4 reward-only receiver adapted to a frozen visitor but lost its original convention without a snapshot.
 
-[Supplement O+](research/NEURA_O_PLUS/REPORT.md) executed locally, 8/8 outside the 48 gates. Four-token accuracy 92.5% vs 25% silence, withheld pair 0%. No productive grammar claim. The next original gate is P0, nonstationary environment stream. [Checkpoint](research/NEURA_M/checkpoint.json) · [Ledger](research/NEURA_M/evidence_ledger.json) · [Backup](docs/EVIDENCE.md). External replication remains open. Research branch only.
+Q0: preregister finite population topologies, turnover, lineage and scheduler isolation tests. Research branch only. External replication remains open.
+
+[Checkpoint](research/NEURA_M/checkpoint.json) · [Ledger](research/NEURA_M/evidence_ledger.json) · [M–O backup](docs/EVIDENCE.md) · [P private archive manifest](research/NEURA_P/SHA256SUMS) · [O+](research/NEURA_O_PLUS/REPORT.md)
