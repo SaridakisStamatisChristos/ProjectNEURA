@@ -1324,97 +1324,233 @@
       "gate_id": "S0",
       "predecessor_gate": "R5",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
+      "execution_status": "VERIFIED",
       "scientific_outcome": "NOT_TESTED",
       "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "S0: preregister the architecture and interface matrix, independent initialization and observable-wire compatibility tests."
+      "limitations": [
+        "Fixed features, supervised readouts"
+      ],
+      "next_action": "S1 — See Campaign S report"
     },
     {
       "gate_id": "S1",
       "predecessor_gate": "S0",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "NOT_SUPPORTED",
+      "hypotheses": [
+        "Identity beats chance"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Private code permutations on eight familiar objects"
+      ],
+      "next_action": "S2 — See Campaign S report"
     },
     {
       "gate_id": "S2",
       "predecessor_gate": "S1",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Active beats passive at eight trials"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Active requests cost more than passive sampling"
+      ],
+      "next_action": "S3 — See Campaign S report"
     },
     {
       "gate_id": "S3",
       "predecessor_gate": "S2",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Active beats histogram alignment"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Uniform symmetry bound only"
+      ],
+      "next_action": "S4 — See Campaign S report"
     },
     {
       "gate_id": "S4",
       "predecessor_gate": "S3",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Active improves joint known success at moderate noise"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Shared task rules and engineered rejection"
+      ],
+      "next_action": "S5 — See Campaign S report"
     },
     {
       "gate_id": "S5",
       "predecessor_gate": "S4",
       "baseline_commit": "2b265d51c190f25ff24670db028955bb0b0115d9",
-      "execution_status": "PENDING",
-      "scientific_outcome": "NOT_TESTED",
-      "hypotheses": [],
-      "preregistration_ref": null,
-      "source_commit": null,
-      "run_ids": [],
-      "evidence": [],
-      "verification": [],
+      "execution_status": "VERIFIED",
+      "scientific_outcome": "SUPPORTED_BOUNDED",
+      "hypotheses": [
+        "Fresh active beats identity"
+      ],
+      "preregistration_ref": "research/NEURA_S/PROTOCOL.md",
+      "source_commit": "48b50a6b87d5c0a8fa8acd477a3b510cec302e29",
+      "run_ids": [
+        50667754670
+      ],
+      "evidence": [
+        "research/NEURA_S/PROTOCOL.md",
+        "research/NEURA_S/REPORT.md",
+        "research/NEURA_S/results/tests.json",
+        "research/NEURA_S/results/lineage.json",
+        "research/NEURA_S/results/means11100.json",
+        "research/NEURA_S/results/means11200.json",
+        "research/NEURA_S/results/matrix11100.json",
+        "research/NEURA_S/results/matrix11200.json",
+        "research/NEURA_S/SHA256SUMS",
+        "research/NEURA_S/models.py",
+        "research/NEURA_S/game.py",
+        "research/NEURA_S/run.py"
+      ],
+      "verification": [
+        "research/NEURA_S/verify.py",
+        "research/NEURA_S/audit.py",
+        "research/NEURA_S/replay.sh"
+      ],
       "failures": [],
-      "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "limitations": [
+        "Same-author replay, external replication open"
+      ],
+      "next_action": "T0 — Reconcile the A–S claim–evidence graph, hashes, runs, limitations and archive lineage."
     },
     {
       "gate_id": "T0",
@@ -1430,7 +1566,7 @@
       "verification": [],
       "failures": [],
       "limitations": [],
-      "next_action": "Await predecessor qualification."
+      "next_action": "T0 — Reconcile the A–S claim–evidence graph, hashes, runs, limitations and archive lineage."
     },
     {
       "gate_id": "T1",

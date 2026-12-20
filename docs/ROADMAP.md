@@ -13,7 +13,7 @@
 | P | Open-ended vocabulary evolution | 6/6 executed, bounded adaptive allocation and structured transfer, P2 negative |
 | Q | Linguistic populations | 6/6 executed, Q3 and Q5 supported in finite naming games |
 | R | Hybrid channels | 6/6 executed, no primary advantage supported |
-| S | Cross-architecture interoperability | Pending |
+| S | Cross-architecture interoperability | 6/6 executed, supervised alignment supported, unadapted advantage unsupported |
 | T | Independent qualification and publication | Pending |
 
 See the [frozen v2.0 specification](MASTER_RESEARCH_CONTINUATION_SPECIFICATION_v2.0.md) for design requirements and the [ledger](../research/NEURA_M/evidence_ledger.json) for live execution status. Earlier reports describe their own checkpoints.
