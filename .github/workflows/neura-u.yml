@@ -2,7 +2,7 @@ name: NEURA v3 split and policy checks
 on:
   push:
     branches: [research/v3-autonomous-language]
-    paths: ['research/NEURA_W/**', 'research/NEURA_U/**', 'research/NEURA_V/**', '.github/workflows/neura-u.yml']
+    paths: ['research/NEURA_X/**', 'research/NEURA_W/**', 'research/NEURA_U/**', 'research/NEURA_V/**', '.github/workflows/neura-u.yml']
 permissions:
   contents: read
 jobs:
@@ -44,3 +44,8 @@ jobs:
           python smoke.py
           python stats.py
           python recheck.py
+      - working-directory: research/NEURA_X
+        run: |
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python controls.py
+          python smoke.py
