@@ -15,3 +15,16 @@ jobs:
       - run: python3 evidence/v3/restore.py
       - working-directory: evidence/v3/restored
         run: sha256sum --check ../SHA256SUMS
+      - name: Match all seven ZIPs to the research checkpoint
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          checkpoint = json.loads(Path("research/NEURA_U/checkpoint.json").read_text())
+          records = [checkpoint["pilot01"], *(checkpoint[f"series{i:02d}"] for i in range(1,6)), checkpoint]
+          expected = {r["archive"]:r["sha256"] for r in records}
+          found = {p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in Path("evidence/v3/restored").glob("*.zip")}
+          if len(found) != 7 or found != expected:
+              raise SystemExit("Evidence does not match v3 checkpoint")
+          print("PASS all seven original research digests")
+          PY
