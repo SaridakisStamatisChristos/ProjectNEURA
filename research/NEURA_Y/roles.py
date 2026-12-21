@@ -15,13 +15,13 @@ class Policy:
         a=(p.astype(float).cumsum(1)<self.r.random((len(z),1))).sum(1).clip(max=3).astype('u1')
         p[np.arange(len(z)),a]-=1
         return a,-p
-    def update(self,g,reward):
+    def update(self,g,reward,rate=.03):
         self.step+=1
         self.base=.95*self.base+.05*float(reward.mean())
         for k,d in g.items():
             self.m[k]=.9*self.m[k]+.1*d
             self.v[k]=.999*self.v[k]+.001*d*d
-            self.w[k]+=.03*(self.m[k]/(1-.9**self.step))/(np.sqrt(self.v[k]/(1-.999**self.step))+1e-8)
+            self.w[k]+=rate*(self.m[k]/(1-.9**self.step))/(np.sqrt(self.v[k]/(1-.999**self.step))+1e-8)
 
 def sender(pipe,key,arm):
     one=arm=='one'

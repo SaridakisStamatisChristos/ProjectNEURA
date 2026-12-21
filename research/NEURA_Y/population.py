@@ -4,7 +4,7 @@ from roles import Policy
 import multiprocessing as mp
 import sys,time
 
-def worker(pipe,seed,side):
+def worker(pipe,seed,side,rate):
     agents={}
     while True:
         command=pipe.recv()
@@ -25,7 +25,7 @@ def worker(pipe,seed,side):
         a,d=p.draw((obs@p.w['w']).reshape(-1,4))
         pipe.send(a if side else a.reshape(-1,3))
         reward=pipe.recv()
-        p.update({'w':obs.T@(d.reshape(len(obs),-1)*((reward[:,None]-p.base)/len(obs)))},reward)
+        p.update({'w':obs.T@(d.reshape(len(obs),-1)*((reward[:,None]-p.base)/len(obs)))},reward,rate)
 
 ARMS=('stable','reset','shuffle')
 BATCH=50
@@ -64,7 +64,7 @@ def play(s,arm,n,initial=None,width=4):
     try:
         for side in range(2):
             a,b=ctx.Pipe()
-            proc=ctx.Process(target=worker,args=(b,s,side))
+            proc=ctx.Process(target=worker,args=(b,s,side,.09 if arm in ARMS and s>=17300 else .03))
             proc.start()
             b.close()
             workers.append((a,proc))
@@ -110,9 +110,9 @@ def play(s,arm,n,initial=None,width=4):
             p.join()
 
 def run(s):
-    assert s in range(17201,17206) or s in range(17301,17331)
-    n=50000 if s<17300 else 200000
-    for arm in (*ARMS,'grow'):
+    assert s in range(17601,17606) or s in range(17201,17206) or s in range(17301,17331)
+    n=50000 if s<17300 or s>=17600 else 200000
+    for arm in (ARMS if s>=17600 else (*ARMS,'grow')):
         start=time.monotonic()
         path=ROOT/f'{s}-{arm}.npz'
         if path.exists():continue
