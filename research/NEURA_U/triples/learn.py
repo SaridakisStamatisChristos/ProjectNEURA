@@ -36,7 +36,7 @@ class Whole(Agent):
         return dict(lookup=lookup,image=self.bank.T@((d.T@self.h)*(1-self.x**2)))
 
 def worker(pipe,role,key,arm):
-    model=Whole(role,key) if arm=='whole' else Policy(role,key,'3')
+    model=Whole(role,key) if arm=='flat' else Policy(role,key,'3')
     if role=='receiver':model.bank=pipe.recv()
     while True:
         obs=pipe.recv()
@@ -53,14 +53,14 @@ def stream(s,n):
     a=np.random.default_rng([s,71]).permuted(np.tile(tr.astype('u1'),(n,1)),axis=1)
     return zip(t.reshape(-1,100),a.reshape(-1,100,32))
 
-def fit(s,k,bank):
+def fit(s,k,bank,n=50000):
     tr,test=split(s)
     visible=bank.copy()
     visible[test]=bank[tr[0]]
     assert len(np.unique(visible,axis=0))==32
     train.stream=stream
     train.worker=worker
-    data=train.train(s,k,visible,50000)
+    data=train.train(s,'flat' if k=='whole' else k,visible,n)
     p=root/f'{s}-{k}.npz'
     assert not p.exists()
     np.savez_compressed(p,**data)

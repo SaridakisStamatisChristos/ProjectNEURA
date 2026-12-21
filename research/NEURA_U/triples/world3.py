@@ -40,10 +40,9 @@ def features(a):
     p=np.where(b>145,1,np.where(b>0,-1,0)).astype('f')
     return np.column_stack([p.reshape(len(p),64),p.mean(2)])
 
-def seal():
+def seal(p=Path('triples/manifest.json')):
     assert len(np.unique(T,axis=0))==64
     hashes={str(s):hashlib.sha256(np.concatenate(split(s)).astype('u1').tobytes()).hexdigest() for s in seeds}
-    p=Path('triples/manifest.json')
     if not p.exists():p.write_text(json.dumps(hashes,indent=2)+'\n')
     assert json.loads(p.read_text())==hashes
     bank=features(render(np.arange(64),np.random.default_rng(815)))
