@@ -3,11 +3,11 @@
   "branch": "research/v3-autonomous-language",
   "protocol": "8a0be908f29fa88c470b22c62dc80f5804baab93",
   "controls": "77670c2e445eae3d1f81219a438677676cad45fa",
-  "source": "ac31a7e32c5ddcc3de1024bd5187e4e284cfe706",
-  "ci": 50735862809,
-  "verified": 12,
+  "source": "a4ab6ae85584279cbdde831e711bcdb82a8075ed",
+  "ci": 50738943438,
+  "verified": 18,
   "partial": 0,
-  "pending": 24,
+  "pending": 18,
   "gates": {
     "U0": "VERIFIED",
     "U1": "VERIFIED",
@@ -21,12 +21,12 @@
     "V3": "VERIFIED",
     "V4": "VERIFIED",
     "V5": "VERIFIED",
-    "W0": "PENDING",
-    "W1": "PENDING",
-    "W2": "PENDING",
-    "W3": "PENDING",
-    "W4": "PENDING",
-    "W5": "PENDING",
+    "W0": "VERIFIED",
+    "W1": "VERIFIED",
+    "W2": "VERIFIED",
+    "W3": "VERIFIED",
+    "W4": "VERIFIED",
+    "W5": "VERIFIED",
     "X0": "PENDING",
     "X1": "PENDING",
     "X2": "PENDING",
@@ -52,9 +52,9 @@
   ],
   "confirmation_started": true,
   "learned_holdout_evaluations": 30720,
-  "archive": "NEURA-v3-Series02.zip",
-  "sha256": "2dd7b8cc1ba5ae6f991eb87257e5acdd531a80bff897f5934913dbf4570e2f38",
-  "next": "W0. Freeze and validate balanced reversible visual events and role-swapped foils before training.",
+  "archive": "NEURA-v3-Series03.zip",
+  "sha256": "357fb02c6b7b154b607ccdb5839b78d6cc61005218b92729f219f5f4c487d168",
+  "next": "X0. Build nested-container scenes with independently verified unambiguous counterparts across layouts.",
   "pilot01": {
     "archive": "NEURA-v3-U2-Pilot01.zip",
     "sha256": "dd10e5abbb1c0e41c69c66851a87cdb6a87add426d28214df029c53ffa1a06ae",
@@ -82,7 +82,12 @@
     "V1": "failed",
     "V3": "failed",
     "V4": "Both paired gains positive but below ten points",
-    "V5": "Shuffling contrast passed. Whole-message comparison missed ten points. Systematic recombination unsupported."
+    "V5": "Shuffling contrast passed. Whole-message comparison missed ten points. Systematic recombination unsupported.",
+    "W2": "Failed sorted-message contrast",
+    "W3": "Provisional pass against random edits and backwards packets on four choices",
+    "W4": "Descriptive temporal discrimination only",
+    "W5": "Two-choice reversal discrimination, limited full-tray transfer",
+    "role_binding": "Not established. W2 and W3 both required."
   },
   "series01": {
     "archive": "NEURA-v3-Series01.zip",
@@ -107,6 +112,24 @@
       14580
     ],
     "v5_freeze": "559283e19b468585f25a24f0890437e5813f5a06",
-    "v5_score": "b409e81f466f5a57d4d7e0c4f6a8d3223cf87c95"
+    "v5_score": "b409e81f466f5a57d4d7e0c4f6a8d3223cf87c95",
+    "archive": "NEURA-v3-Series02.zip",
+    "sha256": "2dd7b8cc1ba5ae6f991eb87257e5acdd531a80bff897f5934913dbf4570e2f38",
+    "source": "ac31a7e32c5ddcc3de1024bd5187e4e284cfe706",
+    "ci": 50735862809
+  },
+  "series03": {
+    "training_decisions": 18500000,
+    "role": [
+      15101,
+      15130
+    ],
+    "sequence": [
+      15301,
+      15330
+    ],
+    "freeze": "e573fd5d734226e1858afee4a7274c7dbbe81942",
+    "pilot": "151b531fb4d510afa961188dbcb69be42a89eb31",
+    "score": "3d16bbcad2870c13db17b397875712d21ba505d0"
   }
 }
