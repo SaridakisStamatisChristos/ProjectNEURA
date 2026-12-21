@@ -1,0 +1,132 @@
+{
+  "16001-boxes": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.27734375
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 0.875,
+      "shuffle": 0.126953125
+    }
+  ],
+  "16001-links": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.27734375
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.12109375
+    }
+  ],
+  "16002-boxes": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.25
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.142578125
+    }
+  ],
+  "16002-links": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.25
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.142578125
+    }
+  ],
+  "16003-boxes": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.3046875
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.130859375
+    }
+  ],
+  "16003-links": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.3046875
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.130859375
+    }
+  ],
+  "16004-boxes": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.22265625
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.1171875
+    }
+  ],
+  "16004-links": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.22265625
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.1171875
+    }
+  ],
+  "16005-boxes": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.27734375
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.125
+    }
+  ],
+  "16005-links": [
+    {
+      "constant": 0.25,
+      "intact": 1.0,
+      "shuffle": 0.27734375
+    },
+    {
+      "attachment": 1.0,
+      "constant": 0.125,
+      "intact": 1.0,
+      "shuffle": 0.125
+    }
+  ]
+}
