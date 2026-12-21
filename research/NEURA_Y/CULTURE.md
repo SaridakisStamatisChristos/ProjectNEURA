@@ -11,3 +11,5 @@ Y5. Single separate pair sees two, then three, then four possible positions for 
 ## Y4 second pilot
 
 Original Y4 feasibility failed with 3/5 above .35. Y5 cleared 5/5. Privileged perception and signaling pass. The initial window provides only about 67 updates per slot. Change only the turnover learner rate to .09 to increase early movement, with fresh 17601–5 pilot seeds, first 17601 alone. Require 4/5 as before. Keep Y5 unchanged. Confirmation seeds remain unopened for Y4 and Y5. Original pilot reproduction explicitly checks the failed count.
+
+Second Y4 pilot passed, 5/5. Under concurrent load, retry arms took roughly 4–9 seconds per 50k. Allow 6–15 minutes for 120 confirmation arms plus 90 adaptation runs at four-way concurrency, up to 75 MiB based on 2.8 MiB for the first five complete pilots. Exact integer decisions, summary tolerance 1e-12.

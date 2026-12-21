@@ -1,0 +1,397 @@
+[
+  {
+    "Y4": 0.027200000000000002,
+    "growth": {
+      "late": 0.9928,
+      "other": 17202,
+      "stages": [
+        {
+          "acquired": 3000,
+          "after": 1.0,
+          "before": 0.0,
+          "code": [
+            53,
+            32
+          ],
+          "correct": 2,
+          "distinct": 2
+        },
+        {
+          "acquired": 10500,
+          "after": 1.0,
+          "before": 0.3333333333333333,
+          "code": [
+            53,
+            34,
+            43
+          ],
+          "correct": 3,
+          "distinct": 3,
+          "drift": 1,
+          "loss": 0.0,
+          "retained": 2,
+          "reuse": false
+        },
+        {
+          "acquired": 13500,
+          "after": 1.0,
+          "before": 0.0,
+          "code": [
+            53,
+            34,
+            43,
+            25
+          ],
+          "correct": 4,
+          "distinct": 4,
+          "drift": 0,
+          "loss": 0.0,
+          "retained": 3,
+          "reuse": false
+        }
+      ]
+    },
+    "initial": 0.356,
+    "reset": 0.2542,
+    "reset_new": 0.2542,
+    "reset_stages": [
+      0.254,
+      0.2464,
+      0.26,
+      0.2564
+    ],
+    "seed": 17201,
+    "shuffle": 0.3629,
+    "shuffle_new": 0.2653932584269663,
+    "shuffle_stages": [
+      0.2968,
+      0.362,
+      0.3916,
+      0.4012
+    ],
+    "stable": 0.3901,
+    "stable_new": 0.2594871794871795,
+    "stable_stages": [
+      0.3576,
+      0.4692,
+      0.3548,
+      0.3788
+    ]
+  },
+  {
+    "Y4": 0.008799999999999975,
+    "growth": {
+      "late": 0.75,
+      "other": 17203,
+      "stages": [
+        {
+          "acquired": 3000,
+          "after": 1.0,
+          "before": 0.5,
+          "code": [
+            36,
+            30
+          ],
+          "correct": 2,
+          "distinct": 2
+        },
+        {
+          "acquired": 10000,
+          "after": 1.0,
+          "before": 0.0,
+          "code": [
+            36,
+            13,
+            0
+          ],
+          "correct": 3,
+          "distinct": 3,
+          "drift": 1,
+          "loss": 0.0,
+          "retained": 2,
+          "reuse": false
+        },
+        {
+          "acquired": null,
+          "after": 0.75,
+          "before": 0.0,
+          "code": [
+            36,
+            13,
+            0,
+            40
+          ],
+          "correct": 3,
+          "distinct": 4,
+          "drift": 0,
+          "loss": 0.0,
+          "retained": 3,
+          "reuse": false
+        }
+      ]
+    },
+    "initial": 0.329,
+    "reset": 0.2501,
+    "reset_new": 0.2501,
+    "reset_stages": [
+      0.2416,
+      0.2636,
+      0.2544,
+      0.2408
+    ],
+    "seed": 17202,
+    "shuffle": 0.3668,
+    "shuffle_new": 0.258021978021978,
+    "shuffle_stages": [
+      0.2944,
+      0.3524,
+      0.4056,
+      0.4148
+    ],
+    "stable": 0.3756,
+    "stable_new": 0.25435897435897437,
+    "stable_stages": [
+      0.3256,
+      0.4684,
+      0.36,
+      0.3484
+    ]
+  },
+  {
+    "Y4": 0.047099999999999975,
+    "growth": {
+      "late": 0.9912,
+      "other": 17204,
+      "stages": [
+        {
+          "acquired": 3000,
+          "after": 1.0,
+          "before": 0.5,
+          "code": [
+            46,
+            51
+          ],
+          "correct": 2,
+          "distinct": 2
+        },
+        {
+          "acquired": null,
+          "after": 1.0,
+          "before": 0.3333333333333333,
+          "code": [
+            14,
+            51,
+            35
+          ],
+          "correct": 3,
+          "distinct": 3,
+          "drift": 1,
+          "loss": 0.0,
+          "retained": 2,
+          "reuse": false
+        },
+        {
+          "acquired": 9000,
+          "after": 1.0,
+          "before": 0.0,
+          "code": [
+            14,
+            51,
+            35,
+            0
+          ],
+          "correct": 4,
+          "distinct": 4,
+          "drift": 0,
+          "loss": 0.0,
+          "retained": 3,
+          "reuse": false
+        }
+      ]
+    },
+    "initial": 0.351,
+    "reset": 0.2536,
+    "reset_new": 0.2536,
+    "reset_stages": [
+      0.244,
+      0.2608,
+      0.2648,
+      0.2448
+    ],
+    "seed": 17203,
+    "shuffle": 0.3234,
+    "shuffle_new": 0.2528888888888889,
+    "shuffle_stages": [
+      0.2892,
+      0.3076,
+      0.3448,
+      0.352
+    ],
+    "stable": 0.3705,
+    "stable_new": 0.2743589743589744,
+    "stable_stages": [
+      0.336,
+      0.398,
+      0.3444,
+      0.4036
+    ]
+  },
+  {
+    "Y4": 0.02729999999999999,
+    "growth": {
+      "late": 0.9814,
+      "other": 17205,
+      "stages": [
+        {
+          "acquired": 3000,
+          "after": 1.0,
+          "before": 0.0,
+          "code": [
+            36,
+            30
+          ],
+          "correct": 2,
+          "distinct": 2
+        },
+        {
+          "acquired": null,
+          "after": 0.6666666666666666,
+          "before": 0.0,
+          "code": [
+            36,
+            30,
+            50
+          ],
+          "correct": 2,
+          "distinct": 3,
+          "drift": 0,
+          "loss": 0.0,
+          "retained": 2,
+          "reuse": false
+        },
+        {
+          "acquired": 8500,
+          "after": 0.75,
+          "before": 0.0,
+          "code": [
+            36,
+            30,
+            59,
+            35
+          ],
+          "correct": 4,
+          "distinct": 4,
+          "drift": 1,
+          "loss": -0.33333333333333337,
+          "retained": 2,
+          "reuse": false
+        }
+      ]
+    },
+    "initial": 0.3275,
+    "reset": 0.2502,
+    "reset_new": 0.2502,
+    "reset_stages": [
+      0.246,
+      0.2504,
+      0.252,
+      0.2524
+    ],
+    "seed": 17204,
+    "shuffle": 0.3367,
+    "shuffle_new": 0.26181818181818184,
+    "shuffle_stages": [
+      0.3076,
+      0.3356,
+      0.3472,
+      0.3564
+    ],
+    "stable": 0.364,
+    "stable_new": 0.25256410256410255,
+    "stable_stages": [
+      0.3364,
+      0.4,
+      0.348,
+      0.3716
+    ]
+  },
+  {
+    "Y4": 0.04199999999999998,
+    "growth": {
+      "late": 0.9966,
+      "other": 17201,
+      "stages": [
+        {
+          "acquired": 2500,
+          "after": 1.0,
+          "before": 0.5,
+          "code": [
+            3,
+            56
+          ],
+          "correct": 2,
+          "distinct": 2
+        },
+        {
+          "acquired": 12000,
+          "after": 1.0,
+          "before": 0.0,
+          "code": [
+            19,
+            56,
+            4
+          ],
+          "correct": 3,
+          "distinct": 3,
+          "drift": 1,
+          "loss": 0.0,
+          "retained": 2,
+          "reuse": false
+        },
+        {
+          "acquired": 8500,
+          "after": 1.0,
+          "before": 0.0,
+          "code": [
+            19,
+            56,
+            4,
+            45
+          ],
+          "correct": 4,
+          "distinct": 4,
+          "drift": 0,
+          "loss": 0.0,
+          "retained": 3,
+          "reuse": false
+        }
+      ]
+    },
+    "initial": 0.361,
+    "reset": 0.2438,
+    "reset_new": 0.2438,
+    "reset_stages": [
+      0.246,
+      0.2456,
+      0.2392,
+      0.2444
+    ],
+    "seed": 17205,
+    "shuffle": 0.3367,
+    "shuffle_new": 0.2574712643678161,
+    "shuffle_stages": [
+      0.2952,
+      0.334,
+      0.3384,
+      0.3792
+    ],
+    "stable": 0.3787,
+    "stable_new": 0.2592307692307692,
+    "stable_stages": [
+      0.352,
+      0.4448,
+      0.3512,
+      0.3668
+    ]
+  }
+]
