@@ -3,11 +3,11 @@
   "branch": "research/v3-autonomous-language",
   "protocol": "8a0be908f29fa88c470b22c62dc80f5804baab93",
   "controls": "77670c2e445eae3d1f81219a438677676cad45fa",
-  "source": "e74224deb38a61f824fbd2860e38317b6d6efedf",
-  "ci": 50797185937,
-  "verified": 31,
-  "partial": 0,
-  "pending": 5,
+  "source": "e10a20638e502c3c2ce88184593a6f5ccb28db54",
+  "ci": 50800931990,
+  "verified": 35,
+  "partial": 1,
+  "pending": 0,
   "gates": {
     "U0": "VERIFIED",
     "U1": "VERIFIED",
@@ -40,11 +40,11 @@
     "Y4": "VERIFIED",
     "Y5": "VERIFIED",
     "Z0": "VERIFIED",
-    "Z1": "PENDING",
-    "Z2": "PENDING",
-    "Z3": "PENDING",
-    "Z4": "PENDING",
-    "Z5": "PENDING"
+    "Z1": "VERIFIED",
+    "Z2": "VERIFIED",
+    "Z3": "VERIFIED",
+    "Z4": "PARTIAL",
+    "Z5": "VERIFIED"
   },
   "pilot": [
     14001,
@@ -52,9 +52,9 @@
   ],
   "confirmation_started": true,
   "learned_holdout_evaluations": 30720,
-  "archive": "NEURA-v3-Series05.zip",
-  "sha256": "0b7d2afc6c994ae7333252dd4557d1756a1847fba190a807c9b22cb7a7020b4b",
-  "next": "Z1. Separately implement generator and scoring, freeze detailed methods and fresh splits for V1 and U3. No new replication seeds opened.",
+  "archive": "NEURA-v3-Series06.zip",
+  "sha256": "482de3a8de7a364d899a043de035e76dffbfb4836833a8840390f19216084dcb",
+  "next": "Z4. Independent recipient and separately authored replication with raw evidence and deviations outstanding. No external delivery yet. No merge or release.",
   "pilot01": {
     "archive": "NEURA-v3-U2-Pilot01.zip",
     "sha256": "dd10e5abbb1c0e41c69c66851a87cdb6a87add426d28214df029c53ffa1a06ae",
@@ -96,7 +96,12 @@
     "Y3": "Passed selective reply intervention",
     "interactive_repair": "Unsupported. Requires Y2 and Y3.",
     "Y4": "Failed ten-point criterion. Transmission unsupported.",
-    "Y5": "Descriptive packet growth and stranger adaptation in four-position task."
+    "Y5": "Descriptive packet growth and stranger adaptation in four-position task.",
+    "Z1": "U3 internally replicated at +40.65 points. V1 failed again with 0/30720.",
+    "Z2": "Supervised packet lookup suffices for comparable familiar performance.",
+    "Z3": "All treatment means retain familiar signaling. No intact arm transferred.",
+    "Z4": "No external replication yet.",
+    "Z5": "Portable results package reproduced on Linux and Windows. Full archived policy replay on Linux. Draft manuscript only."
   },
   "series01": {
     "archive": "NEURA-v3-Series01.zip",
@@ -183,6 +188,32 @@
       17330
     ],
     "growth_offset": 200,
-    "dialogue_results": "5dda48982afb8ca0947e222d9f7729d7f8989d24"
+    "dialogue_results": "5dda48982afb8ca0947e222d9f7729d7f8989d24",
+    "archive": "NEURA-v3-Series05.zip",
+    "sha256": "0b7d2afc6c994ae7333252dd4557d1756a1847fba190a807c9b22cb7a7020b4b",
+    "source": "e74224deb38a61f824fbd2860e38317b6d6efedf",
+    "ci": 50797185937
+  },
+  "series06": {
+    "training_decisions": 31250000,
+    "freeze": "0ff176be7a66f6e115a7f712def9ae38cfd631ff",
+    "pilot": "3f4624194ee0b2bf8c633212f3bd7d7a8a10f84f",
+    "lock": "9ba210a72e5fb074c25b65f77d4ce5e74a527e2f",
+    "pilots": [
+      20001,
+      20005
+    ],
+    "confirmation": [
+      20101,
+      20130
+    ],
+    "portable_replay": [
+      "Linux",
+      "Windows Server 2022"
+    ],
+    "archived_weight_replay": [
+      "Linux"
+    ],
+    "external_return": false
   }
 }
