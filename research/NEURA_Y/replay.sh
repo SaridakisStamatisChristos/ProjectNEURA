@@ -16,3 +16,4 @@ python culture_score.py retry
 python population.py {17301..17330}
 python culture_score.py confirm
 python stats.py
+python recheck.py
