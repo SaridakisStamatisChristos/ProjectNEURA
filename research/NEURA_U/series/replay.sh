@@ -16,7 +16,8 @@ python series/evaluate.py "$tmp" $(seq 14101 14130)
 python series/verify.py "$tmp" $(seq 14101 14130)
 python series/stats.py "$tmp" --record
 python series/details.py "$tmp"
-for file in edits.json rows.json summary.json; do cmp series/data/"$file" "$tmp/$file"; done
+python series/reach.py "$tmp"
+for file in edits.json rows.json summary.json reach.json; do cmp series/data/"$file" "$tmp/$file"; done
 python - "$tmp" <<'PY'
 from pathlib import Path
 import numpy as np,sys
