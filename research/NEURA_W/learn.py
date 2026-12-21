@@ -1,6 +1,6 @@
 from events import *
 import sys
-sys.path[:0]=['../NEURA_U/v4','../NEURA_U/series','../NEURA_U']
+sys.path[:0]=['../NEURA_U/v4','../NEURA_U/series','../NEURA_U','../NEURA_U/p02']
 import train
 from agents import Policy
 
