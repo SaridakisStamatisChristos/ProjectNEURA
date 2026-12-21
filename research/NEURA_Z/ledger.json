@@ -1,0 +1,176 @@
+{
+  "gate": "Z0",
+  "date": "2026-12-21",
+  "definition": "Verified denotes completed and checked work. Scientific support is recorded separately.",
+  "evidence": [
+    {
+      "archive": "NEURA-v3-Series01.zip",
+      "sha256": "c8d4c10e111cfcf7ff484f3695af5d6329f257a8f10f6767977b93e9460407b7",
+      "source": "c4ea1753906d9a406548b4bbddf0d7363678359e",
+      "ci": 50733294449
+    },
+    {
+      "archive": "NEURA-v3-Series02.zip",
+      "sha256": "2dd7b8cc1ba5ae6f991eb87257e5acdd531a80bff897f5934913dbf4570e2f38",
+      "source": "ac31a7e32c5ddcc3de1024bd5187e4e284cfe706",
+      "ci": 50735862809
+    },
+    {
+      "archive": "NEURA-v3-Series03.zip",
+      "sha256": "357fb02c6b7b154b607ccdb5839b78d6cc61005218b92729f219f5f4c487d168",
+      "source": "a4ab6ae85584279cbdde831e711bcdb82a8075ed",
+      "ci": 50738943438
+    },
+    {
+      "archive": "NEURA-v3-Series04.zip",
+      "sha256": "bfabc2cacf2df859c5a942e029d7840a84b9515c42d099c9cad486cbd0804677",
+      "source": "a1b67efcef036d5b613a44c1d916f7508eb7792f",
+      "ci": 50792139202
+    },
+    {
+      "archive": "NEURA-v3-Series05.zip",
+      "sha256": "0b7d2afc6c994ae7333252dd4557d1756a1847fba190a807c9b22cb7a7020b4b",
+      "source": "e74224deb38a61f824fbd2860e38317b6d6efedf",
+      "ci": 50797185937
+    }
+  ],
+  "findings": {
+    "U3": "Supported within the original normalized visual game. Independent replication pending.",
+    "V1": "failed",
+    "V3": "failed",
+    "V4": "Both paired gains positive but below ten points",
+    "V5": "Shuffling contrast passed. Whole-message comparison missed ten points. Systematic recombination unsupported.",
+    "W2": "Failed sorted-message contrast",
+    "W3": "Provisional pass against random edits and backwards packets on four choices",
+    "W4": "Descriptive temporal discrimination only",
+    "W5": "Two-choice reversal discrimination, limited full-tray transfer",
+    "role_binding": "Not established. W2 and W3 both required.",
+    "X3": "Failed depth transfer over shortcuts",
+    "X4": "Failed subtree exchange",
+    "X5": "Failed second-family transfer",
+    "hierarchical_reuse": "Unsupported. New depth also activated untrained pixel positions. Direct exposure improved familiar accuracy.",
+    "Y2": "Failed against optimal one-way benchmark",
+    "Y3": "Passed selective reply intervention",
+    "interactive_repair": "Unsupported. Requires Y2 and Y3.",
+    "Y4": "Failed ten-point criterion. Transmission unsupported.",
+    "Y5": "Descriptive packet growth and stranger adaptation in four-position task."
+  },
+  "tests": {
+    "U3": {
+      "holm": 1.0244548320770264e-8,
+      "p": 9.313225746154785e-10
+    },
+    "V1": {
+      "holm": 1,
+      "p": 1
+    },
+    "V3": {
+      "holm": 1,
+      "p": 1
+    },
+    "W2": {
+      "holm": 0.4272734224796295,
+      "p": 0.06103906035423279
+    },
+    "W3": {
+      "holm": 2.3096799850463867e-7,
+      "p": 2.8870999813079834e-8
+    },
+    "X3": {
+      "holm": 1,
+      "p": 1
+    },
+    "X4": {
+      "holm": 1,
+      "p": 0.5
+    },
+    "X5": {
+      "holm": 1,
+      "p": 1
+    },
+    "Y2": {
+      "ci": [
+        -0.05065185546875,
+        -0.00013020833333333333
+      ],
+      "gain": -0.024934895833333335,
+      "holm": 1,
+      "p": 0.9075333289802074,
+      "passed": false,
+      "ties": 2,
+      "wins": 11
+    },
+    "Y3": {
+      "ci": [
+        0.28028401692708327,
+        0.3479283311631944
+      ],
+      "gain": 0.31467013888888895,
+      "holm": 1.0244548320770264e-8,
+      "p": 9.313225746154785e-10,
+      "passed": true,
+      "ties": 0,
+      "wins": 30
+    },
+    "Y4": {
+      "ci": [
+        0.04307997916666665,
+        0.054250875
+      ],
+      "gain": 0.048821666666666666,
+      "holm": 1.0244548320770264e-8,
+      "p": 9.313225746154785e-10,
+      "passed": false,
+      "ties": 0,
+      "wins": 30
+    }
+  },
+  "selection": [
+    "X joint failed",
+    "W joint failed",
+    "V3 failed",
+    "U3 selected"
+  ],
+  "required": "V1",
+  "reference": {
+    "U3": {
+      "mean": 0.4463671875,
+      "interval": [
+        0.40893098958333335,
+        0.48145898437499984
+      ],
+      "wins": 30,
+      "n": 30,
+      "p": 9.313225746154785e-10,
+      "holm": 1.0244548320770264e-8,
+      "provisional": true
+    },
+    "V1": {
+      "mean": -0.5,
+      "interval": [
+        -0.5,
+        -0.5
+      ],
+      "wins": 0,
+      "n": 30,
+      "p": 1,
+      "holm": 1,
+      "provisional": false
+    },
+    "V3": {
+      "mean": 0,
+      "interval": [
+        0,
+        0
+      ],
+      "wins": 0,
+      "n": 0,
+      "p": 1,
+      "holm": 1,
+      "provisional": false
+    }
+  },
+  "reference_file": "research/NEURA_U/series/data/summary.json",
+  "new_seeds_opened": false,
+  "external_replication": false
+}
