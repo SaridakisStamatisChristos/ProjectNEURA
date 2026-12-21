@@ -30,3 +30,4 @@ jobs:
           python v4/parts.py
           python v4/smoke.py
           python series/stats.py series/data
+          python confirm/smoke.py
