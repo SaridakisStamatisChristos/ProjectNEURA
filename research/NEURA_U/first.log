@@ -1,0 +1,4 @@
+PASS 35 splits, 192 image variants, 64 packets, 286720 action checks
+Random 1/64, constant with support 1/40 or 1/16, engineered 64/64, memory 40/40 and 0/16
+Rejected 4 malformed wires, 2 hidden fields and 70 corrupted replays
+14001 9.3 [763, 49, 38, 40]

@@ -1,0 +1,18 @@
+PASS 35 splits, 192 image variants, 64 packets, 286720 action checks
+Random 1/64, constant with support 1/40 or 1/16, engineered 64/64, memory 40/40 and 0/16
+Rejected 4 malformed wires, 2 hidden fields and 70 corrupted replays
+14001 9.38 [763, 49, 38, 40]
+14002 7.41 [828, 54, 46, 37]
+14003 8.12 [758, 56, 57, 44]
+14004 8.18 [935, 107, 47, 37]
+14005 8.01 [784, 60, 40, 53]
+PASS 35 splits, 192 image variants, 64 packets, 286720 action checks
+Random 1/64, constant with support 1/40 or 1/16, engineered 64/64, memory 40/40 and 0/16
+Rejected 4 malformed wires, 2 hidden fields and 70 corrupted replays
+14001 {'eval': 49, 'shuffle': 38, 'constant': 40} 4 1732 [74, 67, 73, 92, 73, 71, 84, 66, 88, 75]
+14002 {'eval': 54, 'shuffle': 46, 'constant': 37} 10 1215 [81, 85, 67, 86, 88, 86, 78, 83, 82, 92]
+14003 {'eval': 56, 'shuffle': 57, 'constant': 44} 3 2551 [78, 76, 86, 72, 73, 73, 89, 65, 68, 78]
+14004 {'eval': 107, 'shuffle': 47, 'constant': 37} 5 2169 [78, 77, 78, 65, 92, 77, 103, 127, 104, 134]
+14005 {'eval': 60, 'shuffle': 40, 'constant': 53} 6 1901 [74, 78, 71, 69, 74, 87, 76, 93, 70, 92]
+PASS 35 derivatives, 288400 reward checks and 12800 frozen packets
+All local arrays identical
