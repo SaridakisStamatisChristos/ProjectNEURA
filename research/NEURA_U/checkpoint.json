@@ -3,23 +3,23 @@
   "branch": "research/v3-autonomous-language",
   "protocol": "8a0be908f29fa88c470b22c62dc80f5804baab93",
   "controls": "77670c2e445eae3d1f81219a438677676cad45fa",
-  "source": "a41b9e1b1fa1a2bba4304c11f80b0a2d6232d9ee",
-  "ci": 50730747621,
-  "verified": 3,
+  "source": "c4ea1753906d9a406548b4bbddf0d7363678359e",
+  "ci": 50733294449,
+  "verified": 10,
   "partial": 1,
-  "pending": 32,
+  "pending": 25,
   "gates": {
     "U0": "VERIFIED",
     "U1": "VERIFIED",
-    "U2": "PARTIAL",
-    "U3": "PENDING",
-    "U4": "PENDING",
-    "U5": "PENDING",
+    "U2": "VERIFIED",
+    "U3": "VERIFIED",
+    "U4": "VERIFIED",
+    "U5": "VERIFIED",
     "V0": "VERIFIED",
-    "V1": "PENDING",
-    "V2": "PENDING",
-    "V3": "PENDING",
-    "V4": "PENDING",
+    "V1": "VERIFIED",
+    "V2": "VERIFIED",
+    "V3": "VERIFIED",
+    "V4": "PARTIAL",
     "V5": "PENDING",
     "W0": "PENDING",
     "W1": "PENDING",
@@ -50,9 +50,37 @@
     14001,
     14005
   ],
-  "confirmation_started": false,
-  "learned_holdout_evaluations": 0,
-  "archive": "NEURA-v3-U2-Pilot01.zip",
-  "sha256": "dd10e5abbb1c0e41c69c66851a87cdb6a87add426d28214df029c53ffa1a06ae",
-  "next": "U2 pilot 02. Preregister a matched visual representation experiment with new pilot seeds."
+  "confirmation_started": true,
+  "learned_holdout_evaluations": 30720,
+  "archive": "NEURA-v3-Series01.zip",
+  "sha256": "c8d4c10e111cfcf7ff484f3695af5d6329f257a8f10f6767977b93e9460407b7",
+  "next": "Preregister V4 matched exposure confirmation with fresh splits and 30 new lineages.",
+  "pilot01": {
+    "archive": "NEURA-v3-U2-Pilot01.zip",
+    "sha256": "dd10e5abbb1c0e41c69c66851a87cdb6a87add426d28214df029c53ffa1a06ae",
+    "source": "a41b9e1b1fa1a2bba4304c11f80b0a2d6232d9ee",
+    "ci": 50730747621
+  },
+  "pilot02": "5778462af21047cc20e701f1940955b7e0050e07",
+  "series_protocol": "1b578e4d3078341b2f3ca3127a727f1b85d1ea31",
+  "trainer": "0485c6cafbe9e7e220db50feb6fc7870eeff7561",
+  "scoring": "04623e94e7e6b003cbd39f8596061172a194d73d",
+  "v4_protocol": "7c153b466f5f516e1b54faa50c9e5f9cfa61f9fc",
+  "v4_fix": "6eec9776d306cf0bf46b87e34ed1d8449d2db6a2",
+  "confirmation": [
+    14101,
+    14130
+  ],
+  "unit": "Series 01 primary first responses only",
+  "v4_pilot": [
+    14301,
+    14305
+  ],
+  "v4_baseline_holdout_choices": 15360,
+  "claims": {
+    "U3": "provisional support",
+    "V1": "failed",
+    "V3": "failed",
+    "V4": "pilot only"
+  }
 }
