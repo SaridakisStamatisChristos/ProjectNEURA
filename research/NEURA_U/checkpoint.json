@@ -3,11 +3,11 @@
   "branch": "research/v3-autonomous-language",
   "protocol": "8a0be908f29fa88c470b22c62dc80f5804baab93",
   "controls": "77670c2e445eae3d1f81219a438677676cad45fa",
-  "source": "c4ea1753906d9a406548b4bbddf0d7363678359e",
-  "ci": 50733294449,
-  "verified": 10,
-  "partial": 1,
-  "pending": 25,
+  "source": "ac31a7e32c5ddcc3de1024bd5187e4e284cfe706",
+  "ci": 50735862809,
+  "verified": 12,
+  "partial": 0,
+  "pending": 24,
   "gates": {
     "U0": "VERIFIED",
     "U1": "VERIFIED",
@@ -19,8 +19,8 @@
     "V1": "VERIFIED",
     "V2": "VERIFIED",
     "V3": "VERIFIED",
-    "V4": "PARTIAL",
-    "V5": "PENDING",
+    "V4": "VERIFIED",
+    "V5": "VERIFIED",
     "W0": "PENDING",
     "W1": "PENDING",
     "W2": "PENDING",
@@ -52,9 +52,9 @@
   ],
   "confirmation_started": true,
   "learned_holdout_evaluations": 30720,
-  "archive": "NEURA-v3-Series01.zip",
-  "sha256": "c8d4c10e111cfcf7ff484f3695af5d6329f257a8f10f6767977b93e9460407b7",
-  "next": "Preregister V4 matched exposure confirmation with fresh splits and 30 new lineages.",
+  "archive": "NEURA-v3-Series02.zip",
+  "sha256": "2dd7b8cc1ba5ae6f991eb87257e5acdd531a80bff897f5934913dbf4570e2f38",
+  "next": "W0. Freeze and validate balanced reversible visual events and role-swapped foils before training.",
   "pilot01": {
     "archive": "NEURA-v3-U2-Pilot01.zip",
     "sha256": "dd10e5abbb1c0e41c69c66851a87cdb6a87add426d28214df029c53ffa1a06ae",
@@ -81,6 +81,32 @@
     "U3": "provisional support",
     "V1": "failed",
     "V3": "failed",
-    "V4": "pilot only"
+    "V4": "Both paired gains positive but below ten points",
+    "V5": "Shuffling contrast passed. Whole-message comparison missed ten points. Systematic recombination unsupported."
+  },
+  "series01": {
+    "archive": "NEURA-v3-Series01.zip",
+    "sha256": "c8d4c10e111cfcf7ff484f3695af5d6329f257a8f10f6767977b93e9460407b7",
+    "source": "c4ea1753906d9a406548b4bbddf0d7363678359e",
+    "ci": 50733294449
+  },
+  "series02": {
+    "training_decisions": 30500000,
+    "v4": [
+      14401,
+      14430
+    ],
+    "v4_freeze": "07525eecc9de25d573e032dec2df7451bbd280d8",
+    "v4_score": "81daec440116c385c0a7ebc440032650444dbcf9",
+    "v5_pilot": [
+      14501,
+      14505
+    ],
+    "v5": [
+      14551,
+      14580
+    ],
+    "v5_freeze": "559283e19b468585f25a24f0890437e5813f5a06",
+    "v5_score": "b409e81f466f5a57d4d7e0c4f6a8d3223cf87c95"
   }
 }
