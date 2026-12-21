@@ -24,3 +24,6 @@ jobs:
           python -c "from audit import derivatives; derivatives()"
           python diagnose.py > /tmp/diagnostic.log
           diff diagnostic.log /tmp/diagnostic.log
+          gcc -O3 -fPIC -shared p02/align.c -o p02/align.so
+          python p02/setup.py
+          python series/smoke.py
