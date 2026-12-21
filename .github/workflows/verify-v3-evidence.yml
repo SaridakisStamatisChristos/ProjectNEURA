@@ -1,0 +1,17 @@
+name: Verify v3 evidence
+on:
+  push:
+    branches: [archive/v3-evidence]
+permissions:
+  contents: read
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 evidence/v3/restore.py
+      - working-directory: evidence/v3/restored
+        run: sha256sum --check ../SHA256SUMS
