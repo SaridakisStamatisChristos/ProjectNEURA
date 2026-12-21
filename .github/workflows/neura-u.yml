@@ -83,5 +83,6 @@ jobs:
           python smoke.py
           if test -f results.json; then
             test -s summary.json
+            python portable.py
             python analysis.py
           fi
