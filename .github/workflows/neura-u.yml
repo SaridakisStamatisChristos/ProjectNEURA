@@ -35,3 +35,4 @@ jobs:
           python confirm/audit.py
           python triples/controls.py
           python triples/confirm/batch.py
+          python triples/confirm/summary.py
