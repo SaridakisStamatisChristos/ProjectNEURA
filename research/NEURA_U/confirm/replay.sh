@@ -8,3 +8,4 @@ seq 14401 14430 | xargs -P 6 -n5 python confirm/fit.py
 python confirm/check.py
 seq 14401 14430 | xargs -P 5 -n6 python confirm/measure.py
 python confirm/stats.py --score
+python confirm/audit.py
