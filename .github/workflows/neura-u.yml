@@ -31,3 +31,7 @@ jobs:
           python v4/smoke.py
           python series/stats.py series/data
           python confirm/smoke.py
+          python confirm/stats.py
+          python confirm/audit.py
+          python triples/controls.py
+          python triples/confirm/batch.py
