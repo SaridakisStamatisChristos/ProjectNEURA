@@ -3,11 +3,11 @@
   "branch": "research/v3-autonomous-language",
   "protocol": "8a0be908f29fa88c470b22c62dc80f5804baab93",
   "controls": "77670c2e445eae3d1f81219a438677676cad45fa",
-  "source": "a4ab6ae85584279cbdde831e711bcdb82a8075ed",
-  "ci": 50738943438,
-  "verified": 18,
+  "source": "a1b67efcef036d5b613a44c1d916f7508eb7792f",
+  "ci": 50792139202,
+  "verified": 24,
   "partial": 0,
-  "pending": 18,
+  "pending": 12,
   "gates": {
     "U0": "VERIFIED",
     "U1": "VERIFIED",
@@ -27,12 +27,12 @@
     "W3": "VERIFIED",
     "W4": "VERIFIED",
     "W5": "VERIFIED",
-    "X0": "PENDING",
-    "X1": "PENDING",
-    "X2": "PENDING",
-    "X3": "PENDING",
-    "X4": "PENDING",
-    "X5": "PENDING",
+    "X0": "VERIFIED",
+    "X1": "VERIFIED",
+    "X2": "VERIFIED",
+    "X3": "VERIFIED",
+    "X4": "VERIFIED",
+    "X5": "VERIFIED",
     "Y0": "PENDING",
     "Y1": "PENDING",
     "Y2": "PENDING",
@@ -52,9 +52,9 @@
   ],
   "confirmation_started": true,
   "learned_holdout_evaluations": 30720,
-  "archive": "NEURA-v3-Series03.zip",
-  "sha256": "357fb02c6b7b154b607ccdb5839b78d6cc61005218b92729f219f5f4c487d168",
-  "next": "X0. Build nested-container scenes with independently verified unambiguous counterparts across layouts.",
+  "archive": "NEURA-v3-Series04.zip",
+  "sha256": "bfabc2cacf2df859c5a942e029d7840a84b9515c42d099c9cad486cbd0804677",
+  "next": "Y0. Construct ambiguous partial views and private listener clues. Quantify the oracle benefit of feedback.",
   "pilot01": {
     "archive": "NEURA-v3-U2-Pilot01.zip",
     "sha256": "dd10e5abbb1c0e41c69c66851a87cdb6a87add426d28214df029c53ffa1a06ae",
@@ -87,7 +87,11 @@
     "W3": "Provisional pass against random edits and backwards packets on four choices",
     "W4": "Descriptive temporal discrimination only",
     "W5": "Two-choice reversal discrimination, limited full-tray transfer",
-    "role_binding": "Not established. W2 and W3 both required."
+    "role_binding": "Not established. W2 and W3 both required.",
+    "X3": "Failed depth transfer over shortcuts",
+    "X4": "Failed subtree exchange",
+    "X5": "Failed second-family transfer",
+    "hierarchical_reuse": "Unsupported. New depth also activated untrained pixel positions. Direct exposure improved familiar accuracy."
   },
   "series01": {
     "archive": "NEURA-v3-Series01.zip",
@@ -130,6 +134,28 @@
     ],
     "freeze": "e573fd5d734226e1858afee4a7274c7dbbe81942",
     "pilot": "151b531fb4d510afa961188dbcb69be42a89eb31",
-    "score": "3d16bbcad2870c13db17b397875712d21ba505d0"
+    "score": "3d16bbcad2870c13db17b397875712d21ba505d0",
+    "archive": "NEURA-v3-Series03.zip",
+    "sha256": "357fb02c6b7b154b607ccdb5839b78d6cc61005218b92729f219f5f4c487d168",
+    "source": "a4ab6ae85584279cbdde831e711bcdb82a8075ed",
+    "ci": 50738943438
+  },
+  "series04": {
+    "training_decisions": 16500000,
+    "pilots": [
+      16001,
+      16005
+    ],
+    "confirmation": [
+      16101,
+      16130
+    ],
+    "exploratory": [
+      16201,
+      16205
+    ],
+    "freeze": "c92885ec905c5a921825641d1443b739b3ac45a4",
+    "pilot": "d6b137f748619f63240c4da85386846ee670a371",
+    "score": "28fb52da8ad9845a8fb18ab165c6be31058192b5"
   }
 }
