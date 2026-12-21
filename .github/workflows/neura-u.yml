@@ -49,3 +49,4 @@ jobs:
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           python controls.py
           python smoke.py
+          python stats.py

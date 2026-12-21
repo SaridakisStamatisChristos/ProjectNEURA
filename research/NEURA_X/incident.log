@@ -1,1 +1,2 @@
 After 25 saved runs, new processes failed before sampling because the draft trace checker named verify.py shadowed series/verify.py. Renamed it tracecheck.py. Resume missing runs only with the frozen trainer and seeds. Audit all 60 before evaluation.
+An optional exact retraining attempt failed at worker import after changing working directory. Redirected only the output directory and repeated.
