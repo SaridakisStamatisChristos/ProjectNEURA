@@ -1,1 +1,1 @@
-Initial 14301 startup failed in first batch before rewards. Spawn resolved series.agents instead of v4.agents, causing IndexError in gradient scatter. No models or scores produced. Explicitly bind v4.worker and restart unchanged.
+Initial 14301 startup failed in first batch before rewards. Spawn resolved series.agents instead of v4.agents, causing IndexError in gradient scatter. No models or scores produced. Explicitly bind v4.agents.worker and restart unchanged.
