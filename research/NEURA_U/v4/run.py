@@ -1,7 +1,8 @@
 from parts import *
 sys.path[1:1]=['series','.']
 import train
-from agents import Policy
+from v4.agents import Policy,worker
+train.worker=worker
 from world import score,render
 
 arms=('exposed','hidden','regular')
