@@ -76,7 +76,7 @@ Second-half averages for each cell. The last column counts populations, out of 2
 - Lies name a random wrong place. Agents cannot plan deception, warn others or build public reputations. Each record is private to one pair.
 - The ability to recognise a rival is supplied, and so is separate control of lies to rivals. The model does not show agents discovering that distinction. It shows selection making use of it.
 - Agents start mostly honest. In pilots that began with half of answers false, honesty was reached less often.
-- The other supplied parts and the reduced table-based model are as in the origin experiment. No sensitivity sweep was run.
+- The other supplied parts and the reduced table-based model are as in the origin experiment. No sensitivity sweep was run here. One was added later in [CHECKING.md](CHECKING.md).
 
 Memory-based punishment of defectors is standard in reciprocity theory, and signaling with conflicting interests is well studied. No novelty is claimed.
 

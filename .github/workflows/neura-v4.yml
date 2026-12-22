@@ -49,3 +49,4 @@ jobs:
           python -c "from check_norms import kernels; print(kernels(40701))"
           python check_origin.py --parity
           python check_honesty.py --simulator
+          python check_checking.py --simulator
