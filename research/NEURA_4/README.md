@@ -39,3 +39,32 @@ The original v4 evidence uses the SkylakeX OpenBLAS kernel. Set OPENBLAS_CORETYP
 [Same-word role reversals and single-noun controls](REVERSAL.md)
 
 [Persistent 16-agent society and communication tests](SOCIETY.md)
+
+## Social learning after the pilot
+
+| Stage | What changed | Evidence |
+|---|---|---|
+| [Dialogue](DIALOGUE.md) | Agents learned to request a resource through symbols. Scouts inferred the need in 94.82% of trials. | [Results](dialogue.json) |
+| [Optional communication](SPONTANEOUS.md) | Reply choices fell from 97.64% with requester incentives to 22.37% with individual incentives across paired conditions. | [Results](contact.json) · [Partner counts](partners.json) |
+| [Reciprocity](RECIPROCITY.md) | Private histories affected reply choices. Net payoff under delayed individual rewards remained below silence. | [Results](reciprocity.json) · [Memory probe](diagnostic.json) |
+
+The three populations share a sequence of checkpoints. Dialogue continues the pilot. Optional communication branches from dialogue. Reciprocity continues only the individual-reward branches. These experiments retain the learned signaling networks and a designed request/reply protocol. They provide no demonstration of general language or deliberate repayment.
+
+### Run from this directory
+
+Use Python 3.12.16 and NumPy 2.3.5 for the reference environment. The [pipeline](society_pipeline.py) checks tracked inputs against the [SHA-256 manifest](society_manifest.json). Use a checkout with LF line endings. Keep assertions enabled.
+
+```sh
+python society_pipeline.py --smoke
+```
+
+This short synthetic test exercises every stage in a temporary directory. It needs no external data.
+
+For full verification choose one of the following commands. The first takes the original evidence archive supplied separately to the project owner. It validates the ZIP and extracts only recorded data files into temporary storage. The second trains from seeds and keeps the new outputs in a fresh directory. Both replay evaluations and compare all seven generated JSON summaries with the recorded hashes. A full rebuild can diverge across numerical environments.
+
+```sh
+python society_pipeline.py --archive /path/to/NEURA-v4-Reciprocity.zip
+python society_pipeline.py --rebuild /path/to/new-output
+```
+
+Raw weights, trajectories and ZIP archives remain outside Git. The archive has the original stage scripts. Use this checkout for the pipeline and manifest.
