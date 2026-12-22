@@ -37,3 +37,5 @@ The original v4 evidence uses the SkylakeX OpenBLAS kernel. Set OPENBLAS_CORETYP
 [Sequential memory and scrambled word order](SEQUENCE.md)
 
 [Same-word role reversals and single-noun controls](REVERSAL.md)
+
+[Persistent 16-agent society and communication tests](SOCIETY.md)
