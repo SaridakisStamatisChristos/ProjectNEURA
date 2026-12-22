@@ -48,6 +48,7 @@ The original v4 evidence uses the SkylakeX OpenBLAS kernel. Set OPENBLAS_CORETYP
 | [Optional communication](SPONTANEOUS.md) | Reply choices fell from 97.64% with requester incentives to 22.37% with individual incentives across paired conditions. | [Results](contact.json) · [Partner counts](partners.json) |
 | [Reciprocity](RECIPROCITY.md) | Private histories affected reply choices. Net payoff under delayed individual rewards remained below silence. | [Results](reciprocity.json) · [Memory probe](diagnostic.json) |
 | [Refusal or congestion](REFUSAL.md) | Twelve populations. With separate inputs, agents withheld replies after misses but did not reward help. No arm beat silence. | [Results](refusal.json) |
+| [Norms](NORMS.md) | Agents could copy better-paid peers. With memory, replies were sustained and beat silence in all 12 populations. Emergence from naive starts was not assured. | [Results](norms.json) · [Tests](norms_summary.json) |
 
 The three populations share a sequence of checkpoints. Dialogue continues the pilot. Optional communication branches from dialogue. Reciprocity continues only the individual-reward branches. These experiments retain the learned signaling networks and a designed request/reply protocol. They provide no demonstration of general language or deliberate repayment.
 

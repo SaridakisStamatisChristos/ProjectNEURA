@@ -46,3 +46,4 @@ jobs:
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           python society_pipeline.py --smoke
           python restore_weights.py
+          python -c "from check_norms import kernels; print(kernels(40701))"
