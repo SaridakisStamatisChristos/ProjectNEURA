@@ -29,3 +29,5 @@ From this directory use Python 3.12.16 and NumPy 2.3.5 with one BLAS thread. Kee
 ### CPU replay note
 
 The original v4 evidence uses the SkylakeX OpenBLAS kernel. Set OPENBLAS_CORETYPE=SkylakeX on compatible AVX-512 machines before retraining. A different CPU kernel changed floating-point rounding and sampled training trajectories in CI. The Haswell reference in haswell.json records a separate rerun of the pilot and first matched seed. It is excluded from all primary statistics. CI always checks the full paired analysis and Haswell fixture, and also checks the original training fixture on AVX-512 runners.
+
+[Human-written English source identification pilot](NATURAL.md)
