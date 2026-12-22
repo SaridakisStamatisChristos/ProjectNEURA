@@ -35,3 +35,5 @@ The original v4 evidence uses the SkylakeX OpenBLAS kernel. Set OPENBLAS_CORETYP
 [Same-book continuation selection](CONTINUATION.md)
 
 [Sequential memory and scrambled word order](SEQUENCE.md)
+
+[Same-word role reversals and single-noun controls](REVERSAL.md)

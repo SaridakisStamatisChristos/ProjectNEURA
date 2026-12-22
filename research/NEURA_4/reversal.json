@@ -1,0 +1,261 @@
+{
+  "frozen": {
+    "means": {
+      "active": 0.4988541666666667,
+      "both": 0.011041666666666668,
+      "exchange": 0.5011458333333334,
+      "shuffle": 0.5,
+      "passive": 0.4992708333333334,
+      "counts": 0.5,
+      "first_only": 0.5430208333333333,
+      "last_only": 0.4546875
+    },
+    "rows": [
+      {
+        "seed": 40501,
+        "active": 0.5020833333333333,
+        "both": 0.0125,
+        "exchange": 0.4979166666666667,
+        "shuffle": 0.5,
+        "passive": 0.49270833333333336,
+        "counts": 0.5,
+        "first_only": 0.55,
+        "last_only": 0.44895833333333335
+      },
+      {
+        "seed": 40502,
+        "active": 0.49270833333333336,
+        "both": 0.010416666666666666,
+        "exchange": 0.5072916666666667,
+        "shuffle": 0.5,
+        "passive": 0.5010416666666667,
+        "counts": 0.5,
+        "first_only": 0.625,
+        "last_only": 0.371875
+      },
+      {
+        "seed": 40503,
+        "active": 0.5052083333333334,
+        "both": 0.014583333333333334,
+        "exchange": 0.4947916666666667,
+        "shuffle": 0.5,
+        "passive": 0.5,
+        "counts": 0.5,
+        "first_only": 0.5895833333333333,
+        "last_only": 0.415625
+      },
+      {
+        "seed": 40504,
+        "active": 0.49270833333333336,
+        "both": 0.00625,
+        "exchange": 0.5072916666666667,
+        "shuffle": 0.5,
+        "passive": 0.5052083333333334,
+        "counts": 0.5,
+        "first_only": 0.5791666666666667,
+        "last_only": 0.421875
+      },
+      {
+        "seed": 40505,
+        "active": 0.5020833333333333,
+        "both": 0.008333333333333333,
+        "exchange": 0.4979166666666667,
+        "shuffle": 0.5,
+        "passive": 0.49583333333333335,
+        "counts": 0.5,
+        "first_only": 0.49270833333333336,
+        "last_only": 0.490625
+      },
+      {
+        "seed": 40506,
+        "active": 0.49583333333333335,
+        "both": 0.008333333333333333,
+        "exchange": 0.5041666666666667,
+        "shuffle": 0.5,
+        "passive": 0.5020833333333333,
+        "counts": 0.5,
+        "first_only": 0.5322916666666667,
+        "last_only": 0.459375
+      },
+      {
+        "seed": 40507,
+        "active": 0.496875,
+        "both": 0.00625,
+        "exchange": 0.503125,
+        "shuffle": 0.5,
+        "passive": 0.49583333333333335,
+        "counts": 0.5,
+        "first_only": 0.5010416666666667,
+        "last_only": 0.4895833333333333
+      },
+      {
+        "seed": 40508,
+        "active": 0.5010416666666667,
+        "both": 0.014583333333333334,
+        "exchange": 0.49895833333333334,
+        "shuffle": 0.5,
+        "passive": 0.509375,
+        "counts": 0.5,
+        "first_only": 0.55625,
+        "last_only": 0.44895833333333335
+      },
+      {
+        "seed": 40509,
+        "active": 0.49375,
+        "both": 0.004166666666666667,
+        "exchange": 0.50625,
+        "shuffle": 0.5,
+        "passive": 0.5010416666666667,
+        "counts": 0.5,
+        "first_only": 0.5510416666666667,
+        "last_only": 0.44375
+      },
+      {
+        "seed": 40510,
+        "active": 0.50625,
+        "both": 0.025,
+        "exchange": 0.49375,
+        "shuffle": 0.5,
+        "passive": 0.4895833333333333,
+        "counts": 0.5,
+        "first_only": 0.453125,
+        "last_only": 0.55625
+      }
+    ]
+  },
+  "fresh": {
+    "means": {
+      "active": 0.8821874999999999,
+      "both": 0.7649999999999999,
+      "exchange": 0.11781249999999999,
+      "shuffle": 0.5,
+      "train": 0.9245454545454544,
+      "passive": 0.11687499999999998,
+      "counts": 0.5,
+      "first_only": 0.47468750000000004,
+      "last_only": 0.8915625
+    },
+    "rows": [
+      {
+        "seed": 40601,
+        "active": 0.9375,
+        "both": 0.875,
+        "exchange": 0.0625,
+        "shuffle": 0.5,
+        "train": 0.9704545454545455,
+        "passive": 0.05625,
+        "counts": 0.5,
+        "first_only": 0.471875,
+        "last_only": 0.94375
+      },
+      {
+        "seed": 40602,
+        "active": 0.96875,
+        "both": 0.9375,
+        "exchange": 0.03125,
+        "shuffle": 0.5,
+        "train": 1.0,
+        "passive": 0.03125,
+        "counts": 0.5,
+        "first_only": 0.471875,
+        "last_only": 0.96875
+      },
+      {
+        "seed": 40603,
+        "active": 0.96875,
+        "both": 0.9375,
+        "exchange": 0.03125,
+        "shuffle": 0.5,
+        "train": 0.9840909090909091,
+        "passive": 0.03125,
+        "counts": 0.5,
+        "first_only": 0.49375,
+        "last_only": 0.96875
+      },
+      {
+        "seed": 40604,
+        "active": 0.925,
+        "both": 0.85,
+        "exchange": 0.075,
+        "shuffle": 0.5,
+        "train": 0.9659090909090909,
+        "passive": 0.075,
+        "counts": 0.5,
+        "first_only": 0.484375,
+        "last_only": 0.93125
+      },
+      {
+        "seed": 40605,
+        "active": 0.875,
+        "both": 0.75,
+        "exchange": 0.125,
+        "shuffle": 0.5,
+        "train": 0.8863636363636364,
+        "passive": 0.125,
+        "counts": 0.5,
+        "first_only": 0.5,
+        "last_only": 0.875
+      },
+      {
+        "seed": 40606,
+        "active": 0.784375,
+        "both": 0.56875,
+        "exchange": 0.215625,
+        "shuffle": 0.5,
+        "train": 0.9375,
+        "passive": 0.215625,
+        "counts": 0.5,
+        "first_only": 0.41875,
+        "last_only": 0.78125
+      },
+      {
+        "seed": 40607,
+        "active": 0.971875,
+        "both": 0.94375,
+        "exchange": 0.028125,
+        "shuffle": 0.5,
+        "train": 0.9772727272727273,
+        "passive": 0.03125,
+        "counts": 0.5,
+        "first_only": 0.484375,
+        "last_only": 0.96875
+      },
+      {
+        "seed": 40608,
+        "active": 0.621875,
+        "both": 0.24375,
+        "exchange": 0.378125,
+        "shuffle": 0.5,
+        "train": 0.6261363636363636,
+        "passive": 0.375,
+        "counts": 0.5,
+        "first_only": 0.440625,
+        "last_only": 0.675
+      },
+      {
+        "seed": 40609,
+        "active": 0.878125,
+        "both": 0.75625,
+        "exchange": 0.121875,
+        "shuffle": 0.5,
+        "train": 0.9261363636363636,
+        "passive": 0.125,
+        "counts": 0.5,
+        "first_only": 0.4875,
+        "last_only": 0.890625
+      },
+      {
+        "seed": 40610,
+        "active": 0.890625,
+        "both": 0.7875,
+        "exchange": 0.109375,
+        "shuffle": 0.5,
+        "train": 0.9715909090909091,
+        "passive": 0.103125,
+        "counts": 0.5,
+        "first_only": 0.49375,
+        "last_only": 0.9125
+      }
+    ]
+  }
+}
