@@ -33,3 +33,5 @@ The original v4 evidence uses the SkylakeX OpenBLAS kernel. Set OPENBLAS_CORETYP
 [Human-written English source identification pilot](NATURAL.md)
 
 [Same-book continuation selection](CONTINUATION.md)
+
+[Sequential memory and scrambled word order](SEQUENCE.md)
