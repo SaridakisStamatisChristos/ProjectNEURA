@@ -1,1 +1,5 @@
-*.npz binary\n*.npz.part-* binary\n*.py text eol=lf\n*.json text eol=lf\n*.md text eol=lf\n
+*.npz binary
+*.npz.part-* binary
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
