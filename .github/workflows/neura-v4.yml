@@ -24,3 +24,14 @@ jobs:
           python pilot.py
           python measure.py
           python audit.py
+          test -s paired.json
+          test -s comparison.json
+          python paired_stats.py
+          python - <<'PY'
+          from matched import *
+          s=PAIRS[0]
+          run(s)
+          assert assess(s)==json.loads(Path('paired.json').read_text())[0]
+          from crossover import cross
+          assert cross(s)==json.loads(Path('crossover.json').read_text())[0]
+          PY
