@@ -1,0 +1,12 @@
+# NEURA v4 • fast reconstruction pilot • 22 December 2026
+
+Five independent pairs 40101–40105. Each gets 100,000 uniform training draws with replacement. Four eight-way one-hot sensor banks describe the object. No object IDs. Four simultaneous eight-way symbols give 12 bits. Both policies use dense 32 by 32 logits with no masks or assigned correspondence. Separate weights, samplers and local REINFORCE updates within one process. Only the fraction of correct motor outputs is returned to each. Reuse the Y Adam optimizer, batch 32, rate .04, baseline initially .125. Factorized sensors, motor outputs, additive logits and partial credit are supplied structure.
+
+Split by permuted sum mod eight with salt 1. Hold out two residues entirely (1,024 objects), leaving six (3,072). Every three-property combination appears on both sides. Role salts 2,3 and training schedule 4. Freeze all pairs before scoring. Enumerate each object once with greedy choices. No model selection or exclusions.
+
+- A. Familiar per-property accuracy over shuffled packets (salt 5).
+- B. Held-out per-property and exact accuracy over shuffled packets (salt 6). Chance per property 12.5%, exact uniform random 1/4096. Also compare against replaying the nearest familiar packet by Hamming distance, ties lowest object index.
+- C. From familiar cases alone, for each motor property and desired new value choose the single position and digit maximizing selective changes of that output while preserving the other three decoded outputs. Score all 28 requested changes per unseen object from its original prediction. Set-to-same counts as failure. Compare against uniform random position and replacement including no change. Record the coarser condition of achieving the change and the stricter condition requiring an exact starting object as well.
+- D. Freeze the sender. Train a fresh listener on 10,000 familiar interactions and a matched listener on the same objects with the familiar packet table randomly reassigned to objects (salts 7 initialization, 8 draws, 9 reassignment). Both tested on the same untouched sender packets for unseen objects before and after. Additional 100,000 interactions across five pairs and two conditions.
+
+Pilot screen per pair requires at least ten percentage points on A, B per-property over shuffle, C selective over random and D per-property over reassignment. Report exact reconstruction separately. Advance to a larger study only if at least four pairs pass all four screens. Descriptive only. No grammar claim.
