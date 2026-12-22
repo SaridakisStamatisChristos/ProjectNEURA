@@ -40,24 +40,24 @@ class Agent(Policy):
         g=self.x.T@(self.d*((r[:,None]-self.base)/len(r)))
         self.update({'W':g},r,.04)
 
-def play(x,A,B,book=None):
+def play(x,A,B,book=None,exact=False):
     records=[]
     for i in range(0,len(x),32):
         t=x[i:i+32]
         m=A.act(t) if book is None else book[i:i+32]
         y=B.act(m)
         hits=(t==y).sum(1)
-        reward=hits.astype('f')/4
+        reward=(hits==4).astype("f") if exact else hits.astype('f')/4
         if book is None:A.learn(reward)
         B.learn(reward)
         records.append(np.column_stack((t,m,y,hits)).astype('u1'))
     return np.vstack(records)
 
-def train(s):
+def train(s,exact=False):
     familiar,_=split(s)
     A,B=Agent(s,2),Agent(s,3)
     x=familiar[rng(s,4).integers(len(familiar),size=100000)]
-    log=play(x,A,B)
+    log=play(x,A,B,exact=exact)
     return dict(log=log,A=A.w['W'],B=B.w['W'])
 
 def save(path,d):

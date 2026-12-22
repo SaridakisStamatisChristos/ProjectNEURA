@@ -5,10 +5,10 @@ import json
 def forward(x,w):
     return w[x+[0,8,16,24]].sum(1).reshape(len(x),4,8).argmax(2)
 def code(x):return x@[512,64,8,1]
-def check(row):
+def check(row,root=DATA):
     s=row['seed']
-    with np.load(DATA/f'{s}.npz') as ar:A,B,L=ar['A'],ar['B'],ar['log']
-    with np.load(DATA/f'{s}-test.npz') as ar:d=dict(ar)
+    with np.load(root/f'{s}.npz') as ar:A,B,L=ar['A'],ar['B'],ar['log']
+    with np.load(root/f'{s}-test.npz') as ar:d=dict(ar)
     assert len(np.unique(np.vstack([d['f'],d['x']]),axis=0))==4096
     assert not np.isin(code(d['x']),code(L[:,:4])).any()
     assert len(np.unique(code(L[:,:4])))==3072

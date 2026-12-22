@@ -43,9 +43,9 @@ def checklog(log,t):
     assert np.array_equal(log[:,:4],t)
     assert np.array_equal(log[:,-1],4-(t!=log[:,8:12]).sum(1))
 
-def evaluate(s):
+def evaluate(s,root=DATA,exact=False):
     f,x=split(s)
-    with np.load(DATA/f'{s}.npz') as ar:A,B,log=ar['A'],ar['B'],ar['log']
+    with np.load(root/f'{s}.npz') as ar:A,B,log=ar['A'],ar['B'],ar['log']
     checklog(log,f[rng(s,4).integers(len(f),size=100000)])
     assert np.isfinite(A).all() and np.isfinite(B).all()
     fm=greedy(f,A)
@@ -56,7 +56,7 @@ def evaluate(s):
     before=new.w['W'].copy()
     out=dict(rule=rule,f=f,fm=fm,fy=fy)
     for k,b,table in [('new',new,fm),('control',control,rng(s,9).permutation(fm))]:
-        tape=play(f[idx],None,b,table[idx])
+        tape=play(f[idx],None,b,table[idx],exact=exact)
         checklog(tape,f[idx])
         assert np.array_equal(tape[:,4:8],table[idx])
         out[k+'_log']=tape
@@ -77,7 +77,7 @@ def evaluate(s):
         score(d,k,greedy(m,w),x)
     d['gains']=[d[a]-d[b] for a,b in [('familiar','familiar_shuffle'),('held','held_shuffle'),('edit','random_edit'),('new','control')]]
     d['pass']=min(d['gains'])>=.10
-    save(DATA/f'{s}-test.npz',out)
+    save(root/f'{s}-test.npz',out)
     return d
 
 if __name__=='__main__':
