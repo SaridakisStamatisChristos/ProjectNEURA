@@ -67,4 +67,30 @@ python society_pipeline.py --archive /path/to/NEURA-v4-Reciprocity.zip
 python society_pipeline.py --rebuild /path/to/new-output
 ```
 
-Raw weights, trajectories and ZIP archives remain outside Git. The archive has the original stage scripts. Use this checkout for the pipeline and manifest.
+## Trained weights
+
+This branch includes all 21 social experiment checkpoints. From this directory run
+
+```sh
+python restore_weights.py
+```
+
+The [restore script](restore_weights.py) joins the three base networks from numbered binary parts, checks all 21 SHA-256 digests and runs one in-memory step from each checkpoint. It leaves existing weights intact. No archive or retraining is required. Later stages depend on the earlier weights.
+
+| Directory | Checkpoints | Day |
+|---|---:|---:|
+| [Society](society_data/) | 3 | 12,000 |
+| [Dialogue](dialogue_data/) | 3 | 27,000 |
+| [Optional communication](contact_data/) | 6 | 33,000 |
+| [Reciprocity](reciprocity_data/) | 9 | 41,000 |
+
+To load a trained reciprocity population after restoration, use the following from the same directory.
+
+```python
+import reciprocity as experiment
+seed, arm = 40701, "delayed"
+world = experiment.resume(seed)
+world.update(experiment.load(experiment.ROOT / f"{seed}-{arm}" / "state.npz"))
+```
+
+Raw trajectories and ZIP archives remain external. Use the archive or rebuild command above for full trajectory checks. The original stage reports describe how to run with those logs present.
