@@ -22,7 +22,7 @@ The task supplies separate property inputs and outputs, additive logits and part
 
 From this directory use Python 3.12.16 and NumPy 2.3.5 with one BLAS thread. Keep the sibling NEURA_Y/roles.py. Run python pilot.py, python measure.py and python audit.py in order. With archived data the scripts compare arrays to the saved copies. Other numerical environments can diverge during optimization. The archive stores targets, four message symbols, four motor decisions and number correct per interaction, plus policy weights and evaluation arrays. The SHA-256 lock applies to the original five training files.
 
-Next test the same architecture with all-or-nothing reward and matched training budgets to isolate the contribution of partial feedback.
+[Matched comparison of property banks, synthetic text and images](INPUTS.md)
 
 [30-pair reward comparison and listener crossover](REWARD-RESULTS.md)
 
