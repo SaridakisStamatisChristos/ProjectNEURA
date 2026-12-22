@@ -30,7 +30,7 @@ jobs:
           fi
   social:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       # Hash checks below must survive a CRLF-converting checkout (.gitattributes).
       - run: git config --global core.autocrlf true
@@ -47,3 +47,5 @@ jobs:
           python society_pipeline.py --smoke
           python restore_weights.py
           python -c "from check_norms import kernels; print(kernels(40701))"
+          python check_origin.py --parity
+          python check_honesty.py --simulator
