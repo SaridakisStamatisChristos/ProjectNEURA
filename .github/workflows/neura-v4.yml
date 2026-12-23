@@ -50,3 +50,4 @@ jobs:
           python check_origin.py --parity
           python check_honesty.py --simulator
           python check_checking.py --simulator
+          python -c "from check_public_good import overrides; overrides()"

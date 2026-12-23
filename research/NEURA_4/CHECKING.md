@@ -75,7 +75,7 @@ Second-half averages. Final states count populations out of 24. Lapses are defin
 
 These breakdowns were made after seeing the results.
 
-With fixed partners alone the lying effects were clear: slope +0.251 (interval +0.114 to +0.388, 21 of 24 populations), and lies at cost 0.03 up 9.9 pp over certain checking (+3.9 to +15.9 pp, 18 of 24). Among strangers both had similar averages but intervals including zero. Many stranger societies fall quiet, so their lie shares rest on few answers. A study restricted to fixed partners on new populations would be needed to confirm this.
+With fixed partners alone the lying effects were clear: slope +0.251 (interval +0.114 to +0.388, 21 of 24 populations), and lies at cost 0.03 up 9.9 pp over certain checking (+3.9 to +15.9 pp, 18 of 24). Among strangers both had similar averages but intervals including zero. Many stranger societies fall quiet, so their lie shares rest on few answers. A later study restricted to fixed partners on 48 new populations confirmed both effects: [PUBLIC_GOOD.md](PUBLIC_GOOD.md).
 
 An agent that always lies lost 0.013 per day with fixed partners under certain checking and gained 0.035 at 5% error. The difference is +0.048 (interval +0.003 to +0.092).
 
