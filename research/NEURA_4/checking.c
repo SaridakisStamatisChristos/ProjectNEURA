@@ -29,7 +29,7 @@ static void grad(double*t,int n,int step,int k,const double*p){for(int i=0;i<n;i
 typedef struct {int V,days,pool,memory,tied,shared,useful,lexcopy,mode,bins,lying,capacity,optional;double checkcost,error,cost,lr,obs,decay,rate,ema,beta,sd,lexsd;uint64_t seed;} Conf;
 #define NOUT 14
 /* mode: 0 free, 1 silent, 2 garbled marks. out: net, eligible, replied, after help, replied, after miss, replied, uninformed answered, right,
-   answers to rivals, lies among them, answers to others, lies among them, answers checked. defect: 1 refuse, 2 always lie, 3 never lie */
+   answers to rivals, lies among them, answers to others, lies among them, answers checked. defect: 1 refuse, 2 always lie, 3 never lie, 4 never check, 5 always check */
 void simulate(const Conf*c,const double*drain,const uint8_t*defect,double*reserve,double*last,double*rep,double*gen,double*trace,double*base,double*fit,double*out,double*curve){
     int A=c->V*N,nh=c->tied?0:32,sh=c->tied?0:32;Rng r={c->seed},rl={c->seed^0x5bd1e995ull},rk={c->seed^0x2545F491ull};int learn=c->lr>0;
     for(int t=0;t<c->days;t++){double*cv=curve+(long)t*c->bins/c->days*8;
@@ -55,7 +55,7 @@ void simulate(const Conf*c,const double*drain,const uint8_t*defect,double*reserv
                 int m=mark[s],n=pick(g+B+nh+m,4,8,u1,p);if(learn)grad(tr+nh+m,4,8,n,p);
                 int loc=sites[n],rival=n==need[i],lie=0;
                 if(c->lying){const double*d=g+O;double y=d[rival?0:1];if(c->memory)y+=f[0]*d[2]+f[1]*d[3]+h[0]*d[4]+h[1]*d[5];
-                    double ul=uni(&ql);lie=ul<1/(1+exp(-y));if(defect&&defect[v*N+i]>1)lie=defect[v*N+i]==2;
+                    double ul=uni(&ql);lie=ul<1/(1+exp(-y));if(defect&&(defect[v*N+i]==2||defect[v*N+i]==3))lie=defect[v*N+i]==2;
                     if(lie)loc=(loc+1+(int)(uni(&ql)*3))%4;}
                 double*e=out+(v*N+i)*NOUT+(rival?9:11);e[0]++;e[1]+=lie;cv[6]+=lie;
                 word[i]=pick(g+B+64+loc*8,8,1,u2,p);if(learn)grad(tr+64+loc*8,8,1,word[i],p);
@@ -68,6 +68,7 @@ void simulate(const Conf*c,const double*drain,const uint8_t*defect,double*reserv
                 if(sent[i]&&when[i]<3){double*f=la+(i*N+s)*2,*h=re+(i*N+s)*2;int good=ans[i];
                     if(ans[i]&&c->useful){double uc=uni(&qk),ue=uni(&qk);checked[i]=1;
                         if(c->optional){double y=g[Q];if(c->memory)y+=f[0]*g[Q+1]+f[1]*g[Q+2]+h[0]*g[Q+3]+h[1]*g[Q+4];checked[i]=uc<1/(1+exp(-y));}
+                        if(defect&&defect[v*N+i]>3)checked[i]=defect[v*N+i]==5;
                         if(checked[i]){good=(guess==sites[need[i]])^(ue<c->error);out[(v*N+i)*NOUT+13]++;cv[7]++;}}
                     f[0]=good;f[1]=1-f[0];for(int k=0;k<2;k++)h[k]+=.25*(f[k]-h[k]);}}
             for(int k=0;k<N;k++)for(int i=0;i<N;i++)if(pri[i]==k&&right[i]&&load[act[i]]<c->capacity){load[act[i]]++;win[i]=1;}
